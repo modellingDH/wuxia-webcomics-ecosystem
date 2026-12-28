@@ -808,7 +808,10 @@ HTML_TEMPLATE = """<!doctype html>
     <h1>Agonistic Collective Works — Worlds, Clusters &amp; Comparative Explorer</h1>
     <p class="sub">Wuxiaworld Ecosystem · Click into any World for parallel Publication + Narrative views, or build clusters live with Argumentation constraints</p>
   </div>
-  <div class="header-stats" id="header-stats"></div>
+  <div style="display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;">
+    <div class="header-stats" id="header-stats"></div>
+    <a href="./paper.html" class="btn primary" style="text-decoration:none;white-space:nowrap;">Read Short Paper →</a>
+  </div>
 </header>
 
 <div class="app-shell">
@@ -1116,7 +1119,7 @@ HTML_TEMPLATE = """<!doctype html>
         </div>
 
         <div class="section-card">
-          <h2>RQ2: Piracy, Informal Translation &amp; Transnational Outreach (Non-Source Languages)</h2>
+          <h2>RQ5: Piracy, Informal Translation &amp; Transnational Outreach (Non-Source Languages)</h2>
           <p class="hint">Measured ethically without scraping pirate sites: <strong>CC0 Wikidata multilingual Wikipedia sitelinks</strong> (17 flagship CN/KR works, excluding ZH/KO/JA) paired with <strong>Kakao P.CoK (&gt;1B takedowns)</strong> &amp; Yuewen enforcement reports. Notice massive <strong>ES, FR, ID, IT, UK, VI, AR</strong> footprints despite minimal official prose localization.</p>
           <div class="parallel-grid">
             <div>
@@ -2255,7 +2258,7 @@ let rq2LangsChart = null;
 
 function inspectRq2Benchmark(b) {
   setSidebar(`
-    <p class="sidebar-kicker">RQ2 · Piracy &amp; Transnational Outreach</p>
+    <p class="sidebar-kicker">RQ5 · Piracy &amp; Transnational Outreach</p>
     <h2>${b.entity}</h2>
     <p><strong>Observed Scale:</strong> ${b.scale}</p>
     <p><strong>Target Languages:</strong> ${(b.target_languages || []).map(l => `<span class="pill blue">${l}</span>`).join(" ")}</p>
@@ -2549,7 +2552,10 @@ def main() -> None:
     out_path = out_dir / "index.html"
     html = HTML_TEMPLATE.replace("__DATA_JSON__", json.dumps(data, ensure_ascii=False))
     out_path.write_text(html, encoding="utf-8")
-    print(f"White-based Worlds & Timelines viewer built: {out_path} ({len(html):,} bytes)")
+    docs_path = Path("docs/index.html")
+    docs_path.parent.mkdir(parents=True, exist_ok=True)
+    docs_path.write_text(html, encoding="utf-8")
+    print(f"White-based Worlds & Timelines viewer built: {out_path} & {docs_path} ({len(html):,} bytes)")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,7 @@
 # Agonistic Collective Works in Serialized Webnovels
 
 **Interactive Explorer (GitHub Pages)**: **https://modellingdh.github.io/wuxia-webcomics-ecosystem/**
+**Short Paper (Web & Print/PDF)**: **https://modellingdh.github.io/wuxia-webcomics-ecosystem/paper.html** (Markdown source: [`docs/short_paper.md`](docs/short_paper.md))
 
 A computational literary studies & Digital Humanities research pipeline investigating **agonistic collective works** in serialized Chinese and Korean webnovels—where uncoordinated authors borrow shared world substrates, power ladders, and historic martial institutions without formal attribution, **fast-forwarding worldbuilding** by relying on readers' pre-existing genre literacy.
 

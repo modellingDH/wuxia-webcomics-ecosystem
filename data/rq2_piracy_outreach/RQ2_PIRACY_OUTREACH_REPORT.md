@@ -1,4 +1,4 @@
-# RQ2: Informal Translation, Piracy & Transnational Outreach Beyond Source Languages
+# RQ5 (Secondary Research Question): Informal Translation, Piracy & Transnational Outreach Beyond Source Languages
 
 **Research Question** — How do informal/unlicensed fan translations, pirate aggregators, and machine-translated (MTL) redistributions drive cultural outreach and agonistic genre diffusion *outside* Chinese and Korean linguistic audiences (English, Spanish, French, Portuguese, Indonesian, Russian, etc.)?
 

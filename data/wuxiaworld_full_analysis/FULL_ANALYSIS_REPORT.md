@@ -8,7 +8,7 @@
 - **Anonymous Co-Readership Pairs (>= 2 lists)**: 102 (**68** high-lift niche pairs with PMI >= 0.8)
 - **Murim / Historic Martial Sects Works**: 32 / 255
 
-### Corpus-Wide Scale-Invariant Narrative Density Means (129 Works)
+### Corpus-Wide Scale-Invariant Narrative Density Means (243 Works)
 
 - **Mean Boyd et al. (2020) Staging Ratio**: `0.5822`
 - **Mean MATTR (200-word Lexical Richness)**: `0.626`
