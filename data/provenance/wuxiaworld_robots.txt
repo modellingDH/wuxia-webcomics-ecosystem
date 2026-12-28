@@ -1,0 +1,10 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow: /account-locked
+Disallow: /profile
+Disallow: /manage
+Disallow: /auth
+Disallow: /account
+Disallow: /maintenance
+
+Sitemap: https://www.wuxiaworld.com/sitemap.xml

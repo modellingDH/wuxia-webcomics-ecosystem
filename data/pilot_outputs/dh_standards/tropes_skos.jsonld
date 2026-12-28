@@ -1,0 +1,90 @@
+{
+  "@context": {
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@graph": [
+    {
+      "@id": "urn:webnovels:scheme:tropes",
+      "@type": "skos:ConceptScheme",
+      "dcterms:title": "Webnovel World-Mechanics & Emergent Tropes Taxonomy (TV Tropes Blueprint)"
+    },
+    {
+      "@id": "urn:webnovels:trope:em-fast-forwarded-cultivation",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Fast-Forwarded Cultivation Onboarding",
+      "skos:altLabel": [
+        "Qi Refining",
+        "Qi Condensation",
+        "Foundation Establishment",
+        "Dantian",
+        "Spirit Stones"
+      ],
+      "skos:scopeNote": "Later cultivation webnovels skip explaining realms, Dantians, and Spirit Stones by relying on readers' prior genre literacy.",
+      "skos:definition": "In mature agonistic xianxia ecosystems, authors omit multi-paragraph definitions of Qi Refining, Foundation Establishment, and Dantian mechanics. Terms are deployed immediately in Chapter 1 action or compressed into gamified UI prompts, outsourcing worldbuilding onboarding to earlier canonical works.",
+      "skos:broader": [
+        "urn:tvtropes:main:cultivation",
+        "urn:tvtropes:main:xianxia"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:em-regression-gate-speedrun",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Regression Gate Speedrun",
+      "skos:altLabel": [
+        "Dungeon Gate",
+        "Status",
+        "S-Rank",
+        "E-Rank",
+        "Awakened"
+      ],
+      "skos:scopeNote": "A protagonist regresses minutes before the first Dungeon Gate opens and exploits reader-known System rules immediately.",
+      "skos:definition": "Built atop the Korean Hunter/Dungeon Gate substrate popularized in the mid-2010s, later works drop the protagonist directly into a pre-apocalypse countdown with a live [Status] UI, skipping all explanation of Dungeon Gates, Awakened ranks, and mana crystals.",
+      "skos:broader": [
+        "urn:tvtropes:main:litrpg",
+        "urn:tvtropes:main:peggysue",
+        "urn:tvtropes:main:gamesystem"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:tvt-cultivation",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Cultivation",
+      "skos:altLabel": [
+        "cultivation",
+        "qi refining",
+        "qi condensation",
+        "dantian"
+      ],
+      "skos:scopeNote": "A martial-mystical training progression where practitioners refine spiritual energy through discrete realms.",
+      "skos:definition": "Originating in Daoist internal alchemy and popularized in Chinese Xianxia webnovels, characters meditate and absorb spiritual energy to ascend mortal limits.",
+      "skos:broader": [
+        "urn:tvtropes:main:wuxia",
+        "urn:tvtropes:main:xianxia",
+        "urn:tvtropes:main:powerlevels"
+      ],
+      "dcterms:source": "tvtropes"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-28">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="6" title="evidence_type" type="string" />
+      <attribute id="7" title="relation_type" type="string" />
+      <attribute id="8" title="shared_element" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="author" type="string" />
+      <attribute id="1" title="original_language" type="string" />
+      <attribute id="2" title="original_year" type="long" />
+      <attribute id="3" title="word_count" type="long" />
+      <attribute id="4" title="popularity_rank" type="long" />
+      <attribute id="5" title="cluster_id" type="string" />
+    </attributes>
+    <nodes>
+      <node id="mortal-dao-2008" label="Record of the Mortal Dao">
+        <attvalues>
+          <attvalue for="0" value="Wang Yu-Style" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2008" />
+          <attvalue for="3" value="122" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+      <node id="seal-heavens-2014" label="Sealing the Nine Heavens">
+        <attvalues>
+          <attvalue for="0" value="Er Gen-Style" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="66" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+      <node id="solo-gates-2016" label="Awakening of the Lone Hunter">
+        <attvalues>
+          <attvalue for="0" value="Chugong-Style" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="58" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="cluster-02" />
+        </attvalues>
+      </node>
+      <node id="sign-in-sect-2020" label="Signing In at the Sword Sect for Ten Thousand Years">
+        <attvalues>
+          <attvalue for="0" value="Qidian Fast-Paced Author" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="73" />
+          <attvalue for="4" value="28" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+      <node id="regressed-necromancer-2021" label="The Regressed S-Rank Necromancer">
+        <attvalues>
+          <attvalue for="0" value="Munpia Rival" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="44" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="cluster-02" />
+        </attvalues>
+      </node>
+      <node id="clockwork-sea-2021" label="Chronicles of the Clockwork Sea">
+        <attvalues>
+          <attvalue for="0" value="Independent Author" />
+          <attvalue for="1" value="en" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="38" />
+          <attvalue for="4" value="120" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="unreferenced-jade-2022" label="Jade Pavilion Alchemist">
+        <attvalues>
+          <attvalue for="0" value="New Wave Author" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="56" />
+          <attvalue for="4" value="65" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="mortal-dao-2008" target="seal-heavens-2014" id="0" weight="0.925">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="system_clone" />
+          <attvalue for="8" value="system_clone" />
+        </attvalues>
+      </edge>
+      <edge source="mortal-dao-2008" target="sign-in-sect-2020" id="1" weight="0.925">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="borrowing" />
+          <attvalue for="8" value="borrowing" />
+        </attvalues>
+      </edge>
+      <edge source="mortal-dao-2008" target="unreferenced-jade-2022" id="2" weight="0.28">
+        <attvalues>
+          <attvalue for="6" value="mechanic_expansion" />
+          <attvalue for="7" value="shared_subgenre" />
+          <attvalue for="8" value="synopsis_and_tag_mechanics" />
+        </attvalues>
+      </edge>
+      <edge source="seal-heavens-2014" target="sign-in-sect-2020" id="3" weight="0.925">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="borrowing" />
+          <attvalue for="8" value="borrowing" />
+        </attvalues>
+      </edge>
+      <edge source="solo-gates-2016" target="regressed-necromancer-2021" id="4" weight="0.925">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="borrowing" />
+          <attvalue for="8" value="borrowing" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

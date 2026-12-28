@@ -1,0 +1,806 @@
+{
+  "@context": {
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@graph": [
+    {
+      "@id": "urn:webnovels:scheme:tropes",
+      "@type": "skos:ConceptScheme",
+      "dcterms:title": "Webnovel World-Mechanics & Emergent Tropes Taxonomy (TV Tropes Blueprint)"
+    },
+    {
+      "@id": "urn:webnovels:trope:face-slapping-young-master",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Arrogant Young Master & Face-Slapping Loop",
+      "skos:altLabel": [
+        "young master",
+        "courting death",
+        "face-slap",
+        "face slap",
+        "slap",
+        "giving face",
+        "jade beauty",
+        "broken engagement",
+        "trash"
+      ],
+      "skos:scopeNote": "Recurring escalation cycle where aristocratic bullies provoke the hidden-power MC and suffer public humiliation.",
+      "skos:definition": "Signature serialized pacing engine in Chinese webnovels: 'courting death', broken engagements, auction-house clashes, and escalating clan elders.",
+      "skos:broader": [
+        "urn:tvtropes:main:asskickingleadstoleadership",
+        "urn:tvtropes:main:laserguidedkarma"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:constellation-sponsor-stream",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Constellation Sponsors & Cosmic Livestream Economy",
+      "skos:altLabel": [
+        "constellation",
+        "sponsor",
+        "scenario",
+        "coins",
+        "dokkaebi",
+        "indirect message",
+        "star stream",
+        "stigma"
+      ],
+      "skos:scopeNote": "Transcendent mythological entities ('Constellations') watch mortals survive and donate coins/stigmata.",
+      "skos:definition": "Signature Korean webnovel mechanic (Omniscient Reader's Viewpoint lineage) fusing apocalyptic survival scenarios with Twitch-style divine patronage.",
+      "skos:broader": [
+        "urn:tvtropes:main:godsneedprayerbadly",
+        "urn:tvtropes:main:deadlygame"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:sign-in-checkin-speedrun",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Daily Sign-In / Check-In Location Speedrun",
+      "skos:altLabel": [
+        "sign-in",
+        "sign in",
+        "check-in",
+        "check in",
+        "signed in",
+        "reward obtained"
+      ],
+      "skos:scopeNote": "Protagonist gains top-tier cultivation rewards by silently signing in at famous lore locations.",
+      "skos:definition": "Sub-genre mechanic that aggressively fast-forwards power scaling by rewarding passive check-ins at sacred sites while avoiding conflict.",
+      "skos:broader": [
+        "urn:tvtropes:main:instantexpert",
+        "urn:tvtropes:main:storybreakerpower"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:system-ui-status-screen",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Diegetic System UI & [Status] Notifications",
+      "skos:altLabel": [
+        "[status",
+        "[system",
+        "[ding",
+        "status window",
+        "system notification",
+        "quest completed",
+        "attribute point",
+        "cheat system"
+      ],
+      "skos:scopeNote": "Floating holographic system interface issuing quests, [Ding!] alerts, and stat allocations.",
+      "skos:definition": "A diegetic game-like System bound to the protagonist (or all humans), surfacing bracketed notifications and instant skill-leveling.",
+      "skos:broader": [
+        "urn:tvtropes:main:gamesystem",
+        "urn:tvtropes:main:interfacescrew"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:tower-floor-climber",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Dimensional Tower Climbing Substrate",
+      "skos:altLabel": [
+        "tower",
+        "floor",
+        "tutorial",
+        "climber",
+        "boss room",
+        "clear the floor",
+        "99th floor",
+        "100th floor"
+      ],
+      "skos:scopeNote": "Challengers ascend a multi-floor cosmic tower with floor bosses, tutorials, and reward shops.",
+      "skos:definition": "Shared vertical progression substrate where humanity or chosen climbers ascend numbered floors (Tutorial → 1st Floor → 99th/100th Floor).",
+      "skos:broader": [
+        "urn:tvtropes:main:towerofbabel",
+        "urn:tvtropes:main:dungeoncrawling"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:hunter-gate-awakening",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Dungeon Gates, Hunter Guilds & Rank Awakening",
+      "skos:altLabel": [
+        "hunter",
+        "dungeon gate",
+        "awakened",
+        "s-rank",
+        "f-rank",
+        "e-rank",
+        "hunter association",
+        "mana stone",
+        "raid",
+        "gate break"
+      ],
+      "skos:scopeNote": "Modern Earth invaded by dimensional dungeon gates, producing Awakened Hunters ranked E through S.",
+      "skos:definition": "Standardized Korean urban-fantasy substrate where portals/gates open across contemporary cities, managed by Hunter Associations and corporate guilds.",
+      "skos:broader": [
+        "urn:tvtropes:main:dungeoncrawling",
+        "urn:tvtropes:main:masquerade"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:eldritch-sequence-madness-arc",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Eldritch Sequence Ascension & Cosmic Madness",
+      "skos:altLabel": [
+        "sequence",
+        "potion",
+        "lose control",
+        "outer god",
+        "beyonder",
+        "corruption",
+        "eldritch",
+        "madness",
+        "occult",
+        "tarot"
+      ],
+      "skos:scopeNote": "Advancing through occult potion/pathway sequences risks losing control to Outer Gods and cosmic corruption.",
+      "skos:definition": "Diagnostic plot arc fusing Victorian/occult mystery with progression where every power-up brings existential madness (Lord of the Mysteries lineage).",
+      "skos:broader": [
+        "urn:tvtropes:main:cosmichorrorstory",
+        "urn:tvtropes:main:sanityslippage"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:fate-overlord-escape-arc",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Escaping a Cosmic Fate-Controlling Overlord",
+      "skos:altLabel": [
+        "heaven's will",
+        "sage emperor",
+        "fate gu",
+        "sever fate",
+        "defy fate",
+        "destiny",
+        "cycle of reincarnation",
+        "overlord",
+        "seat of light",
+        "karma"
+      ],
+      "skos:scopeNote": "Regression/cultivation is not merely power-ups, but a desperate struggle to escape a looming cosmic overlord controlling fate.",
+      "skos:definition": "Diagnostic root-cause plot arc linking works where an apex entity (Sage Emperor, Heaven's Will, Seat of Light) manipulates timelines/destiny and the MC uses loops/defiance to break free.",
+      "skos:broader": [
+        "urn:tvtropes:main:screwdestiny",
+        "urn:tvtropes:main:cosmichorrorstory"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:heavenly-tribulation-ascension",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Heavenly Lightning Tribulation & Upper-Realm Ascension",
+      "skos:altLabel": [
+        "tribulation",
+        "heavenly lightning",
+        "ascend",
+        "ascension",
+        "upper realm",
+        "immortal realm",
+        "defy the heavens",
+        "mortal realm"
+      ],
+      "skos:scopeNote": "Defying the Heavens triggers divine lightning trials and multi-plane vertical ascension.",
+      "skos:definition": "Cosmological escalation mechanic resetting power stakes as the protagonist ascends from a mortal realm to immortal/divine planes.",
+      "skos:broader": [
+        "urn:tvtropes:main:ascendtoahigherplaneofexistence",
+        "urn:tvtropes:main:powercreep"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:cheat-artifact-bottle",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Hidden Growth Artifact / Ring Grandpa",
+      "skos:altLabel": [
+        "mysterious bottle",
+        "green bottle",
+        "ancient ring",
+        "spirit in the ring",
+        "mysterious bead",
+        "copper mirror",
+        "pendant",
+        "treasure"
+      ],
+      "skos:scopeNote": "A humble or crippled protagonist obtains a secret relic (green bottle, ring spirit, pearl) that accelerates growth.",
+      "skos:definition": "Foundational Xianxia equalizer (RMJI's green bottle, BTTH's ring elder Yao Lao, ISSTH's copper mirror) allowing low-talent MCs to outpace geniuses.",
+      "skos:broader": [
+        "urn:tvtropes:main:artifactofpower",
+        "urn:tvtropes:main:mentoroccupationalhazard"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:hidden-class-economy-disruption",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Hidden-Class Disruption of Global VRMMO Economy",
+      "skos:altLabel": [
+        "hidden class",
+        "legendary class",
+        "debt",
+        "guild monopoly",
+        "auction house",
+        "world message",
+        "satisfy",
+        "real money"
+      ],
+      "skos:scopeNote": "Indebted protagonist exploits a hidden/undervalued VRMMO class to upend mega-guilds and real-world debt.",
+      "skos:definition": "Diagnostic structural premise linking Moonlight Sculptor (2007), Rebirth of the Thief (2010), and Overgeared (2014): real-world financial desperation solved by breaking a global VRMMO's economic balance.",
+      "skos:broader": [
+        "urn:tvtropes:main:ragstoriches",
+        "urn:tvtropes:main:gamebreaker"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:historic-murim-sects",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Historic Murim Institutions (Nine Great Sects & Demon Cult)",
+      "skos:altLabel": [
+        "wudang",
+        "shaolin",
+        "mount hua",
+        "hua sect",
+        "tang clan",
+        "beggar sect",
+        "heavenly demon",
+        "demon cult",
+        "demonic cult",
+        "orthodox sect",
+        "unorthodox"
+      ],
+      "skos:scopeNote": "Shared institutional map of Shaolin, Wudang, Mount Hua, Tang Clan, Beggar's Sect, and Heavenly Demon Cult.",
+      "skos:definition": "Canonized from Jin Yong and Korean Sin-Muhyeop, this institutional geography allows authors to fast-forward political factions immediately—raising the test of Coexistent Shared History vs. Counterfactual Rewrite.",
+      "skos:broader": [
+        "urn:tvtropes:main:wuxia",
+        "urn:tvtropes:main:absurdlypowerfulstudentcouncil"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:ai-chip-bio-optimizer",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Implanted AI Chip / Quantitative Bio-Optimizer",
+      "skos:altLabel": [
+        "a.i. chip",
+        "ai chip",
+        "bio-chip",
+        "chip",
+        "scan complete",
+        "simulation",
+        "beep!",
+        "data analysis"
+      ],
+      "skos:scopeNote": "A sci-fi bio-chip transmigrates with the MC into a magic/cultivation world, turning mysticism into data.",
+      "skos:definition": "Signature mechanic of Warlock of the Magus World and its descendants, scanning spells, bloodlines, and alchemy into exact percentage simulations.",
+      "skos:broader": [
+        "urn:tvtropes:main:magitek",
+        "urn:tvtropes:main:smartprotagonist"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:infinite-flow-instance-worlds",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Infinite Flow / Survival Instance Multiverse",
+      "skos:altLabel": [
+        "infinite flow",
+        "main god",
+        "instance",
+        "survival game",
+        "mission failed",
+        "horror movie",
+        "reincarnator",
+        "points exchange"
+      ],
+      "skos:scopeNote": "Participants are pulled into deadly movie/horror/fantasy instance worlds by a Main God Space.",
+      "skos:definition": "Pioneered by Terror Infinity (2007), combining hub-world upgrades with rotating survival scenarios across disparate genre worlds.",
+      "skos:broader": [
+        "urn:tvtropes:main:deadlygame",
+        "urn:tvtropes:main:massivemultiplayercrossover"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:crafting-blacksmith-class",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Legendary Crafting / Blacksmith Class Exploit",
+      "skos:altLabel": [
+        "blacksmith",
+        "forge",
+        "forging",
+        "sculptor",
+        "crafting",
+        "legendary item",
+        "anvil",
+        "hammer",
+        "production class"
+      ],
+      "skos:scopeNote": "Protagonist turns a non-combat production class (blacksmith, sculptor, enchanter) into an apex build.",
+      "skos:definition": "Mechanic where crafting mastery grants combat stats, mythic gear, and market dominance over traditional combat classes.",
+      "skos:broader": [
+        "urn:tvtropes:main:ultimateblacksmith",
+        "urn:tvtropes:main:itemcrafting"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:orthodoxy-vs-demon-cult-war",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Orthodox Murim Alliance vs. Heavenly Demon Cult War",
+      "skos:altLabel": [
+        "murim alliance",
+        "heavenly demon cult",
+        "blood cult",
+        "unorthodox faction",
+        "orthodox alliance",
+        "great war",
+        "heavenly demon"
+      ],
+      "skos:scopeNote": "Macro-historical conflict between the Nine Great Sects / Murim Alliance and the Heavenly Demon Cult.",
+      "skos:definition": "Diagnostic institutional plot arc testing whether multiple Murim serials coexist in a shared historical timeline or rewrite the same Demon Cult war counterfactually.",
+      "skos:broader": [
+        "urn:tvtropes:main:goodversusevil",
+        "urn:tvtropes:main:wuxia"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:sect-hierarchy-jade-slips",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Outer/Inner/Core Sect Hierarchy & Jade Slips",
+      "skos:altLabel": [
+        "outer disciple",
+        "inner disciple",
+        "core disciple",
+        "sect master",
+        "elder",
+        "jade slip",
+        "sect tournament",
+        "contribution point"
+      ],
+      "skos:scopeNote": "Meritocratic sect ladder (Outer, Inner, Core disciples, Elders) with contribution points and jade-slip manuals.",
+      "skos:definition": "Institutional convention inside cultivation worlds governing sect tournaments, forbidden grounds, contribution halls, and spiritual-sense jade slips.",
+      "skos:broader": [
+        "urn:tvtropes:main:wizardingschool",
+        "urn:tvtropes:main:rankinflation"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:alchemy-artifact-refining",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Pill Alchemy, Spirit Herbs & Artifact Refining",
+      "skos:altLabel": [
+        "pill",
+        "alchemy",
+        "alchemist",
+        "spirit stone",
+        "cauldron",
+        "talisman",
+        "elixir",
+        "herb",
+        "artifact",
+        "refining"
+      ],
+      "skos:scopeNote": "Material economy of medicinal pills, spirit stones, cauldrons, and talismans powering cultivation.",
+      "skos:definition": "Shared cultivation resource substrate where alchemy grades, pill tribulations, spirit stones, and flying-sword forging anchor economic advancement.",
+      "skos:broader": [
+        "urn:tvtropes:main:alchemyismagic",
+        "urn:tvtropes:main:itemcrafting"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:body-possession-transmigration",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Possession into Cannon-Fodder / Novel Extra Body",
+      "skos:altLabel": [
+        "extra",
+        "possessed",
+        "novel i read",
+        "original plot",
+        "cannon fodder",
+        "villainess",
+        "trash of the",
+        "transmigrated into"
+      ],
+      "skos:scopeNote": "Reader wakes up inside the body of a minor extra, trash noble, or doomed villain from a novel they read.",
+      "skos:definition": "Meta-fictional transmigration mechanic enabling instant plot-knowledge leverage without full time-loop mechanics.",
+      "skos:broader": [
+        "urn:tvtropes:main:trappedintvland",
+        "urn:tvtropes:main:genresavvy"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:qi-meridian-ladder",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Qi Refining → Golden Core → Nascent Soul Ladder",
+      "skos:altLabel": [
+        "dantian",
+        "meridian",
+        "qi refining",
+        "qi condensation",
+        "foundation establishment",
+        "golden core",
+        "nascent soul",
+        "soul formation"
+      ],
+      "skos:scopeNote": "Standardized Daoist cultivation realm hierarchy popularized by Piao Miao Zhi Lu (2003) and RMJI (2008).",
+      "skos:definition": "Shared multi-stage power substrate (Qi Condensation/Refining, Foundation Establishment, Golden Core, Nascent Soul, Soul Formation) stored in the Dantian and meridians, allowing later authors to skip exposition.",
+      "skos:broader": [
+        "urn:tvtropes:main:cultivation",
+        "urn:tvtropes:main:powerlevels"
+      ],
+      "dcterms:source": "emergent"
+    },
+    {
+      "@id": "urn:webnovels:trope:cultivation-domain",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Cultivation / Xianxia Domain",
+      "skos:altLabel": [
+        "cultivation",
+        "xianxia",
+        "xuanhuan",
+        "immortal",
+        "dao",
+        "spiritual energy",
+        "cultivator"
+      ],
+      "skos:scopeNote": "Broad East Asian fantasy macro-genre centered on Daoist spiritual progression toward immortality.",
+      "skos:definition": "Macro-domain encompassing Xianxia and Xuanhuan works where characters absorb Qi/spiritual energy to ascend mortal limits. Too broad to establish intertextual lineage on its own.",
+      "skos:broader": [
+        "urn:tvtropes:main:xianxia",
+        "urn:tvtropes:main:wuxia"
+      ],
+      "dcterms:source": "tvtropes"
+    },
+    {
+      "@id": "urn:webnovels:trope:vrmmo-capsule-world",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Full-Dive VRMMO Capsule & Global Gaming Economy",
+      "skos:altLabel": [
+        "vrmmo",
+        "capsule",
+        "virtual reality",
+        "in-game",
+        "npc",
+        "guild war",
+        "log in",
+        "login",
+        "mmorpg",
+        "player"
+      ],
+      "skos:scopeNote": "Near-future Earth where billions play a hyper-realistic VRMMO capsule game with real-money exchange.",
+      "skos:definition": "Shared diegetic substrate where in-game gold converts to real currency, pro-gamers are celebrities, and AI-run NPCs possess near-sentience (Moonlight Sculptor → Overgeared → Rebirth of the Thief).",
+      "skos:broader": [
+        "urn:tvtropes:main:virtualreality",
+        "urn:tvtropes:main:mmorpg"
+      ],
+      "dcterms:source": "tvtropes"
+    },
+    {
+      "@id": "urn:webnovels:trope:magic-academy-nobility",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Imperial Magic Academy & Mana Circles",
+      "skos:altLabel": [
+        "academy",
+        "mana circle",
+        "aura",
+        "archmage",
+        "duke",
+        "empire",
+        "noble",
+        "knight",
+        "swordmaster"
+      ],
+      "skos:scopeNote": "Pseudo-European fantasy world with mana-circle mages, sword aura masters, and aristocratic academies.",
+      "skos:definition": "Standardized Korean/Western fantasy substrate combining circle-based magic (1st–9th Circle), Aura Blade knights, and noble-house academy politics.",
+      "skos:broader": [
+        "urn:tvtropes:main:wizardingschool",
+        "urn:tvtropes:main:standardfantasysetting"
+      ],
+      "dcterms:source": "tvtropes"
+    },
+    {
+      "@id": "urn:webnovels:trope:litrpg-gamelit-domain",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "LitRPG / GameLit Domain",
+      "skos:altLabel": [
+        "litrpg",
+        "gamelit",
+        "level up",
+        "exp",
+        "stats",
+        "skill tree",
+        "mana",
+        "hp"
+      ],
+      "skos:scopeNote": "Narrative structured explicitly around RPG levels, stats, classes, and game mechanics.",
+      "skos:definition": "Macro-domain where characters experience quantified stats, experience points, levels, and skill trees.",
+      "skos:broader": [
+        "urn:tvtropes:main:rpgmechanicsverse"
+      ],
+      "dcterms:source": "tvtropes"
+    },
+    {
+      "@id": "urn:webnovels:trope:murim-wuxia-domain",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Murim / Wuxia Martial World",
+      "skos:altLabel": [
+        "murim",
+        "jianghu",
+        "wuxia",
+        "martial world",
+        "martial arts",
+        "internal energy",
+        "martial artist"
+      ],
+      "skos:scopeNote": "Martial arts underworld (Jianghu / Murim) governed by sects, clans, and internal energy.",
+      "skos:definition": "Broad Chinese Wuxia and Korean Murim macro-domain centered on martial artists, swordsmanship, and sect politics.",
+      "skos:broader": [
+        "urn:tvtropes:main:wuxia"
+      ],
+      "dcterms:source": "tvtropes"
+    },
+    {
+      "@id": "urn:webnovels:trope:portal-isekai-domain",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Portal Fantasy / Transmigration Domain",
+      "skos:altLabel": [
+        "isekai",
+        "transmigrat",
+        "reincarnat",
+        "other world",
+        "summoned",
+        "transported to another world"
+      ],
+      "skos:scopeNote": "Protagonist is transported, summoned, or reincarnated into another world or novel.",
+      "skos:definition": "Broad portal fantasy / isekai / transmigration domain bridging modern Earth literacy with a secondary world.",
+      "skos:broader": [
+        "urn:tvtropes:main:trappedinanotherworld"
+      ],
+      "dcterms:source": "tvtropes"
+    },
+    {
+      "@id": "urn:webnovels:trope:time-loop-regression",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Regression / Second-Chance Timeline Loop",
+      "skos:altLabel": [
+        "regress",
+        "regressor",
+        "go back in time",
+        "past life",
+        "previous life",
+        "second chance",
+        "time loop",
+        "reborn",
+        "returned to the past"
+      ],
+      "skos:scopeNote": "Protagonist dies or reaches an apocalyptic end and returns to an earlier point with future memories.",
+      "skos:definition": "Temporal-reset mechanic allowing the protagonist to monopolize hidden opportunities, prevent betrayals, and speedrun power scaling.",
+      "skos:broader": [
+        "urn:tvtropes:main:peggysue",
+        "urn:tvtropes:main:groundhogdayloop"
+      ],
+      "dcterms:source": "tvtropes"
+    },
+    {
+      "@id": "urn:webnovels:trope:ruthless-pragmatic-mc",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "skos:inScheme": {
+        "@id": "urn:webnovels:scheme:tropes"
+      },
+      "skos:prefLabel": "Ruthless / Pragmatic / Villainous Protagonist",
+      "skos:altLabel": [
+        "ruthless",
+        "cold-blooded",
+        "villain",
+        "pragmatic",
+        "shameless",
+        "scheming",
+        "benefits",
+        "anti-hero",
+        "evil mc"
+      ],
+      "skos:scopeNote": "Protagonist rejects heroic morality, acting purely on cold self-interest, schemes, and survival.",
+      "skos:definition": "Anti-heroic or villainous protagonist archetype (Reverend Insanity, Warlock of the Magus World, The Devil Butler) driving reader migration when censored.",
+      "skos:broader": [
+        "urn:tvtropes:main:villainprotagonist",
+        "urn:tvtropes:main:pragmaticvillainy"
+      ],
+      "dcterms:source": "tvtropes"
+    }
+  ]
+}

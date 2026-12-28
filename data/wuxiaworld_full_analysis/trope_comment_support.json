@@ -1,0 +1,736 @@
+{
+  "generated_at_utc": "2026-12-28T14:50:59.755170+00:00",
+  "novels_scanned": 255,
+  "tropes_populated": 28,
+  "novel_trope_links": 3521,
+  "comments_scanned": 363,
+  "channel_breakdown": {
+    "comments": 71,
+    "text+comments": 63,
+    "text": 2383,
+    "tags+comments": 12,
+    "text+tags": 622,
+    "text+tags+comments": 49,
+    "tags": 321
+  },
+  "tropes": [
+    {
+      "trope_id": "litrpg-gamelit-domain",
+      "canonical_name": "LitRPG / GameLit Domain",
+      "trope_tier": 0,
+      "analytical_role": "macro_domain",
+      "works_total": 243,
+      "works_text": 242,
+      "works_tags_synopsis": 72,
+      "works_comment_corroborated": 18,
+      "works_multi_channel": 83,
+      "comment_mentions": 28,
+      "sample_works": [
+        "Child of Light",
+        "Etranger",
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon"
+      ],
+      "median_first_word_offset": 373
+    },
+    {
+      "trope_id": "cultivation-domain",
+      "canonical_name": "Cultivation / Xianxia Domain",
+      "trope_tier": 0,
+      "analytical_role": "macro_domain",
+      "works_total": 154,
+      "works_text": 132,
+      "works_tags_synopsis": 123,
+      "works_comment_corroborated": 22,
+      "works_multi_channel": 111,
+      "comment_mentions": 108,
+      "sample_works": [
+        "Child of Light",
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens"
+      ],
+      "median_first_word_offset": 1073
+    },
+    {
+      "trope_id": "portal-isekai-domain",
+      "canonical_name": "Portal Fantasy / Transmigration Domain",
+      "trope_tier": 0,
+      "analytical_role": "macro_domain",
+      "works_total": 141,
+      "works_text": 121,
+      "works_tags_synopsis": 38,
+      "works_comment_corroborated": 16,
+      "works_multi_channel": 31,
+      "comment_mentions": 30,
+      "sample_works": [
+        "Child of Light",
+        "Etranger",
+        "Terror Infinity",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens"
+      ],
+      "median_first_word_offset": 2050
+    },
+    {
+      "trope_id": "murim-wuxia-domain",
+      "canonical_name": "Murim / Wuxia Martial World",
+      "trope_tier": 0,
+      "analytical_role": "macro_domain",
+      "works_total": 123,
+      "works_text": 100,
+      "works_tags_synopsis": 43,
+      "works_comment_corroborated": 19,
+      "works_multi_channel": 37,
+      "comment_mentions": 52,
+      "sample_works": [
+        "Child of Light",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Renegade Immortal",
+        "D.I.O"
+      ],
+      "median_first_word_offset": 2157
+    },
+    {
+      "trope_id": "hunter-gate-awakening",
+      "canonical_name": "Dungeon Gates, Hunter Guilds & Rank Awakening",
+      "trope_tier": 1,
+      "analytical_role": "substrate_convention",
+      "works_total": 198,
+      "works_text": 193,
+      "works_tags_synopsis": 20,
+      "works_comment_corroborated": 7,
+      "works_multi_channel": 22,
+      "comment_mentions": 16,
+      "sample_works": [
+        "Etranger",
+        "Terror Infinity",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Renegade Immortal",
+        "D.I.O",
+        "Physician, Not a Consort"
+      ],
+      "median_first_word_offset": 2152
+    },
+    {
+      "trope_id": "tower-floor-climber",
+      "canonical_name": "Dimensional Tower Climbing Substrate",
+      "trope_tier": 1,
+      "analytical_role": "substrate_convention",
+      "works_total": 198,
+      "works_text": 197,
+      "works_tags_synopsis": 11,
+      "works_comment_corroborated": 3,
+      "works_multi_channel": 13,
+      "comment_mentions": 3,
+      "sample_works": [
+        "Child of Light",
+        "Etranger",
+        "Terror Infinity",
+        "Coiling Dragon",
+        "Renegade Immortal",
+        "D.I.O"
+      ],
+      "median_first_word_offset": 1980
+    },
+    {
+      "trope_id": "alchemy-artifact-refining",
+      "canonical_name": "Pill Alchemy, Spirit Herbs & Artifact Refining",
+      "trope_tier": 1,
+      "analytical_role": "substrate_convention",
+      "works_total": 194,
+      "works_text": 181,
+      "works_tags_synopsis": 50,
+      "works_comment_corroborated": 11,
+      "works_multi_channel": 42,
+      "comment_mentions": 17,
+      "sample_works": [
+        "Child of Light",
+        "Etranger",
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon"
+      ],
+      "median_first_word_offset": 2637
+    },
+    {
+      "trope_id": "magic-academy-nobility",
+      "canonical_name": "Imperial Magic Academy & Mana Circles",
+      "trope_tier": 1,
+      "analytical_role": "substrate_convention",
+      "works_total": 194,
+      "works_text": 185,
+      "works_tags_synopsis": 41,
+      "works_comment_corroborated": 10,
+      "works_multi_channel": 39,
+      "comment_mentions": 13,
+      "sample_works": [
+        "Child of Light",
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens"
+      ],
+      "median_first_word_offset": 1207
+    },
+    {
+      "trope_id": "qi-meridian-ladder",
+      "canonical_name": "Qi Refining → Golden Core → Nascent Soul Ladder",
+      "trope_tier": 1,
+      "analytical_role": "substrate_convention",
+      "works_total": 116,
+      "works_text": 73,
+      "works_tags_synopsis": 94,
+      "works_comment_corroborated": 0,
+      "works_multi_channel": 51,
+      "comment_mentions": 0,
+      "sample_works": [
+        "Child of Light",
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens"
+      ],
+      "median_first_word_offset": 3227
+    },
+    {
+      "trope_id": "sect-hierarchy-jade-slips",
+      "canonical_name": "Outer/Inner/Core Sect Hierarchy & Jade Slips",
+      "trope_tier": 1,
+      "analytical_role": "substrate_convention",
+      "works_total": 110,
+      "works_text": 110,
+      "works_tags_synopsis": 2,
+      "works_comment_corroborated": 0,
+      "works_multi_channel": 2,
+      "comment_mentions": 0,
+      "sample_works": [
+        "Child of Light",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens",
+        "Renegade Immortal",
+        "City of Sin"
+      ],
+      "median_first_word_offset": 2497
+    },
+    {
+      "trope_id": "vrmmo-capsule-world",
+      "canonical_name": "Full-Dive VRMMO Capsule & Global Gaming Economy",
+      "trope_tier": 1,
+      "analytical_role": "substrate_convention",
+      "works_total": 63,
+      "works_text": 57,
+      "works_tags_synopsis": 29,
+      "works_comment_corroborated": 7,
+      "works_multi_channel": 28,
+      "comment_mentions": 10,
+      "sample_works": [
+        "Terror Infinity",
+        "D.I.O",
+        "City of Sin",
+        "Rebirth of the Thief Who Roamed the World",
+        "Show Me The Money",
+        "Dragon War God"
+      ],
+      "median_first_word_offset": 1273
+    },
+    {
+      "trope_id": "historic-murim-sects",
+      "canonical_name": "Historic Murim Institutions (Nine Great Sects & Demon Cult)",
+      "trope_tier": 1,
+      "analytical_role": "substrate_convention",
+      "works_total": 30,
+      "works_text": 24,
+      "works_tags_synopsis": 7,
+      "works_comment_corroborated": 4,
+      "works_multi_channel": 5,
+      "comment_mentions": 4,
+      "sample_works": [
+        "Rebirth of the Thief Who Roamed the World",
+        "Desolate Era",
+        "Skyfire Avenue",
+        "Demoness's Art of Vengeance",
+        "Descent of the Demon Master",
+        "Refining the Mountains and Rivers"
+      ],
+      "median_first_word_offset": 2474
+    },
+    {
+      "trope_id": "crafting-blacksmith-class",
+      "canonical_name": "Legendary Crafting / Blacksmith Class Exploit",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 208,
+      "works_text": 196,
+      "works_tags_synopsis": 42,
+      "works_comment_corroborated": 6,
+      "works_multi_channel": 34,
+      "comment_mentions": 12,
+      "sample_works": [
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens",
+        "Renegade Immortal"
+      ],
+      "median_first_word_offset": 3358
+    },
+    {
+      "trope_id": "body-possession-transmigration",
+      "canonical_name": "Possession into Cannon-Fodder / Novel Extra Body",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 204,
+      "works_text": 199,
+      "works_tags_synopsis": 21,
+      "works_comment_corroborated": 7,
+      "works_multi_channel": 22,
+      "comment_mentions": 7,
+      "sample_works": [
+        "Child of Light",
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens"
+      ],
+      "median_first_word_offset": 2518
+    },
+    {
+      "trope_id": "face-slapping-young-master",
+      "canonical_name": "Arrogant Young Master & Face-Slapping Loop",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 166,
+      "works_text": 160,
+      "works_tags_synopsis": 23,
+      "works_comment_corroborated": 12,
+      "works_multi_channel": 27,
+      "comment_mentions": 16,
+      "sample_works": [
+        "Etranger",
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens"
+      ],
+      "median_first_word_offset": 2860
+    },
+    {
+      "trope_id": "ruthless-pragmatic-mc",
+      "canonical_name": "Ruthless / Pragmatic / Villainous Protagonist",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 150,
+      "works_text": 143,
+      "works_tags_synopsis": 14,
+      "works_comment_corroborated": 9,
+      "works_multi_channel": 16,
+      "comment_mentions": 14,
+      "sample_works": [
+        "Terror Infinity",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Battle Through the Heavens",
+        "Renegade Immortal",
+        "City of Sin",
+        "Heavenly Jewel Change"
+      ],
+      "median_first_word_offset": 4351
+    },
+    {
+      "trope_id": "heavenly-tribulation-ascension",
+      "canonical_name": "Heavenly Lightning Tribulation & Upper-Realm Ascension",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 136,
+      "works_text": 70,
+      "works_tags_synopsis": 103,
+      "works_comment_corroborated": 10,
+      "works_multi_channel": 45,
+      "comment_mentions": 14,
+      "sample_works": [
+        "Child of Light",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens",
+        "Renegade Immortal"
+      ],
+      "median_first_word_offset": 2455
+    },
+    {
+      "trope_id": "time-loop-regression",
+      "canonical_name": "Regression / Second-Chance Timeline Loop",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 129,
+      "works_text": 118,
+      "works_tags_synopsis": 41,
+      "works_comment_corroborated": 13,
+      "works_multi_channel": 39,
+      "comment_mentions": 20,
+      "sample_works": [
+        "Child of Light",
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens"
+      ],
+      "median_first_word_offset": 2012
+    },
+    {
+      "trope_id": "cheat-artifact-bottle",
+      "canonical_name": "Hidden Growth Artifact / Ring Grandpa",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 123,
+      "works_text": 113,
+      "works_tags_synopsis": 30,
+      "works_comment_corroborated": 0,
+      "works_multi_channel": 20,
+      "comment_mentions": 0,
+      "sample_works": [
+        "Terror Infinity",
+        "Talisman Emperor",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Battle Through the Heavens",
+        "Renegade Immortal"
+      ],
+      "median_first_word_offset": 3108
+    },
+    {
+      "trope_id": "constellation-sponsor-stream",
+      "canonical_name": "Constellation Sponsors & Cosmic Livestream Economy",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 107,
+      "works_text": 105,
+      "works_tags_synopsis": 3,
+      "works_comment_corroborated": 3,
+      "works_multi_channel": 4,
+      "comment_mentions": 3,
+      "sample_works": [
+        "Child of Light",
+        "Terror Infinity",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Renegade Immortal",
+        "D.I.O"
+      ],
+      "median_first_word_offset": 3676
+    },
+    {
+      "trope_id": "infinite-flow-instance-worlds",
+      "canonical_name": "Infinite Flow / Survival Instance Multiverse",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 58,
+      "works_text": 53,
+      "works_tags_synopsis": 5,
+      "works_comment_corroborated": 3,
+      "works_multi_channel": 2,
+      "comment_mentions": 6,
+      "sample_works": [
+        "Etranger",
+        "Terror Infinity",
+        "Coiling Dragon",
+        "Rebirth of the Thief Who Roamed the World",
+        "Killer Nights",
+        "The Charm of Soul Pets"
+      ],
+      "median_first_word_offset": 3798
+    },
+    {
+      "trope_id": "system-ui-status-screen",
+      "canonical_name": "Diegetic System UI & [Status] Notifications",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 45,
+      "works_text": 37,
+      "works_tags_synopsis": 10,
+      "works_comment_corroborated": 1,
+      "works_multi_channel": 3,
+      "comment_mentions": 1,
+      "sample_works": [
+        "Terror Infinity",
+        "D.I.O",
+        "Rebirth of the Thief Who Roamed the World",
+        "Show Me The Money",
+        "Overgeared",
+        "Gate of Revelation"
+      ],
+      "median_first_word_offset": 4719
+    },
+    {
+      "trope_id": "ai-chip-bio-optimizer",
+      "canonical_name": "Implanted AI Chip / Quantitative Bio-Optimizer",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 42,
+      "works_text": 27,
+      "works_tags_synopsis": 16,
+      "works_comment_corroborated": 5,
+      "works_multi_channel": 5,
+      "comment_mentions": 10,
+      "sample_works": [
+        "Child of Light",
+        "Terror Infinity",
+        "Coiling Dragon",
+        "Renegade Immortal",
+        "Rebirth of the Thief Who Roamed the World",
+        "Desolate Era"
+      ],
+      "median_first_word_offset": 3277
+    },
+    {
+      "trope_id": "sign-in-checkin-speedrun",
+      "canonical_name": "Daily Sign-In / Check-In Location Speedrun",
+      "trope_tier": 2,
+      "analytical_role": "unique_mechanic",
+      "works_total": 15,
+      "works_text": 15,
+      "works_tags_synopsis": 0,
+      "works_comment_corroborated": 0,
+      "works_multi_channel": 0,
+      "comment_mentions": 0,
+      "sample_works": [
+        "A Record of a Mortal’s Journey to Immortality",
+        "Renegade Immortal",
+        "Skyfire Avenue",
+        "Overlord of Blood and Iron",
+        "Record of a Thousand Lives",
+        "Barbarian Quest"
+      ],
+      "median_first_word_offset": 4392
+    },
+    {
+      "trope_id": "fate-overlord-escape-arc",
+      "canonical_name": "Escaping a Cosmic Fate-Controlling Overlord",
+      "trope_tier": 3,
+      "analytical_role": "diagnostic_plot_arc",
+      "works_total": 129,
+      "works_text": 60,
+      "works_tags_synopsis": 95,
+      "works_comment_corroborated": 3,
+      "works_multi_channel": 28,
+      "comment_mentions": 5,
+      "sample_works": [
+        "Child of Light",
+        "A Record of a Mortal’s Journey to Immortality",
+        "Coiling Dragon",
+        "Renegade Immortal",
+        "City of Sin",
+        "Heavenly Jewel Change"
+      ],
+      "median_first_word_offset": 3331
+    },
+    {
+      "trope_id": "eldritch-sequence-madness-arc",
+      "canonical_name": "Eldritch Sequence Ascension & Cosmic Madness",
+      "trope_tier": 3,
+      "analytical_role": "diagnostic_plot_arc",
+      "works_total": 127,
+      "works_text": 103,
+      "works_tags_synopsis": 41,
+      "works_comment_corroborated": 2,
+      "works_multi_channel": 19,
+      "comment_mentions": 2,
+      "sample_works": [
+        "Child of Light",
+        "Talisman Emperor",
+        "Renegade Immortal",
+        "City of Sin",
+        "Rebirth of the Thief Who Roamed the World",
+        "Killer Nights"
+      ],
+      "median_first_word_offset": 3904
+    },
+    {
+      "trope_id": "hidden-class-economy-disruption",
+      "canonical_name": "Hidden-Class Disruption of Global VRMMO Economy",
+      "trope_tier": 3,
+      "analytical_role": "diagnostic_plot_arc",
+      "works_total": 98,
+      "works_text": 84,
+      "works_tags_synopsis": 25,
+      "works_comment_corroborated": 4,
+      "works_multi_channel": 14,
+      "comment_mentions": 4,
+      "sample_works": [
+        "Child of Light",
+        "Talisman Emperor",
+        "D.I.O",
+        "Physician, Not a Consort",
+        "City of Sin",
+        "Rebirth of the Thief Who Roamed the World"
+      ],
+      "median_first_word_offset": 3480
+    },
+    {
+      "trope_id": "orthodoxy-vs-demon-cult-war",
+      "canonical_name": "Orthodox Murim Alliance vs. Heavenly Demon Cult War",
+      "trope_tier": 3,
+      "analytical_role": "diagnostic_plot_arc",
+      "works_total": 20,
+      "works_text": 19,
+      "works_tags_synopsis": 5,
+      "works_comment_corroborated": 0,
+      "works_multi_channel": 4,
+      "comment_mentions": 0,
+      "sample_works": [
+        "Descent of the Demon Master",
+        "The Regressor of Mount Hua",
+        "Barbarian Quest",
+        "Dungeon Predator",
+        "Necropolis Immortal",
+        "Praise the Orc"
+      ],
+      "median_first_word_offset": 2577
+    }
+  ],
+  "emergent_comment_candidates": [
+    {
+      "candidate_id": "translation-quality-note",
+      "cues": [
+        "translation",
+        "translator",
+        "mtl",
+        "machine translation",
+        "editing"
+      ],
+      "comment_mentions": 24,
+      "novel_spread": 13
+    },
+    {
+      "candidate_id": "harem-romance-subplot",
+      "cues": [
+        "harem",
+        "romance",
+        "waifu",
+        "female lead",
+        "love interest"
+      ],
+      "comment_mentions": 20,
+      "novel_spread": 11
+    },
+    {
+      "candidate_id": "bloodline-inheritance",
+      "cues": [
+        "bloodline",
+        "inheritance",
+        "legacy",
+        "ancient clan"
+      ],
+      "comment_mentions": 19,
+      "novel_spread": 12
+    },
+    {
+      "candidate_id": "slice-of-life-cozy",
+      "cues": [
+        "slice of life",
+        "comedic",
+        "comedy",
+        "wholesome",
+        "funny"
+      ],
+      "comment_mentions": 14,
+      "novel_spread": 9
+    },
+    {
+      "candidate_id": "power-creep-bloat",
+      "cues": [
+        "power creep",
+        "power scaling",
+        "powerscaling",
+        "repetitive",
+        "filler"
+      ],
+      "comment_mentions": 5,
+      "novel_spread": 5
+    },
+    {
+      "candidate_id": "op-mc-power-fantasy",
+      "cues": [
+        "op mc",
+        "overpowered",
+        "power fantasy",
+        "wish fulfillment",
+        "curb stomp"
+      ],
+      "comment_mentions": 5,
+      "novel_spread": 5
+    },
+    {
+      "candidate_id": "revenge-betrayal-arc",
+      "cues": [
+        "revenge",
+        "betrayal",
+        "betrayed",
+        "vengeance"
+      ],
+      "comment_mentions": 5,
+      "novel_spread": 2
+    },
+    {
+      "candidate_id": "info-dump-exposition",
+      "cues": [
+        "info dump",
+        "infodump",
+        "exposition",
+        "world building",
+        "worldbuilding"
+      ],
+      "comment_mentions": 4,
+      "novel_spread": 4
+    },
+    {
+      "candidate_id": "slow-burn-pacing",
+      "cues": [
+        "slow burn",
+        "slow pace",
+        "slow start",
+        "takes a while"
+      ],
+      "comment_mentions": 2,
+      "novel_spread": 2
+    },
+    {
+      "candidate_id": "necromancer-summoner",
+      "cues": [
+        "necromancer",
+        "undead",
+        "summoner",
+        "shadow monarch",
+        "skeleton"
+      ],
+      "comment_mentions": 2,
+      "novel_spread": 2
+    },
+    {
+      "candidate_id": "kingdom-sect-building",
+      "cues": [
+        "kingdom building",
+        "sect building",
+        "base building",
+        "clan building"
+      ],
+      "comment_mentions": 2,
+      "novel_spread": 1
+    }
+  ]
+}

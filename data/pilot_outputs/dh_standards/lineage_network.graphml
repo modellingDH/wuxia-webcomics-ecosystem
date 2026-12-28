@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d10" for="edge" attr.name="shared_element" attr.type="string"/>
+<key id="d9" for="edge" attr.name="relation_type" attr.type="string"/>
+<key id="d8" for="edge" attr.name="evidence_type" attr.type="string"/>
+<key id="d7" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d6" for="node" attr.name="cluster_id" attr.type="string"/>
+<key id="d5" for="node" attr.name="popularity_rank" attr.type="long"/>
+<key id="d4" for="node" attr.name="word_count" attr.type="long"/>
+<key id="d3" for="node" attr.name="original_year" attr.type="long"/>
+<key id="d2" for="node" attr.name="original_language" attr.type="string"/>
+<key id="d1" for="node" attr.name="author" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="mortal-dao-2008">
+  <data key="d0">Record of the Mortal Dao</data>
+  <data key="d1">Wang Yu-Style</data>
+  <data key="d2">zh</data>
+  <data key="d3">2008</data>
+  <data key="d4">122</data>
+  <data key="d5">12</data>
+  <data key="d6">cluster-01</data>
+</node>
+<node id="seal-heavens-2014">
+  <data key="d0">Sealing the Nine Heavens</data>
+  <data key="d1">Er Gen-Style</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">66</data>
+  <data key="d5">4</data>
+  <data key="d6">cluster-01</data>
+</node>
+<node id="solo-gates-2016">
+  <data key="d0">Awakening of the Lone Hunter</data>
+  <data key="d1">Chugong-Style</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">58</data>
+  <data key="d5">1</data>
+  <data key="d6">cluster-02</data>
+</node>
+<node id="sign-in-sect-2020">
+  <data key="d0">Signing In at the Sword Sect for Ten Thousand Years</data>
+  <data key="d1">Qidian Fast-Paced Author</data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">73</data>
+  <data key="d5">28</data>
+  <data key="d6">cluster-01</data>
+</node>
+<node id="regressed-necromancer-2021">
+  <data key="d0">The Regressed S-Rank Necromancer</data>
+  <data key="d1">Munpia Rival</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">44</data>
+  <data key="d5">15</data>
+  <data key="d6">cluster-02</data>
+</node>
+<node id="clockwork-sea-2021">
+  <data key="d0">Chronicles of the Clockwork Sea</data>
+  <data key="d1">Independent Author</data>
+  <data key="d2">en</data>
+  <data key="d3">2021</data>
+  <data key="d4">38</data>
+  <data key="d5">120</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="unreferenced-jade-2022">
+  <data key="d0">Jade Pavilion Alchemist</data>
+  <data key="d1">New Wave Author</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">56</data>
+  <data key="d5">65</data>
+  <data key="d6">cluster-01</data>
+</node>
+<edge source="mortal-dao-2008" target="seal-heavens-2014">
+  <data key="d7">0.925</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">system_clone</data>
+  <data key="d10">system_clone</data>
+</edge>
+<edge source="mortal-dao-2008" target="sign-in-sect-2020">
+  <data key="d7">0.925</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">borrowing</data>
+  <data key="d10">borrowing</data>
+</edge>
+<edge source="mortal-dao-2008" target="unreferenced-jade-2022">
+  <data key="d7">0.28</data>
+  <data key="d8">mechanic_expansion</data>
+  <data key="d9">shared_subgenre</data>
+  <data key="d10">synopsis_and_tag_mechanics</data>
+</edge>
+<edge source="seal-heavens-2014" target="sign-in-sect-2020">
+  <data key="d7">0.925</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">borrowing</data>
+  <data key="d10">borrowing</data>
+</edge>
+<edge source="solo-gates-2016" target="regressed-necromancer-2021">
+  <data key="d7">0.925</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">borrowing</data>
+  <data key="d10">borrowing</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,2967 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-28">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="6" title="evidence_type" type="string" />
+      <attribute id="7" title="relation_type" type="string" />
+      <attribute id="8" title="shared_element" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="author" type="string" />
+      <attribute id="1" title="original_language" type="string" />
+      <attribute id="2" title="original_year" type="long" />
+      <attribute id="3" title="word_count" type="long" />
+      <attribute id="4" title="popularity_rank" type="long" />
+      <attribute id="5" title="cluster_id" type="string" />
+    </attributes>
+    <nodes>
+      <node id="ww-child-of-light" label="Child of Light">
+        <attvalues>
+          <attvalue for="0" value="Tang Jia San Shao (唐家三少)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2004" />
+          <attvalue for="3" value="6939" />
+          <attvalue for="4" value="133" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-etranger" label="Etranger">
+        <attvalues>
+          <attvalue for="0" value="Yo Sam (요삼)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2007" />
+          <attvalue for="3" value="10460" />
+          <attvalue for="4" value="68" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-terror-infinity" label="Terror Infinity">
+        <attvalues>
+          <attvalue for="0" value="Zhttty" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2007" />
+          <attvalue for="3" value="8720" />
+          <attvalue for="4" value="103" />
+          <attvalue for="5" value="cluster-04" />
+        </attvalues>
+      </node>
+      <node id="ww-talisman-emperor" label="Talisman Emperor">
+        <attvalues>
+          <attvalue for="0" value="Xiao Jinyu (萧瑾瑜)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2008" />
+          <attvalue for="3" value="12243" />
+          <attvalue for="4" value="236" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-rmji" label="A Record of a Mortal’s Journey to Immortality">
+        <attvalues>
+          <attvalue for="0" value="Wang Yu (忘语)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2008" />
+          <attvalue for="3" value="8011" />
+          <attvalue for="4" value="64" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+      <node id="ww-coiling-dragon" label="Coiling Dragon">
+        <attvalues>
+          <attvalue for="0" value="I Eat Tomatoes (我吃西红柿)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2008" />
+          <attvalue for="3" value="12215" />
+          <attvalue for="4" value="51" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-battle-through-the-heavens" label="Battle Through the Heavens">
+        <attvalues>
+          <attvalue for="0" value="Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2009" />
+          <attvalue for="3" value="7816" />
+          <attvalue for="4" value="148" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-renegade-immortal" label="Renegade Immortal">
+        <attvalues>
+          <attvalue for="0" value="Er Gen (耳根)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2009" />
+          <attvalue for="3" value="8750" />
+          <attvalue for="4" value="53" />
+          <attvalue for="5" value="cluster-02" />
+        </attvalues>
+      </node>
+      <node id="ww-dio" label="D.I.O">
+        <attvalues>
+          <attvalue for="0" value="박건" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2010" />
+          <attvalue for="3" value="9950" />
+          <attvalue for="4" value="240" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-physician-not-a-consort" label="Physician, Not a Consort">
+        <attvalues>
+          <attvalue for="0" value="Passerby and Scarecrow(过路人与稻草人)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2010" />
+          <attvalue for="3" value="5312" />
+          <attvalue for="4" value="190" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-city-of-sin" label="City of Sin">
+        <attvalues>
+          <attvalue for="0" value="Misty Rain of Jiangnan (烟雨江南)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2010" />
+          <attvalue for="3" value="18682" />
+          <attvalue for="4" value="77" />
+          <attvalue for="5" value="cluster-03" />
+        </attvalues>
+      </node>
+      <node id="ww-heavenly-jewel-change" label="Heavenly Jewel Change">
+        <attvalues>
+          <attvalue for="0" value="Tang Jia San Shao (唐家三少)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2010" />
+          <attvalue for="3" value="6397" />
+          <attvalue for="4" value="149" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-rebirth-of-the-thief-who-roamed-the-world" label="Rebirth of the Thief Who Roamed the World">
+        <attvalues>
+          <attvalue for="0" value="Mad Snail (发飙的蜗牛)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2010" />
+          <attvalue for="3" value="13624" />
+          <attvalue for="4" value="52" />
+          <attvalue for="5" value="cluster-05" />
+        </attvalues>
+      </node>
+      <node id="ww-killer-nights" label="Killer Nights">
+        <attvalues>
+          <attvalue for="0" value="A Lifetime-Wandering Cat(一生流浪的猫)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2011" />
+          <attvalue for="3" value="8810" />
+          <attvalue for="4" value="111" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-show-me-the-money" label="Show Me The Money">
+        <attvalues>
+          <attvalue for="0" value="Wu Shao Ling(武少陵)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2011" />
+          <attvalue for="3" value="8514" />
+          <attvalue for="4" value="70" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-charm-of-soul-pets" label="The Charm of Soul Pets">
+        <attvalues>
+          <attvalue for="0" value="Chaos(乱),also known as Fish’s Sky (鱼的天空)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2011" />
+          <attvalue for="3" value="8315" />
+          <attvalue for="4" value="134" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-ancient-strengthening-technique" label="Ancient Strengthening Technique">
+        <attvalues>
+          <attvalue for="0" value="I Am Superfluous(我是多余人)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2012" />
+          <attvalue for="3" value="7587" />
+          <attvalue for="4" value="235" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-dragon-war-god" label="Dragon War God">
+        <attvalues>
+          <attvalue for="0" value="Feng Qingyang (风青阳)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2012" />
+          <attvalue for="3" value="11384" />
+          <attvalue for="4" value="198" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-am-overlord" label="I Am Overlord">
+        <attvalues>
+          <attvalue for="0" value="I Am Pure(我本纯洁)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2012" />
+          <attvalue for="3" value="7494" />
+          <attvalue for="4" value="242" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-immortal-devil-transformation" label="Immortal Devil Transformation">
+        <attvalues>
+          <attvalue for="0" value="Innocent (无罪)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2012" />
+          <attvalue for="3" value="11384" />
+          <attvalue for="4" value="66" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-sage-monarch" label="Sage Monarch">
+        <attvalues>
+          <attvalue for="0" value="Divine Dreamwalker (梦入神机)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2012" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="213" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-desolate-era" label="Desolate Era">
+        <attvalues>
+          <attvalue for="0" value="I Eat Tomatoes (我吃西红柿)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2012" />
+          <attvalue for="3" value="11693" />
+          <attvalue for="4" value="46" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+      <node id="ww-martial-world" label="Martial World">
+        <attvalues>
+          <attvalue for="0" value="Cocooned Cow (蚕茧里的牛)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2012" />
+          <attvalue for="3" value="14632" />
+          <attvalue for="4" value="65" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-beastmaster-king" label="Beastmaster King">
+        <attvalues>
+          <attvalue for="0" value="Sounding Stream (轻泉流响)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2013" />
+          <attvalue for="3" value="7706" />
+          <attvalue for="4" value="199" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-destroyer-of-ice-and-fire" label="Destroyer of Ice and Fire">
+        <attvalues>
+          <attvalue for="0" value="Innocent (无罪)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2013" />
+          <attvalue for="3" value="10264" />
+          <attvalue for="4" value="125" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-everlasting" label="Everlasting">
+        <attvalues>
+          <attvalue for="0" value="Leo East(狮子东)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2013" />
+          <attvalue for="3" value="12449" />
+          <attvalue for="4" value="229" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-perfect-world" label="Perfect World">
+        <attvalues>
+          <attvalue for="0" value="Chen Dong (辰东)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2013" />
+          <attvalue for="3" value="8655" />
+          <attvalue for="4" value="150" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-great-ruler" label="The Great Ruler">
+        <attvalues>
+          <attvalue for="0" value="Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2013" />
+          <attvalue for="3" value="11554" />
+          <attvalue for="4" value="142" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-martial-god-asura" label="Martial God Asura">
+        <attvalues>
+          <attvalue for="0" value="Kindhearted Bee(善良的蜜蜂)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2013" />
+          <attvalue for="3" value="9220" />
+          <attvalue for="4" value="232" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-above-your-head" label="Above Your Head">
+        <attvalues>
+          <attvalue for="0" value="박건" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="10429" />
+          <attvalue for="4" value="237" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-god-of-blackfield" label="God of Blackfield">
+        <attvalues>
+          <attvalue for="0" value="무장" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="129" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-immortal-soaring-blade" label="Immortal Soaring Blade">
+        <attvalues>
+          <attvalue for="0" value="The moon bridge is still there(桥月仍在)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="11761" />
+          <attvalue for="4" value="222" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-life-once-again" label="Life, Once Again!">
+        <attvalues>
+          <attvalue for="0" value="Wise Dragon (어진용)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="11393" />
+          <attvalue for="4" value="17" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-sovereign-of-the-three-realms" label="Sovereign of the Three Realms">
+        <attvalues>
+          <attvalue for="0" value="Li Tian(犁天)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="11529" />
+          <attvalue for="4" value="209" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-spirit-realm" label="Spirit Realm">
+        <attvalues>
+          <attvalue for="0" value="Ni Cang Tian(逆苍天)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="13323" />
+          <attvalue for="4" value="210" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-shall-seal-the-heavens" label="I Shall Seal the Heavens">
+        <attvalues>
+          <attvalue for="0" value="Er Gen (耳根)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="12339" />
+          <attvalue for="4" value="63" />
+          <attvalue for="5" value="cluster-02" />
+        </attvalues>
+      </node>
+      <node id="ww-monarch-of-evernight" label="Monarch of Evernight">
+        <attvalues>
+          <attvalue for="0" value="Misty Rain of Jiangnan (烟雨江南)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="136" />
+          <attvalue for="5" value="cluster-03" />
+        </attvalues>
+      </node>
+      <node id="ww-emperors-domination" label="Emperor’s Domination">
+        <attvalues>
+          <attvalue for="0" value="Yanbi Xiaosheng (厌笔萧生)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="4269" />
+          <attvalue for="4" value="118" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-skyfire-avenue" label="Skyfire Avenue">
+        <attvalues>
+          <attvalue for="0" value="Tang Jia San Shao (唐家三少)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="8143" />
+          <attvalue for="4" value="84" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-against-the-gods" label="Against the Gods">
+        <attvalues>
+          <attvalue for="0" value="Mars Gravity(火星引力)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="10058" />
+          <attvalue for="4" value="102" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-warlock-of-the-magus-world" label="Warlock of the Magus World">
+        <attvalues>
+          <attvalue for="0" value="The Plagiarist(文抄公)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="10436" />
+          <attvalue for="4" value="75" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-overgeared" label="Overgeared">
+        <attvalues>
+          <attvalue for="0" value="Park Saenal (박새날)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2014" />
+          <attvalue for="3" value="11339" />
+          <attvalue for="4" value="38" />
+          <attvalue for="5" value="cluster-05" />
+        </attvalues>
+      </node>
+      <node id="ww-almighty-sword-domain" label="Almighty Sword Domain">
+        <attvalues>
+          <attvalue for="0" value="On Azure Phoenix Peak (青鸾峰上)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="12523" />
+          <attvalue for="4" value="226" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-big-life" label="Big Life">
+        <attvalues>
+          <attvalue for="0" value="JIHO" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="7025" />
+          <attvalue for="4" value="19" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-heavens-devourer" label="Heaven's Devourer">
+        <attvalues>
+          <attvalue for="0" value="Feng Qingyang (风青阳)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="12269" />
+          <attvalue for="4" value="247" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-imperial-god-emperor" label="Imperial God Emperor">
+        <attvalues>
+          <attvalue for="0" value="Warring Blades (乱世狂刀)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="9176" />
+          <attvalue for="4" value="244" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-infinite-competitive-dungeon-society" label="Infinite Competitive Dungeon Society">
+        <attvalues>
+          <attvalue for="0" value="ToyCar" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="160" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-nine-star-hegemon" label="Nine Star Hegemon Body Art">
+        <attvalues>
+          <attvalue for="0" value="Ordinary Magician (平凡魔术师)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="9425" />
+          <attvalue for="4" value="156" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-overlord-of-blood-and-iron" label="Overlord of Blood and Iron">
+        <attvalues>
+          <attvalue for="0" value="Dam Hwa Gong (담화공)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="9088" />
+          <attvalue for="4" value="203" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-poison-physician-consort" label="Poison Physician Consort">
+        <attvalues>
+          <attvalue for="0" value="Ershisi Hui(二十四会)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="5877" />
+          <attvalue for="4" value="231" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-legend-of-the-dragon-king" label="Soul Land 3: Legend of the Dragon King">
+        <attvalues>
+          <attvalue for="0" value="Tang Jia San Shao (唐家三少)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="6150" />
+          <attvalue for="4" value="177" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-still-wait-for-me" label="Still, Wait for Me">
+        <attvalues>
+          <attvalue for="0" value="Xiang Tingsheng(项庭生)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="11542" />
+          <attvalue for="4" value="49" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-tales-of-demons-and-gods" label="Tales of Demons &amp; Gods">
+        <attvalues>
+          <attvalue for="0" value="Mad Snail (发飙的蜗牛)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="11362" />
+          <attvalue for="4" value="174" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-tranxending-vision" label="TranXending Vision">
+        <attvalues>
+          <attvalue for="0" value="Li Xianyu (李闲鱼)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="10316" />
+          <attvalue for="4" value="211" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-gate-of-revelation" label="Gate of Revelation">
+        <attvalues>
+          <attvalue for="0" value="Dancing(跳舞)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2015" />
+          <attvalue for="3" value="8705" />
+          <attvalue for="4" value="124" />
+          <attvalue for="5" value="cluster-04" />
+        </attvalues>
+      </node>
+      <node id="ww-archfiend" label="Archfiend">
+        <attvalues>
+          <attvalue for="0" value="Nocturnal Stranger(厄夜怪客)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="12190" />
+          <attvalue for="4" value="104" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-demoness-art-of-vengeance" label="Demoness's Art of Vengeance">
+        <attvalues>
+          <attvalue for="0" value="Meditation Rock (冥想石)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="9538" />
+          <attvalue for="4" value="252" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-descent-of-the-demon-master" label="Descent of the Demon Master">
+        <attvalues>
+          <attvalue for="0" value="Wolbaek" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="13467" />
+          <attvalue for="4" value="181" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-divine-throne-of-primordial-blood" label="Divine Throne of Primordial Blood">
+        <attvalues>
+          <attvalue for="0" value="Zero Fate (缘分0)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="11012" />
+          <attvalue for="4" value="85" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-dragon-poor" label="Dragon Poor">
+        <attvalues>
+          <attvalue for="0" value="Geulump (글럼프)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="8072" />
+          <attvalue for="4" value="138" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-fields-of-gold" label="Fields of Gold">
+        <attvalues>
+          <attvalue for="0" value="Tranquil Fine Rain (姽婳晴雨)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="9049" />
+          <attvalue for="4" value="59" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-game-of-divine-thrones" label="Game of Divine Thrones">
+        <attvalues>
+          <attvalue for="0" value=" Jang Myeongsu (장명수)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="248" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-leveling-up-alone" label="Leveling Up Alone">
+        <attvalues>
+          <attvalue for="0" value="Sinfeel" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="14159" />
+          <attvalue for="4" value="251" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-lord-of-all-realms" label="Lord of All Realms">
+        <attvalues>
+          <attvalue for="0" value="Ni Cang Tian(逆苍天)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="8871" />
+          <attvalue for="4" value="212" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-otherworldly-merchant" label="Otherworldly Merchant">
+        <attvalues>
+          <attvalue for="0" value="Ninth Daoist(道门老九)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="8506" />
+          <attvalue for="4" value="200" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-physicians-odyssey" label="Physician’s Odyssey">
+        <attvalues>
+          <attvalue for="0" value="Smoking Pipe Bro (烟斗老哥)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="13608" />
+          <attvalue for="4" value="193" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-rankers-return" label="Ranker's Return">
+        <attvalues>
+          <attvalue for="0" value="B-ram (영비람)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="9092" />
+          <attvalue for="4" value="178" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-rebirth-of-a-fashionista-this-life-is-so-last-season" label="Rebirth of a Fashionista: This Life Is Soo Last Season">
+        <attvalues>
+          <attvalue for="0" value="Busy Beans (豆子很忙)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="245" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-record-of-a-thousand-lives" label="Record of a Thousand Lives">
+        <attvalues>
+          <attvalue for="0" value="플래터" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="9852" />
+          <attvalue for="4" value="39" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-refining-the-mountains-and-rivers" label="Refining the Mountains and Rivers">
+        <attvalues>
+          <attvalue for="0" value="Cafeteria Bun (食堂包子)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="225" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-seoul-stations-necromancer" label="Seoul Station’s Necromancer">
+        <attvalues>
+          <attvalue for="0" value="Jin Seolwoo (진설우)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="5883" />
+          <attvalue for="4" value="155" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-split-zone-13" label="Split Zone 13">
+        <attvalues>
+          <attvalue for="0" value="Yu Wei (虞薇)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="11587" />
+          <attvalue for="4" value="90" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-sundering-nature" label="Sundering Nature">
+        <attvalues>
+          <attvalue for="0" value="Teacher Clear River(清河老师)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="11119" />
+          <attvalue for="4" value="195" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-prodigies-war" label="The Prodigies War">
+        <attvalues>
+          <attvalue for="0" value="Xiao Jinyu (萧瑾瑜)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="7585" />
+          <attvalue for="4" value="201" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-regressor-of-mount-hua" label="The Regressor of Mount Hua">
+        <attvalues>
+          <attvalue for="0" value="JUN" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="12348" />
+          <attvalue for="4" value="57" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-sovereigns-ascension" label="The Sovereign's Ascension">
+        <attvalues>
+          <attvalue for="0" value="Fiery Moon(月如火)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="8929" />
+          <attvalue for="4" value="214" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-tomb-raider-king" label="Tomb Raider King">
+        <attvalues>
+          <attvalue for="0" value="SAN.G (산지직송)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="143" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-transmigrator-meets-reincarnator" label="Transmigrator Meets Reincarnator">
+        <attvalues>
+          <attvalue for="0" value="Snow Mountain Mists (雪山岚)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="6198" />
+          <attvalue for="4" value="95" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-upgrade-specialist-in-another-world" label="Upgrade Specialist in Another World">
+        <attvalues>
+          <attvalue for="0" value="Endless Sea of Clouds (茫茫云海)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="11567" />
+          <attvalue for="4" value="169" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-a-will-eternal" label="A Will Eternal">
+        <attvalues>
+          <attvalue for="0" value="Er Gen (耳根)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2016" />
+          <attvalue for="3" value="10200" />
+          <attvalue for="4" value="16" />
+          <attvalue for="5" value="cluster-02" />
+        </attvalues>
+      </node>
+      <node id="ww-rmjiir" label="A Record of a Mortal's Journey to Immortality: Immortal Realm">
+        <attvalues>
+          <attvalue for="0" value="Wang Yu (忘语)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="12524" />
+          <attvalue for="4" value="139" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-barbarian-quest" label="Barbarian Quest">
+        <attvalues>
+          <attvalue for="0" value="baeksu noble" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="12266" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-become-a-star" label="Become a Star">
+        <attvalues>
+          <attvalue for="0" value="바람꽃잎" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="13316" />
+          <attvalue for="4" value="33" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-book-eater" label="Book Eater">
+        <attvalues>
+          <attvalue for="0" value="메켄로" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="7535" />
+          <attvalue for="4" value="47" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-dragon-prince-yuan" label="Dragon Prince Yuan">
+        <attvalues>
+          <attvalue for="0" value="Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="13696" />
+          <attvalue for="4" value="175" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-dungeon-predator" label="Dungeon Predator">
+        <attvalues>
+          <attvalue for="0" value="Hodam (호담)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="11959" />
+          <attvalue for="4" value="230" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-game-of-the-monarch" label="Game of the Monarch">
+        <attvalues>
+          <attvalue for="0" value="Shijoon (시준)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="9374" />
+          <attvalue for="4" value="164" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-necropolis-immortal" label="Necropolis Immortal">
+        <attvalues>
+          <attvalue for="0" value="Immortal Amidst Snow in July(七月雪仙人)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="9331" />
+          <attvalue for="4" value="86" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-phoenix-ascending" label="Phoenix Ascending">
+        <attvalues>
+          <attvalue for="0" value="Xue Lan(雪澜)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="7770" />
+          <attvalue for="4" value="254" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-praise-the-orc" label="Praise the Orc">
+        <attvalues>
+          <attvalue for="0" value="Lee Jeongmin" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="9048" />
+          <attvalue for="4" value="93" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-rebirth-of-a-star" label="Rebirth of a Star">
+        <attvalues>
+          <attvalue for="0" value="Smiling Fish Kaka (微笑鱼卡卡)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="8024" />
+          <attvalue for="4" value="112" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-records-of-dungeon-travel" label="Records of Dungeon Travel">
+        <attvalues>
+          <attvalue for="0" value="Geulump (글럼프)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="7950" />
+          <attvalue for="4" value="165" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-second-life-ranker" label="Second Life Ranker">
+        <attvalues>
+          <attvalue for="0" value="Sadoyeon (사도연)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="10466" />
+          <attvalue for="4" value="78" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-star-odyssey" label="Star Odyssey">
+        <attvalues>
+          <attvalue for="0" value="Along With The Wind (随散飘风)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="10357" />
+          <attvalue for="4" value="87" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-9th-class-swordmaster" label="The 9th Class Swordmaster: Blade of Truth">
+        <attvalues>
+          <attvalue for="0" value="Lee Hyun Suk (이형석)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="6147" />
+          <attvalue for="4" value="161" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-art-of-chaotic-divinity" label="The Art of Chaotic Divinity">
+        <attvalues>
+          <attvalue for="0" value="Jian Qingyang(剑轻阳)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="8881" />
+          <attvalue for="4" value="191" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-attack-of-the-wastrel" label="The Attack of the Wastrel">
+        <attvalues>
+          <attvalue for="0" value="Nong Qin(弄琴)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="7081" />
+          <attvalue for="4" value="233" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-emperor-has-returned" label="The Emperor Has Returned">
+        <attvalues>
+          <attvalue for="0" value="Corgibear" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="9572" />
+          <attvalue for="4" value="153" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-player-who-cant-level-up" label="The Player Who Can't Level Up">
+        <attvalues>
+          <attvalue for="0" value="GaVinGe" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="11060" />
+          <attvalue for="4" value="223" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-second-coming-of-gluttony" label="The Second Coming of Gluttony">
+        <attvalues>
+          <attvalue for="0" value="Ro Yu Jin (로유진)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="10861" />
+          <attvalue for="4" value="28" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-skeleton-soldier-failed-to-defend-the-dungeon" label="The Skeleton Soldier Failed to Defend the Dungeon">
+        <attvalues>
+          <attvalue for="0" value="SOSORI" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="10298" />
+          <attvalue for="4" value="13" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-unsheathed" label="Unsheathed">
+        <attvalues>
+          <attvalue for="0" value="Feng Huo Xi Zhu Hou(烽火戏诸侯)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2017" />
+          <attvalue for="3" value="14043" />
+          <attvalue for="4" value="55" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+      <node id="ww-after-ten-millennia-in-hell" label="After Ten Millennia in Hell">
+        <attvalues>
+          <attvalue for="0" value="ButterflyValley" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="8255" />
+          <attvalue for="4" value="176" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-beyond-the-zenith" label="Beyond the Zenith">
+        <attvalues>
+          <attvalue for="0" value="Human Arsenal (人间武库)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="11811" />
+          <attvalue for="4" value="23" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-debuff-master" label="Debuff Master">
+        <attvalues>
+          <attvalue for="0" value="Dam Hwa Gong" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="12133" />
+          <attvalue for="4" value="145" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-everyone-is-young-except-for-me" label="Everyone is Young Except for Me">
+        <attvalues>
+          <attvalue for="0" value="Lee Hyeondo (이현도)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="10490" />
+          <attvalue for="4" value="194" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-fortunately-i-met-you" label="Fortunately, I Met You">
+        <attvalues>
+          <attvalue for="0" value="Sunny (桑妮)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="83" />
+          <attvalue for="4" value="170" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-from-today-im-a-player" label="From Today, I'm a Player">
+        <attvalues>
+          <attvalue for="0" value="GaVinGe" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="12091" />
+          <attvalue for="4" value="241" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-genius-detective" label="Genius Detective">
+        <attvalues>
+          <attvalue for="0" value="Xin Bai (辛白)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="9386" />
+          <attvalue for="4" value="24" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-gourmet-gaming" label="Gourmet Gaming">
+        <attvalues>
+          <attvalue for="0" value="박민규" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="11588" />
+          <attvalue for="4" value="180" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-love-code-at-the-end-of-the-world" label="Love Code at the End of the World">
+        <attvalues>
+          <attvalue for="0" value="Octahedral Kitsune (八面妖狐)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="7260" />
+          <attvalue for="4" value="105" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-moons-labyrinth" label="Moon's Labyrinth">
+        <attvalues>
+          <attvalue for="0" value="Hungry Panda (배고픈판다)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="7360" />
+          <attvalue for="4" value="67" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-my-civil-servant-life" label="My Civil Servant Life Reborn in the Strange World">
+        <attvalues>
+          <attvalue for="0" value="il.k (일계)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="8390" />
+          <attvalue for="4" value="171" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-netherworld-investigator" label="Netherworld Investigator">
+        <attvalues>
+          <attvalue for="0" value="Ninth Daoist(道门老九)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="10799" />
+          <attvalue for="4" value="137" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-past-life-returner" label="Past Life Returner">
+        <attvalues>
+          <attvalue for="0" value="나민채" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="7821" />
+          <attvalue for="4" value="69" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-rebirth-8th-circle-mage" label="Rebirth of the 8th-Circle Mage">
+        <attvalues>
+          <attvalue for="0" value="zary" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="10421" />
+          <attvalue for="4" value="228" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-stop-friendly-fire" label="Stop, Friendly Fire!">
+        <attvalues>
+          <attvalue for="0" value="ToyCar (토이카)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="9586" />
+          <attvalue for="4" value="36" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-max-level-hero-strikes-back" label="The Max Level Hero Strikes Back!">
+        <attvalues>
+          <attvalue for="0" value="Devil's tail" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="9646" />
+          <attvalue for="4" value="172" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-novels-extra" label="The Novel's Extra">
+        <attvalues>
+          <attvalue for="0" value="Ji-gab-song (지갑송)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="5990" />
+          <attvalue for="4" value="40" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-unrivaled-martial-emperor" label="Unrivaled Martial Emperor">
+        <attvalues>
+          <attvalue for="0" value="October Breeze(十月春风)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="8811" />
+          <attvalue for="4" value="238" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-vrmmo-passing-of-the-sword" label="VRMMO: Passing of the Sword">
+        <attvalues>
+          <attvalue for="0" value="Calmly Looking Towards the Maple Snow(静望枫雪)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="10567" />
+          <attvalue for="4" value="227" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-sss-class-revival-hunter" label="SSS-Class Revival Hunter">
+        <attvalues>
+          <attvalue for="0" value="Sinnoa" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2018" />
+          <attvalue for="3" value="12213" />
+          <attvalue for="4" value="41" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-daddy-is-too-strong" label="Daddy is too Strong">
+        <attvalues>
+          <attvalue for="0" value="Gaebyeok S (개벽S)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="11032" />
+          <attvalue for="4" value="42" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-desolate-devouring-art" label="Desolate Devouring Art">
+        <attvalues>
+          <attvalue for="0" value="Bridge Flying Cavalry (铁马飞桥)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="8765" />
+          <attvalue for="4" value="253" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-first-immortal-of-the-sword" label="First Immortal of the Sword">
+        <attvalues>
+          <attvalue for="0" value="Xiao Jinyu (萧瑾瑜)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="11537" />
+          <attvalue for="4" value="144" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-on-hiatus-god-personal-reasons" label="On Hiatus: God's Personal Reasons">
+        <attvalues>
+          <attvalue for="0" value="CRAKER" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="5886" />
+          <attvalue for="4" value="115" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-splitting-the-heavens" label="Splitting the Heavens">
+        <attvalues>
+          <attvalue for="0" value="Sleepy Autumn(睡秋)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="10296" />
+          <attvalue for="4" value="146" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-super-genius-dna" label="Super Genius DNA">
+        <attvalues>
+          <attvalue for="0" value="Limido" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="10734" />
+          <attvalue for="4" value="89" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-frozen-player-returns" label="The Frozen Player Returns">
+        <attvalues>
+          <attvalue for="0" value="JerryM" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="10359" />
+          <attvalue for="4" value="79" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-legendary-spearman-returns" label="The Legendary Spearman Returns">
+        <attvalues>
+          <attvalue for="0" value="joe teacher" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="6029" />
+          <attvalue for="4" value="255" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-return-of-the-disaster-class-hero" label="The Return of the Disaster-Class Hero">
+        <attvalues>
+          <attvalue for="0" value="SAN.G (산지직송)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="12034" />
+          <attvalue for="4" value="215" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-undefeatable-swordsman" label="The Undefeatable Swordsman">
+        <attvalues>
+          <attvalue for="0" value="Red Sunset" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="11939" />
+          <attvalue for="4" value="187" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-thunder-gods-reincarnation" label="Thunder God's Reincarnation">
+        <attvalues>
+          <attvalue for="0" value="Kim Dohun" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="11844" />
+          <attvalue for="4" value="188" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-worlds-number1-swordsman" label="World's No. 1 Swordsman">
+        <attvalues>
+          <attvalue for="0" value="Back to the Main Story(言归正传)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="12105" />
+          <attvalue for="4" value="250" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-yama-rising" label="Yama Rising">
+        <attvalues>
+          <attvalue for="0" value="Nocturnal Stranger(厄夜怪客)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="12933" />
+          <attvalue for="4" value="163" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-regressor-instruction-manual" label="Regressor Instruction Manual">
+        <attvalues>
+          <attvalue for="0" value="흙수저 (wooden spoon)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2019" />
+          <attvalue for="3" value="10127" />
+          <attvalue for="4" value="88" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-a-pawns-passage" label="A Pawn's Passage">
+        <attvalues>
+          <attvalue for="0" value="Ask Not About Jianghu(莫问江湖)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="10625" />
+          <attvalue for="4" value="113" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-a-villains-will-to-survive" label="A Villain's Will to Survive">
+        <attvalues>
+          <attvalue for="0" value="Ji-gab-song" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="11247" />
+          <attvalue for="4" value="61" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-conquering-the-tower-even-regressors-couldnt" label="Conquering the Tower Even Regressors Couldn't">
+        <attvalues>
+          <attvalue for="0" value="눈도끼    noondoggy" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="10230" />
+          <attvalue for="4" value="218" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-damn-reincarnation" label="Damn Reincarnation">
+        <attvalues>
+          <attvalue for="0" value="목마" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="12108" />
+          <attvalue for="4" value="54" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-divine-medallion-of-seven-lifetimes" label="Divine Medallion of Seven Lifetimes">
+        <attvalues>
+          <attvalue for="0" value="Half-step Imperial City（半部皇城）" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="12324" />
+          <attvalue for="4" value="217" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-forbidden-zone-of-the-human-race" label="Forbidden Zone of the Human Race">
+        <attvalues>
+          <attvalue for="0" value="Cool Morning Rain(晨雨有点凉)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="6922" />
+          <attvalue for="4" value="92" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-gateway-of-immortality" label="Gateway of Immortality">
+        <attvalues>
+          <attvalue for="0" value="Raindrops on Greenstone(雨打青石)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="7838" />
+          <attvalue for="4" value="116" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-hard-carried-by-my-sword" label="Hard Carried by My Sword">
+        <attvalues>
+          <attvalue for="0" value="McEnroe (메켄로)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="12041" />
+          <attvalue for="4" value="135" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-how-to-live-as-the-vampire-lord" label="How to Live as the Vampire Lord">
+        <attvalues>
+          <attvalue for="0" value="Kim Hyungjun (김형준)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="11748" />
+          <attvalue for="4" value="179" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-keyboard-immortal" label="Keyboard Immortal">
+        <attvalues>
+          <attvalue for="0" value="Monk of the Six Illusions(六如和尚)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="13503" />
+          <attvalue for="4" value="157" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-life-rebooted-with-copy-and-paste" label="Life Rebooted with Copy and Paste">
+        <attvalues>
+          <attvalue for="0" value="Brass (진유(眞鍮))" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="10813" />
+          <attvalue for="4" value="101" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-rookie-talent-agent-knows-it-all" label="Rookie Talent Agent Knows It All">
+        <attvalues>
+          <attvalue for="0" value="H.SIN" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="14026" />
+          <attvalue for="4" value="32" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-scripture-of-days-past" label="Scripture of Days Past">
+        <attvalues>
+          <attvalue for="0" value="Bear Wolf Dog (熊狼狗) " />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="8070" />
+          <attvalue for="4" value="22" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-second-try-idol" label="Second Try Idol">
+        <attvalues>
+          <attvalue for="0" value="Tinta" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="8137" />
+          <attvalue for="4" value="21" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-shrouded-seascape" label="Shrouded Seascape">
+        <attvalues>
+          <attvalue for="0" value="Foxtail Quill(狐尾的笔)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="8066" />
+          <attvalue for="4" value="20" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-constellation-returned-from-hell" label="The Constellation Returned From Hell">
+        <attvalues>
+          <attvalue for="0" value="Writing Machine" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="12098" />
+          <attvalue for="4" value="182" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-divine-twilights-return" label="The Divine Twilight's Return">
+        <attvalues>
+          <attvalue for="0" value="Sadoyeon (사도연)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="11266" />
+          <attvalue for="4" value="166" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-regressed-demon-lord-is-kind" label="The Regressed Demon Lord is Kind">
+        <attvalues>
+          <attvalue for="0" value="Hungry Panda (배고픈판다)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="11008" />
+          <attvalue for="4" value="29" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-to-hell-with-being-a-hero" label="To Hell With Being a Hero!">
+        <attvalues>
+          <attvalue for="0" value="Ro Yu Jin (로유진)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="13566" />
+          <attvalue for="4" value="127" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-tribulation-of-myriad-races" label="Tribulation of Myriad Races">
+        <attvalues>
+          <attvalue for="0" value="Eagle Eats Chicken (老鹰吃小鸡)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="13095" />
+          <attvalue for="4" value="80" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-ultragene-warlord" label="Ultragene Warlord">
+        <attvalues>
+          <attvalue for="0" value="Mo Lai Feng (墨来疯)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="8981" />
+          <attvalue for="4" value="204" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-walking-daddy" label="Walking Daddy">
+        <attvalues>
+          <attvalue for="0" value="Eungsi" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2020" />
+          <attvalue for="3" value="10467" />
+          <attvalue for="4" value="18" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-absolute-resonance" label="Absolute Resonance">
+        <attvalues>
+          <attvalue for="0" value="Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="12076" />
+          <attvalue for="4" value="186" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-demon-hunter" label="Demon Hunter">
+        <attvalues>
+          <attvalue for="0" value="Misty Rain of Jiangnan (煙雨江南)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="141" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-demon-king-of-the-royal-class" label="Demon King of the Royal Class">
+        <attvalues>
+          <attvalue for="0" value="WriterS" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="13103" />
+          <attvalue for="4" value="130" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-genius-archers-streaming" label="Genius Archer's Streaming">
+        <attvalues>
+          <attvalue for="0" value="mung mung kim" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="8225" />
+          <attvalue for="4" value="37" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-returned-as-a-high-school-girl" label="I Returned as a High School Girl">
+        <attvalues>
+          <attvalue for="0" value="Evatrice" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="8417" />
+          <attvalue for="4" value="60" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-immortal-of-the-nine-realms" label="Immortal of the Nine Realms">
+        <attvalues>
+          <attvalue for="0" value="Dao Buyi(道不易)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="8435" />
+          <attvalue for="4" value="183" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-interstellar-survival-invasion" label="Interstellar Survival: Invasion">
+        <attvalues>
+          <attvalue for="0" value="Waning Moon of the Past(当年残月)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="11338" />
+          <attvalue for="4" value="152" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-law-of-space-and-time" label="Law of Space and Time">
+        <attvalues>
+          <attvalue for="0" value="Thousandfold Flicker(千方明灭)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="10644" />
+          <attvalue for="4" value="205" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-mirror-world-destined-return" label="Mirror World: Destined Return">
+        <attvalues>
+          <attvalue for="0" value="Falsum" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="11992" />
+          <attvalue for="4" value="192" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-my-core-is-the-boss" label="My Core is the Boss">
+        <attvalues>
+          <attvalue for="0" value="Free-Roaming Crane(走地鹤)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="7229" />
+          <attvalue for="4" value="44" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-not-a-regressor" label="Not a Regressor">
+        <attvalues>
+          <attvalue for="0" value="ButterflyValley" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="11494" />
+          <attvalue for="4" value="82" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-rebirth-of-tang-san" label="Soul Land 5: The Rebirth of Tang San">
+        <attvalues>
+          <attvalue for="0" value="Tang Jia San Shao (唐家三少)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="6065" />
+          <attvalue for="4" value="100" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-surviving-restructuring" label="Surviving Restructuring">
+        <attvalues>
+          <attvalue for="0" value="Sunjoowoo" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="12569" />
+          <attvalue for="4" value="197" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-cult-leader-in-the-clergy-academy" label="The Cult Leader in the Clergy Academy">
+        <attvalues>
+          <attvalue for="0" value="Bacon jam" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="13364" />
+          <attvalue for="4" value="81" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-nebulas-civilization" label="The Nebula's Civilization">
+        <attvalues>
+          <attvalue for="0" value="wirae" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="10163" />
+          <attvalue for="4" value="10" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-sorcerers-handbook" label="The Sorcerer's Handbook">
+        <attvalues>
+          <attvalue for="0" value="Listening Day (听日)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="10043" />
+          <attvalue for="4" value="72" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-this-game-is-too-realistic" label="This Game is too Realistic">
+        <attvalues>
+          <attvalue for="0" value="Morning Star LL(晨星LL)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="12387" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-thumbs-up-level-up" label="Thumbs Up, Level Up">
+        <attvalues>
+          <attvalue for="0" value="biglight" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="11465" />
+          <attvalue for="4" value="106" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-star-gate" label="Star Gate">
+        <attvalues>
+          <attvalue for="0" value="Eagle Eats Chicken (老鹰吃小鸡)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="11946" />
+          <attvalue for="4" value="30" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+      <node id="ww-dao-of-the-bizarre-immortal" label="Dao of the Bizarre Immortal">
+        <attvalues>
+          <attvalue for="0" value="Foxtail Quill(狐尾的笔)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2021" />
+          <attvalue for="3" value="7922" />
+          <attvalue for="4" value="56" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-13-mink-street" label="13 Mink Street">
+        <attvalues>
+          <attvalue for="0" value="Innocent Little Dragon (纯洁滴小龙)&#09;&#09;" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="13103" />
+          <attvalue for="4" value="73" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-a-blind-swordsmans-sword-coffin" label="A Blind Swordsman's Sword Coffin">
+        <attvalues>
+          <attvalue for="0" value="Cooked Pigeon(煮熟的来福鸽)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="11045" />
+          <attvalue for="4" value="154" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-beyond-the-timescape" label="Beyond the Timescape">
+        <attvalues>
+          <attvalue for="0" value="Er Gen (耳根)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="15408" />
+          <attvalue for="4" value="11" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-day-of-ascension" label="Day of Ascension">
+        <attvalues>
+          <attvalue for="0" value="Pig Nerd (宅猪)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="14745" />
+          <attvalue for="4" value="140" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-former-rankers-newbie-life" label="Former Ranker's Newbie Life">
+        <attvalues>
+          <attvalue for="0" value="King seva" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="10985" />
+          <attvalue for="4" value="162" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-hunter-of-immortals" label="Hunter of Immortals">
+        <attvalues>
+          <attvalue for="0" value="Masked Panda (人脸熊喵)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="7766" />
+          <attvalue for="4" value="189" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-became-the-1st-floor-boss-of-the-tower" label="I Became the 1st Floor Boss of the Tower">
+        <attvalues>
+          <attvalue for="0" value="Si Reubereu" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="12089" />
+          <attvalue for="4" value="216" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-gave-up-being-stronger" label="I Gave Up Being Stronger">
+        <attvalues>
+          <attvalue for="0" value="bichoo" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="13318" />
+          <attvalue for="4" value="158" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-have-a-sword" label="I Have a Sword">
+        <attvalues>
+          <attvalue for="0" value="On Azure Phoenix Peak (青鸾峰上)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="13100" />
+          <attvalue for="4" value="224" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-immortal-of-the-ages" label="Immortal of the Ages">
+        <attvalues>
+          <attvalue for="0" value="Feng Qingyang (风青阳)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="14001" />
+          <attvalue for="4" value="108" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-immortality-begins-with-internal-breathing" label="Immortality Begins With Internal Breathing">
+        <attvalues>
+          <attvalue for="0" value="Mo Yiguan(莫奕琯)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="8287" />
+          <attvalue for="4" value="173" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-immortality-simulator" label="Immortality Simulator">
+        <attvalues>
+          <attvalue for="0" value="Angry Cuttlefish (愤怒的乌贼)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="9542" />
+          <attvalue for="4" value="43" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-just-a-daoist-who-occasionally-kicks-ass" label="Just A Daoist Who Occasionally Kicks Ass">
+        <attvalues>
+          <attvalue for="0" value="September Ought to Return(九月当归)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="9403" />
+          <attvalue for="4" value="96" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-karnak-monarch-of-death" label="Karnak, Monarch of Death">
+        <attvalues>
+          <attvalue for="0" value="YKB" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="12503" />
+          <attvalue for="4" value="7" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-miss-fairy-please-hear-me-out" label="Miss Fairy, Please Hear Me Out">
+        <attvalues>
+          <attvalue for="0" value="Sky Spanner (弥天大厦)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="8634" />
+          <attvalue for="4" value="123" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-realm-walker" label="Realm Walker">
+        <attvalues>
+          <attvalue for="0" value="Paperboy Young Master (卖报小郎君)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="11307" />
+          <attvalue for="4" value="26" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-returning-to-the-mysterious-era" label="Returning to the Mysterious Era">
+        <attvalues>
+          <attvalue for="0" value="Grey Gravestone(灰色墓碑)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="7551" />
+          <attvalue for="4" value="206" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-sovereign-of-the-ashes" label="Sovereign of the Ashes">
+        <attvalues>
+          <attvalue for="0" value="Bean Lover(我爱小豆)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="7106" />
+          <attvalue for="4" value="119" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-starforce-warriors" label="Starforce Warriors">
+        <attvalues>
+          <attvalue for="0" value="Warring Blades (乱世狂刀)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="8047" />
+          <attvalue for="4" value="249" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-stranger-danger" label="Stranger Danger">
+        <attvalues>
+          <attvalue for="0" value="Ye Zhifeng(叶知风)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="14329" />
+          <attvalue for="4" value="107" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-creature-we-are" label="The Creatures That We Are">
+        <attvalues>
+          <attvalue for="0" value="Peng Pai(彭湃)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="10230" />
+          <attvalue for="4" value="98" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-maknae-has-to-be-an-idol" label="The Maknae Has to Be an Idol">
+        <attvalues>
+          <attvalue for="0" value="Gong wondong" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="12192" />
+          <attvalue for="4" value="31" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-mirror-legacy" label="The Mirror Legacy">
+        <attvalues>
+          <attvalue for="0" value="Ji Yueren(季越人)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="7011" />
+          <attvalue for="4" value="35" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-peoples-god-sacrificing-trillions-to-ascend" label="The People's God: Sacrificing Trillions to Ascend">
+        <attvalues>
+          <attvalue for="0" value="Flying Watermelon(飞翔的大西瓜)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="7246" />
+          <attvalue for="4" value="207" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-regressor-can-make-them-all" label="The Regressor Can Make Them All">
+        <attvalues>
+          <attvalue for="0" value="Magyojolgae" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="12622" />
+          <attvalue for="4" value="71" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-tome-of-troubled-times" label="Tome of Troubled Times">
+        <attvalues>
+          <attvalue for="0" value="Ji Cha(姬叉)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="12168" />
+          <attvalue for="4" value="94" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-unintended-immortality" label="Unintended Immortality">
+        <attvalues>
+          <attvalue for="0" value="Golden Jasmine Flower(金色茉莉花)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="12736" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-wandering-knight" label="Wandering Knight">
+        <attvalues>
+          <attvalue for="0" value="Lazy Turtle(慵懒之龟)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="15128" />
+          <attvalue for="4" value="159" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-wayfarer" label="Wayfarer">
+        <attvalues>
+          <attvalue for="0" value="Guan Qi(观棋)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="9589" />
+          <attvalue for="4" value="202" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-where-immortals-once-walked" label="Where Immortals Once Walked">
+        <attvalues>
+          <attvalue for="0" value="Wind and Water Between Clouds(风行水云间)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="8548" />
+          <attvalue for="4" value="9" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-young-noble-be-monster-slaying" label="Young Noble Be Monster Slaying">
+        <attvalues>
+          <attvalue for="0" value="Pei Bu Liao(裴不了)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="9223" />
+          <attvalue for="4" value="34" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-yuans-ascension" label="Yuan's Ascension">
+        <attvalues>
+          <attvalue for="0" value="Feng Xian(烽仙)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2022" />
+          <attvalue for="3" value="11710" />
+          <attvalue for="4" value="109" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-alchemists-path-to-eternity" label="An Alchemist's Path to Eternity">
+        <attvalues>
+          <attvalue for="0" value="Lingering Rain(雨去欲续)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="8013" />
+          <attvalue for="4" value="91" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+      <node id="ww-heres-an-opportunity" label="Here's an Opportunity">
+        <attvalues>
+          <attvalue for="0" value="Jeon Junghyun (전정현)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="58" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-became-the-martial-god-youngest-disciple" label="I Became the Martial God's Youngest Disciple">
+        <attvalues>
+          <attvalue for="0" value="Nakhasan" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="11412" />
+          <attvalue for="4" value="121" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-im-the-crazy-one-in-the-family" label="I'm the Crazy One in the Family">
+        <attvalues>
+          <attvalue for="0" value="Dalpil" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="12537" />
+          <attvalue for="4" value="147" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-my-journey-to-immortality-begins-with-hunting" label="My Journey to Immortality Begins with Hunting">
+        <attvalues>
+          <attvalue for="0" value="Peach Blossom Pastry(是桃花酥呀)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="8109" />
+          <attvalue for="4" value="117" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-mythical-era" label="Mythical Era: My Evolution into a Celestial Beast">
+        <attvalues>
+          <attvalue for="0" value="Meeting at the Summit of Jade Peaks(群玉山头见)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="7685" />
+          <attvalue for="4" value="99" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-roadmap-to-the-boundless-sky" label="Roadmap to the Boundless Sky">
+        <attvalues>
+          <attvalue for="0" value="Misguided Person(误道者)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="10566" />
+          <attvalue for="4" value="83" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-solo-leveling-ragnarok" label="Solo Leveling: Ragnarok">
+        <attvalues>
+          <attvalue for="0" value="Daul" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="9234" />
+          <attvalue for="4" value="110" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-supreme-sword-exalt" label="Supreme Sword Exalt">
+        <attvalues>
+          <attvalue for="0" value=" 27 cups of wine(二十七杯酒)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="9729" />
+          <attvalue for="4" value="208" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-mad-dog-of-the-dukes-estate" label="The Mad Dog of the Duke's Estate">
+        <attvalues>
+          <attvalue for="0" value="fanmison" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="12340" />
+          <attvalue for="4" value="76" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-overlord-of-puluo" label="The Overlord of Puluo">
+        <attvalues>
+          <attvalue for="0" value="Salagus (沙拉古斯)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="10802" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="cluster-01" />
+        </attvalues>
+      </node>
+      <node id="ww-the-sword-emperor-transmigrates" label="The Sword Emperor Transmigrates">
+        <attvalues>
+          <attvalue for="0" value="McEnroe" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="12762" />
+          <attvalue for="4" value="114" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-trials-of-the-abyss" label="Trials of the Abyss">
+        <attvalues>
+          <attvalue for="0" value="Ni Cang Tian(逆苍天)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="15440" />
+          <attvalue for="4" value="243" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-who-let-him-cultivate" label="Who Let Him Cultivate?!">
+        <attvalues>
+          <attvalue for="0" value="The Whitest Crow(最白的乌鸦)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2023" />
+          <attvalue for="3" value="10370" />
+          <attvalue for="4" value="14" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-barbarians-adventure-in-a-fantasy-world" label="Barbarian's Adventure in a Fantasy World">
+        <attvalues>
+          <attvalue for="0" value="Bluesoul" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="8045" />
+          <attvalue for="4" value="132" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-blade-unbound" label="Blade - Unbound">
+        <attvalues>
+          <attvalue for="0" value="Old West Zhang (张老西)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="12329" />
+          <attvalue for="4" value="62" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-chosen-beyond-fate" label="Chosen: Beyond Fate">
+        <attvalues>
+          <attvalue for="0" value="Windmoon (风月)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="14295" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-destiny-in-cinders" label="Destiny in Cinders">
+        <attvalues>
+          <attvalue for="0" value="Shrouded God of Gloomy Skies (阴天神隐)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="9317" />
+          <attvalue for="4" value="45" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-dragon-canon" label="Dragon Canon">
+        <attvalues>
+          <attvalue for="0" value="Misty Rain of Jiangnan (烟雨江南)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="17819" />
+          <attvalue for="4" value="50" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-new-ability-every-ten-days" label="New Ability Every Ten Days: Becoming a Vampire Made Me Too OP">
+        <attvalues>
+          <attvalue for="0" value="Three Lifetimes of Dao" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="8116" />
+          <attvalue for="4" value="74" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-dukes-son-re" label="The Duke's Son :Re">
+        <attvalues>
+          <attvalue for="0" value="Park Saenal (박새날)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="13107" />
+          <attvalue for="4" value="122" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-last-place-heros-return" label="The Last Place Hero's Return">
+        <attvalues>
+          <attvalue for="0" value="ButterflyValley" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="10556" />
+          <attvalue for="4" value="219" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-modern-martial-immortal" label="The Modern Martial Immortal">
+        <attvalues>
+          <attvalue for="0" value="Windrider Swordmaster" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="10509" />
+          <attvalue for="4" value="168" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-then-let-them-pledge-their-loyalty" label="Then Let Them Pledge Their Loyalty!">
+        <attvalues>
+          <attvalue for="0" value="Eternal Era" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-top-tier-perception" label="Top-Tier Perception Starts From Basic Fist Techniques">
+        <attvalues>
+          <attvalue for="0" value="Shadow on the Moon(月中阴)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2024" />
+          <attvalue for="3" value="8772" />
+          <attvalue for="4" value="239" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-became-a-ruined-character-in-a-dark-fantasy" label="I Became a Ruined Character in a Dark Fantasy">
+        <attvalues>
+          <attvalue for="0" value="Seohong (서홍)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="2025" />
+          <attvalue for="3" value="12882" />
+          <attvalue for="4" value="48" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-ready-set-apocalypse" label="Ready, Set, Apocalypse">
+        <attvalues>
+          <attvalue for="0" value="Prince Noodles" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2025" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-starcatcher" label="Starcatcher">
+        <attvalues>
+          <attvalue for="0" value="Chen Ran (辰燃)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="2025" />
+          <attvalue for="3" value="6456" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-abyssal-night" label="Abyssal Night">
+        <attvalues>
+          <attvalue for="0" value="Chen Dong (辰东)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="11888" />
+          <attvalue for="4" value="8" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-beastmaster-of-the-ages" label="Beastmaster of the Ages">
+        <attvalues>
+          <attvalue for="0" value="Feng Qingyang (风青阳)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="8913" />
+          <attvalue for="4" value="184" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-dawnless-sovereign" label="Dawnless Sovereign">
+        <attvalues>
+          <attvalue for="0" value="Fengling Tianxia(风凌天下)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="16747" />
+          <attvalue for="4" value="167" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-duke-pendragon" label="Duke Pendragon">
+        <attvalues>
+          <attvalue for="0" value="Kim Hyungjun (김형준)" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="10563" />
+          <attvalue for="4" value="126" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-global-awakening" label="Global Awakening: I'm the Only One Ready">
+        <attvalues>
+          <attvalue for="0" value="Soaring Upward(寻风直上)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="8139" />
+          <attvalue for="4" value="220" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-swear-im-not-a-demon-masquerading-as-a-human" label="I Swear I'm Not a Demon Masquerading as a Human">
+        <attvalues>
+          <attvalue for="0" value="Pitiful Xixi (可怜的夕夕)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="9814" />
+          <attvalue for="4" value="27" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-i-woke-up-as-the-villian" label="I Woke Up as the Villain">
+        <attvalues>
+          <attvalue for="0" value="Yu Hyun So" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="11599" />
+          <attvalue for="4" value="128" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-invincible" label="Invincible">
+        <attvalues>
+          <attvalue for="0" value="Shen Jian(神见)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="7880" />
+          <attvalue for="4" value="221" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-lich-for-hire" label="Lich for Hire">
+        <attvalues>
+          <attvalue for="0" value="Fat Cat With Nine Lives (九命肥猫)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="6538" />
+          <attvalue for="4" value="25" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-myths-reawakened" label="Myths Reawakened">
+        <attvalues>
+          <attvalue for="0" value="Feng Chao Huang(凤嘲凰)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="10275" />
+          <attvalue for="4" value="97" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-planet-pulverizer-a-mortals-ascent" label="Planet Pulverizer: A Mortal's Ascent">
+        <attvalues>
+          <attvalue for="0" value="Windrider Swordmaster(乘风御剑)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="12532" />
+          <attvalue for="4" value="196" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-unrivaled-tang-sect" label="Soul Land 2: The Unrivaled Tang Sect">
+        <attvalues>
+          <attvalue for="0" value="Tang Jia San Shao (唐家三少)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="7577" />
+          <attvalue for="4" value="185" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-healing-solaris-cleric" label="The Healing Solaris Cleric">
+        <attvalues>
+          <attvalue for="0" value="JerryM" />
+          <attvalue for="1" value="ko" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="9871" />
+          <attvalue for="4" value="120" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-reticent-blade" label="The Reticent Blade">
+        <attvalues>
+          <attvalue for="0" value="Lazy" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="5212" />
+          <attvalue for="4" value="131" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-the-stars-beyond" label="The Stars Beyond">
+        <attvalues>
+          <attvalue for="0" value="Chen Dong (辰东)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="8341" />
+          <attvalue for="4" value="246" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-vrmmo-the-unrivaled" label="VRMMO: The Unrivaled">
+        <attvalues>
+          <attvalue for="0" value="Lost Leaf" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="10791" />
+          <attvalue for="4" value="234" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+      <node id="ww-wu-dong-qian-kun" label="Wu Dong Qian Kun">
+        <attvalues>
+          <attvalue for="0" value="Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)" />
+          <attvalue for="1" value="zh" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="10115" />
+          <attvalue for="4" value="151" />
+          <attvalue for="5" value="control_or_unassigned" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="ww-child-of-light" target="ww-the-second-coming-of-gluttony" id="0" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy" />
+        </attvalues>
+      </edge>
+      <edge source="ww-terror-infinity" target="ww-gate-of-revelation" id="1" weight="0.9">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="setting_reuse" />
+          <attvalue for="8" value="infinite_flow_fate_escape" />
+        </attvalues>
+      </edge>
+      <edge source="ww-talisman-emperor" target="ww-perfect-world" id="2" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-talisman-emperor" target="ww-the-second-coming-of-gluttony" id="3" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rmji" target="ww-alchemists-path-to-eternity" id="4" weight="0.85">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="shared_subgenre" />
+          <attvalue for="8" value="rational_cultivator_ecology" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rmji" target="ww-renegade-immortal" id="5" weight="0.88">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="shared_subgenre" />
+          <attvalue for="8" value="canonical_xianxia_onboarding_substrate" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rmji" target="ww-desolate-era" id="6" weight="0.82">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="shared_subgenre" />
+          <attvalue for="8" value="bounded_cultivation_cheat" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rmji" target="ww-unsheathed" id="7" weight="0.78">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="shared_subgenre" />
+          <attvalue for="8" value="rational_cultivator_ecology" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rmji" target="ww-star-gate" id="8" weight="0.78">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="shared_subgenre" />
+          <attvalue for="8" value="rational_cultivator_ecology" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rmji" target="ww-the-overlord-of-puluo" id="9" weight="0.76">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="shared_subgenre" />
+          <attvalue for="8" value="rational_cultivator_ecology" />
+        </attvalues>
+      </edge>
+      <edge source="ww-renegade-immortal" target="ww-i-shall-seal-the-heavens" id="10" weight="0.9">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="setting_reuse" />
+          <attvalue for="8" value="er_gen_shared_cosmology" />
+        </attvalues>
+      </edge>
+      <edge source="ww-city-of-sin" target="ww-monarch-of-evernight" id="11" weight="0.85">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="setting_reuse" />
+          <attvalue for="8" value="misty_rain_dark_fantasy_lineage" />
+        </attvalues>
+      </edge>
+      <edge source="ww-city-of-sin" target="ww-warlock-of-the-magus-world" id="12" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-city-of-sin" target="ww-im-the-crazy-one-in-the-family" id="13" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-city-of-sin" target="ww-first-immortal-of-the-sword" id="14" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Constellation Sponsors &amp; Cosmic Livestream Economy" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-overgeared" id="15" weight="0.72">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="shared_subgenre" />
+          <attvalue for="8" value="vrmmo_game_world_substrate" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-warlock-of-the-magus-world" id="16" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-the-dukes-son-re" id="17" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-a-will-eternal" id="18" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_substrate_and_mechanic" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-mirror-world-destined-return" id="19" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-the-charm-of-soul-pets" target="ww-upgrade-specialist-in-another-world" id="20" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Possession into Cannon-Fodder / Novel Extra Body; Eldritch Sequence Ascension &amp; Cosmic Madness; Arrogant Young Master &amp; Face-Slapping Loop" />
+        </attvalues>
+      </edge>
+      <edge source="ww-ancient-strengthening-technique" target="ww-against-the-gods" id="21" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-desolate-era" target="ww-martial-god-asura" id="22" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-martial-world" target="ww-a-will-eternal" id="23" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_substrate_and_mechanic" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-martial-world" target="ww-spirit-realm" id="24" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_substrate_and_mechanic" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-everlasting" target="ww-heavens-devourer" id="25" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-perfect-world" target="ww-the-second-coming-of-gluttony" id="26" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-martial-god-asura" target="ww-against-the-gods" id="27" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-martial-god-asura" target="ww-nine-star-hegemon" id="28" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_substrate_and_mechanic" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-i-shall-seal-the-heavens" target="ww-a-will-eternal" id="29" weight="0.9">
+        <attvalues>
+          <attvalue for="6" value="comment_explicit" />
+          <attvalue for="7" value="setting_reuse" />
+          <attvalue for="8" value="er_gen_shared_cosmology" />
+        </attvalues>
+      </edge>
+      <edge source="ww-i-shall-seal-the-heavens" target="ww-tribulation-of-myriad-races" id="30" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-i-shall-seal-the-heavens" target="ww-shrouded-seascape" id="31" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_substrate_and_mechanic" />
+          <attvalue for="8" value="Implanted AI Chip / Quantitative Bio-Optimizer; Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body" />
+        </attvalues>
+      </edge>
+      <edge source="ww-warlock-of-the-magus-world" target="ww-dao-of-the-bizarre-immortal" id="32" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Constellation Sponsors &amp; Cosmic Livestream Economy" />
+        </attvalues>
+      </edge>
+      <edge source="ww-warlock-of-the-magus-world" target="ww-divine-throne-of-primordial-blood" id="33" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Eldritch Sequence Ascension &amp; Cosmic Madness" />
+        </attvalues>
+      </edge>
+      <edge source="ww-overgeared" target="ww-from-today-im-a-player" id="34" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-overgeared" target="ww-former-rankers-newbie-life" id="35" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-heavens-devourer" target="ww-thunder-gods-reincarnation" id="36" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-heavens-devourer" target="ww-supreme-sword-exalt" id="37" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-nine-star-hegemon" target="ww-keyboard-immortal" id="38" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="pmi+trope_triangulation" />
+          <attvalue for="7" value="shares_substrate_and_mechanic" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-art-of-chaotic-divinity" target="ww-the-sword-emperor-transmigrates" id="39" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy" />
+        </attvalues>
+      </edge>
+      <edge source="ww-from-today-im-a-player" target="ww-former-rankers-newbie-life" id="40" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-first-immortal-of-the-sword" target="ww-im-the-crazy-one-in-the-family" id="41" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Constellation Sponsors &amp; Cosmic Livestream Economy" />
+        </attvalues>
+      </edge>
+      <edge source="ww-first-immortal-of-the-sword" target="ww-blade-unbound" id="42" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-first-immortal-of-the-sword" target="ww-mirror-world-destined-return" id="43" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Constellation Sponsors &amp; Cosmic Livestream Economy" />
+        </attvalues>
+      </edge>
+      <edge source="ww-thunder-gods-reincarnation" target="ww-supreme-sword-exalt" id="44" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-thunder-gods-reincarnation" target="ww-blade-unbound" id="45" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-thunder-gods-reincarnation" target="ww-the-sword-emperor-transmigrates" id="46" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy" />
+        </attvalues>
+      </edge>
+      <edge source="ww-mirror-world-destined-return" target="ww-the-dukes-son-re" id="47" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-mirror-world-destined-return" target="ww-im-the-crazy-one-in-the-family" id="48" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa" />
+        </attvalues>
+      </edge>
+      <edge source="ww-the-sorcerers-handbook" target="ww-i-gave-up-being-stronger" id="49" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-im-the-crazy-one-in-the-family" target="ww-destiny-in-cinders" id="50" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-supreme-sword-exalt" target="ww-blade-unbound" id="51" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-supreme-sword-exalt" target="ww-destiny-in-cinders" id="52" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-the-mad-dog-of-the-dukes-estate" target="ww-the-dukes-son-re" id="53" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy" />
+        </attvalues>
+      </edge>
+      <edge source="ww-the-sword-emperor-transmigrates" target="ww-destiny-in-cinders" id="54" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit" />
+        </attvalues>
+      </edge>
+      <edge source="ww-the-sword-emperor-transmigrates" target="ww-blade-unbound" id="55" weight="0.95">
+        <attvalues>
+          <attvalue for="6" value="tier3_diagnostic_arc" />
+          <attvalue for="7" value="shares_diagnostic_arc" />
+          <attvalue for="8" value="Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Legendary Crafting / Blacksmith Class Exploit; Eldritch Sequence Ascension &amp; Cosmic Madness" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

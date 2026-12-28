@@ -1,0 +1,6 @@
+source,target,evidence_type,relation_type,confidence,shared_element
+mortal-dao-2008,seal-heavens-2014,comment_explicit,system_clone,0.925,system_clone
+mortal-dao-2008,sign-in-sect-2020,comment_explicit,borrowing,0.925,borrowing
+seal-heavens-2014,sign-in-sect-2020,comment_explicit,borrowing,0.925,borrowing
+solo-gates-2016,regressed-necromancer-2021,comment_explicit,borrowing,0.925,borrowing
+mortal-dao-2008,unreferenced-jade-2022,mechanic_expansion,shared_subgenre,0.28,synopsis_and_tag_mechanics

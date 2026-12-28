@@ -1,0 +1,208 @@
+# As a condition of accessing this website, you agree to abide by the following
+# content signals:
+
+# (a)  If a Content-Signal = yes, you may collect content for the corresponding
+#      use.
+# (b)  If a Content-Signal = no, you may not collect content for the
+#      corresponding use.
+# (c)  If the website operator does not include a Content-Signal for a
+#      corresponding use, the website operator neither grants nor restricts
+#      permission via Content-Signal with respect to the corresponding use.
+
+# The content signals and their meanings are:
+
+# search:   building a search index and providing search results (e.g., returning
+#           hyperlinks and short excerpts from your website's contents). Search does not
+#           include providing AI-generated search summaries.
+# ai-input: inputting content into one or more AI models (e.g., retrieval
+#           augmented generation, grounding, or other real-time taking of content for
+#           generative AI search answers).
+# ai-train: training or fine-tuning AI models.
+
+# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF
+# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT
+# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.
+
+# BEGIN Cloudflare Managed content
+
+User-agent: *
+Content-Signal: search=yes,ai-train=no
+Allow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+# END Cloudflare Managed Content
+
+
+# Block specific bots
+User-agent: Amazonbot
+User-agent: anthropic-ai
+User-agent: Applebot
+User-agent: Awario*
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: ChatGPT-User
+User-agent: Claude*
+User-agent: cohere-ai
+User-agent: DataForSeoBot
+User-agent: Diffbot
+User-agent: FacebookBot
+User-agent: FriendlyCrawler
+User-agent: GPTBot
+User-agent: img2dataset
+User-agent: ImagesiftBot
+User-agent: magpie-crawler
+User-agent: Meltwater
+User-agent: NeevaBot
+User-agent: omgili*
+User-agent: peer39_crawler
+User-agent: PerplexityBot
+User-agent: PiplBot
+User-agent: scoop.it
+User-agent: Seekr
+User-agent: YouBot
+User-agent: meta-externalagent
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: *
+Disallow: /pmwiki/browse.php?
+Disallow: /pmwiki/search_result.php
+Disallow: /pmwiki/search_result_forum.php
+Disallow: /pmwiki/relatedsearch.php
+Disallow: /pmwiki/trope_intersect.php
+Disallow: /pmwiki/tlp_activity.php?
+Disallow: /pmwiki/launches.php?*q=
+Disallow: /pmwiki/query.php?*sparam=
+Disallow: /pmwiki/query.php?*sort=
+Disallow: /pmwiki/query.php?*f=
+Disallow: /pmwiki/query.php?*status=
+Disallow: /pmwiki/query.php?*mine=
+Disallow: /pmwiki/query.php?*replies=
+Disallow: /pmwiki/query.php?*followed=
+Disallow: /pmwiki/popular-pages.php?*search_term=
+Disallow: /pmwiki/popular-pages.php?*page=
+Disallow: /pmwiki/recent_videos.php?*troper=
+Disallow: /pmwiki/recent_videos.php?*approval_status=
+Disallow: /pmwiki/recent_videos.php?*date_sort=
+Disallow: /pmwiki/recent_videos.php?*search=
+Disallow: /pmwiki/recent_videos.php?*search_by=
+Disallow: /pmwiki/recent_videos.php?*upload_status=
+Disallow: /pmwiki/recent_videos.php?*my_videos=
+Disallow: /pmwiki/review_activity.php?*search_term=
+Disallow: /pmwiki/review_activity.php?*mine=
+Disallow: /pmwiki/review_activity.php?*replies=
+Disallow: /pmwiki/reviews.php?*sort_order=
+Disallow: /pmwiki/factivity2.php?
+Disallow: /pmwiki/changes.php?
+Disallow: /pmwiki/recent_edit_reasons.php?
+Disallow: /pmwiki/articles_new.php?
+Disallow: /pmwiki/pagelist_having_pagetype_in_namespace.php
+Disallow: /pmwiki/pmwiki.php/*action=
+Disallow: /pmwiki/pmwiki.php/VideoExamples/*?*search=
+Disallow: /pmwiki/pmwiki.php/VideoExamples/*?*approval_status=
+Disallow: /pmwiki/pmwiki.php/VideoExamples/*?*sort=
+Disallow: /ajax/
+Disallow: /api/
+Disallow: /login
+Disallow: /signup
+Disallow: /reset-password
+Disallow: /forgot-username
+Disallow: /verify-email
+Disallow: /pmwiki/login_prompt.php
+Disallow: /pmwiki/login.php
+Disallow: /pmwiki/new_login.php
+Disallow: /pmwiki/addpost.php
+Disallow: /pmwiki/alphabetizer.php
+Disallow: /pmwiki/appeal.php
+Disallow: /pmwiki/appeals.php
+Disallow: /pmwiki/archived_discussion.php
+Disallow: /pmwiki/article_history.php
+Disallow: /pmwiki/awl.php
+Disallow: /pmwiki/bcollection.php
+Disallow: /pmwiki/bshop.php
+Disallow: /pmwiki/bulletin_list.php
+Disallow: /pmwiki/changepass.php
+Disallow: /pmwiki/check_crosswick_history.php
+Disallow: /pmwiki/comment_activity.php
+Disallow: /pmwiki/content_violation_reports.php
+Disallow: /pmwiki/context.php
+Disallow: /pmwiki/create_page.php
+Disallow: /pmwiki/createconversation.php
+Disallow: /pmwiki/crown_activity.php
+Disallow: /pmwiki/crown_edit_example.php
+Disallow: /pmwiki/crownctrl.php
+Disallow: /pmwiki/cutlist.php
+Disallow: /pmwiki/discards.php
+Disallow: /pmwiki/discussion.php
+Disallow: /pmwiki/editors.php
+Disallow: /pmwiki/editpost.php
+Disallow: /pmwiki/el.php
+Disallow: /pmwiki/folderizer.php
+Disallow: /pmwiki/forum_attach_crowner.php
+Disallow: /pmwiki/forum_holler_mod.php
+Disallow: /pmwiki/forum_troper_posts.php
+Disallow: /pmwiki/forumite_icon_gallery.php
+Disallow: /pmwiki/image-fixer.php
+Disallow: /pmwiki/img_list.php
+Disallow: /pmwiki/individual_tlp_history.php
+Disallow: /pmwiki/issue_helper.php
+Disallow: /pmwiki/maintain_pm_blocks.php
+Disallow: /pmwiki/no_types.php
+Disallow: /pmwiki/page_mover.php
+Disallow: /pmwiki/page_type_audit.php
+Disallow: /pmwiki/pages_needing_work.php
+Disallow: /pmwiki/pm.php
+Disallow: /pmwiki/preview.php
+Disallow: /pmwiki/profile.php
+Disallow: /pmwiki/query_show_history.php
+Disallow: /pmwiki/readpm.php
+Disallow: /pmwiki/remark_edit.php
+Disallow: /pmwiki/remark_show_history.php
+Disallow: /pmwiki/remarks.php
+Disallow: /pmwiki/report_page.php
+Disallow: /pmwiki/rev_subject_assign.php
+Disallow: /pmwiki/review_add.php
+Disallow: /pmwiki/review_edit.php
+Disallow: /pmwiki/reviews_troper_activity.php
+Disallow: /pmwiki/set_page_type.php
+Disallow: /pmwiki/shop_createconversation.php
+Disallow: /pmwiki/showcuts.php
+Disallow: /pmwiki/strip_spoilers.php
+Disallow: /pmwiki/suspension.php
+Disallow: /pmwiki/thread_watch.php
+Disallow: /pmwiki/to_do_create.php
+Disallow: /pmwiki/to_do_list.php
+Disallow: /pmwiki/user_likes.php
+Disallow: /pmwiki/user_queries.php
+Disallow: /pmwiki/video_edit.php
+Disallow: /pmwiki/video_examples.php
+Disallow: /pmwiki/video_upload.php
+Disallow: /pmwiki/wiki_pm.php
+Disallow: /pmwiki/wysiwyg_source_editor.php
+Disallow: /pmwiki/yk_history.php
+Disallow: /pmwiki/yk_list.php
+
+Sitemap: https://tvtropes.org/sitemap/index.xml
+Sitemap: https://tvtropes.org/sitemap/videos/index.xml

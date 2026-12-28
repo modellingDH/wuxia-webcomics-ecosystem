@@ -1,0 +1,345 @@
+{
+  "AIF": {
+    "nodes": [
+      {
+        "nodeID": "arg-rmji-apte",
+        "type": "I",
+        "text": "A Record of a Mortal’s Journey to Immortality (2008) -> An Alchemist's Path to Eternity (2023) belong to the same agonistic collective work.",
+        "argKind": "lineage_claim",
+        "ontologyType": "xianxia_daoist_cultivation",
+        "sharedRootCause": "Daoist spiritual-energy scarcity economy governing mortal-to-immortal ascension",
+        "justificationSummary": "Passes both necessary and sufficient conditions: diegetically compossible mortal-to-immortal Daoist cultivation cosmology, shared cautious-alchemist survival rules, and explicit reader commentary identifying APTE's plot and rational-cultivator ecology as directly inspired by RMJI.",
+        "textualQuotes": [
+          "A Record of a Mortal’s Journey to Immortality: [Ch.1] \"It turned out his Third Uncle’s restaurant had the backing of the Seven Mysteries Sect. This sect was divided into the inner and outer divisions. Not too long ago, Third Uncle had been officially recognized as an outer disciple. That meant...\"",
+          "An Alchemist's Path to Eternity: [Ch.1] \"Dahe Market was vast, with an inner city fortified by a three-layered formation, capable of defending against attacks from spirit beasts below the third tier. 0...\""
+        ],
+        "groundedLabel": "IN",
+        "confidence": 0.95
+      },
+      {
+        "nodeID": "arg-rmji-stargate",
+        "type": "I",
+        "text": "A Record of a Mortal’s Journey to Immortality (2008) -> Star Gate (2021) share a compossible rational-cultivator lineage.",
+        "argKind": "lineage_claim",
+        "ontologyType": "xianxia_daoist_cultivation",
+        "sharedRootCause": "High-realm cultivator political rationality & spiritual-energy stratification",
+        "justificationSummary": "Reader commentary groups RMJI and Star Gate for sharing strategic, non-petty high-tier cultivator hierarchies rather than cartoonish young-master antagonists.",
+        "textualQuotes": [
+          "Star Gate: [Ch.1] \"“Now, we can’t really put things that way, Little Hao,” Brawny Zhou sighed with pity. “Silver City Inspectorate is a fine place and anyone would be doing well to reach third rank after half a year of full time employment. But, you’re here b...\""
+        ],
+        "groundedLabel": "IN",
+        "confidence": 0.78
+      },
+      {
+        "nodeID": "arg-rmji-desolate",
+        "type": "I",
+        "text": "A Record of a Mortal’s Journey to Immortality (2008) -> Desolate Era (2012) belong to the same collective work.",
+        "argKind": "lineage_claim",
+        "ontologyType": "xianxia_daoist_cultivation",
+        "sharedRootCause": "Restrained early-stage cultivation accelerator (bottle vs. visualization)",
+        "justificationSummary": "Reader commentary pairs RMJI and Desolate Era around restrained early-game cultivation cheats (magic bottle vs. Nuwa painting visualization) that reward incremental effort.",
+        "textualQuotes": [
+          "Desolate Era: [Ch.1] \"A tall, powerful-looking demonic soldier, his face mean and vicious, snarled angrily as he lashed out with his whip repeatedly. The whip flashed like lightning, striking on the bodies of the souls of the dead. He struck the ghost who had be...\""
+        ],
+        "groundedLabel": "OUT",
+        "confidence": 0.72
+      },
+      {
+        "nodeID": "arg-terror-gate",
+        "type": "I",
+        "text": "Terror Infinity (2007) -> Gate of Revelation (2015) belong to the Infinite Flow collective work.",
+        "argKind": "lineage_claim",
+        "ontologyType": "infinite_flow_abduction",
+        "sharedRootCause": "Transcendent System/Main-God abducting or trapping subjects in lethal game/instance worlds to escape programmed fate",
+        "justificationSummary": "Passes both necessary and sufficient conditions: readers explicitly identify Gate of Revelation as an agonistic iteration on Terror Infinity's Infinite Flow cosmology—sharing the root cause of subjects awakening inside lethal bounded game-instances and fighting to escape programmed fate.",
+        "textualQuotes": [
+          "Terror Infinity: [Ch.1] \"Zheng felt he was rotting. He was going to rot from the age of 24 till the end of his life, then become a part of the earth and leave behind a name. No, not even a name, since no one would remember him. No one would remember a little white...\"",
+          "Gate of Revelation: [Ch.1] \"His movements were fairly standard and were the results of him practicing in private. Unfortunately, with his problematic height, he would probably have no chance of being a basketball player....\""
+        ],
+        "groundedLabel": "IN",
+        "confidence": 0.92
+      },
+      {
+        "nodeID": "arg-thief-overgeared",
+        "type": "I",
+        "text": "Rebirth of the Thief Who Roamed the World (2010) -> Overgeared (2014) coexist in the VRMMO collective world.",
+        "argKind": "lineage_claim",
+        "ontologyType": "vrmmo_near_future_earth",
+        "sharedRootCause": "Near-future Earth commercial full-dive VRMMO economy where in-game wealth converts to real-world status",
+        "justificationSummary": "Diegetically compossible: both operate on a near-future Earth where players log into commercial full-dive VR capsules (Conviction / Satisfy) and monetize class-progression mastery.",
+        "textualQuotes": [
+          "Rebirth of the Thief Who Roamed the World: [Ch.1] \"Once full of longing, Nie Yan was prepared to hew out a piece of the world for himself. However, how could Cao Xu allow the son of his former enemy to make a comeback? With Cao Xu interfering behind the scenes, there wasn’t a single company...\"",
+          "Overgeared: [Ch.1] \"‘Indeed... If a user could obtain all of these, Satisfy’s economic balance might crumble. Unfortunately, I understand.’ 0...\""
+        ],
+        "groundedLabel": "IN",
+        "confidence": 0.82
+      },
+      {
+        "nodeID": "arg-thief-gate-conflict",
+        "type": "I",
+        "text": "Rebirth of the Thief Who Roamed the World (2010) -> Gate of Revelation (2015) share a literal game-world reality.",
+        "argKind": "lineage_claim",
+        "ontologyType": "infinite_flow_abduction",
+        "sharedRootCause": "Game-world reality overwriting real-world agency",
+        "justificationSummary": "Hypothetical competing link grouping both works via shared game-mechanics vocabulary; creates a diegetic compossibility conflict with commercial VRMMO pods (arg-thief-overgeared).",
+        "textualQuotes": [
+          "Gate of Revelation: [Ch.1] \"His movements were fairly standard and were the results of him practicing in private. Unfortunately, with his problematic height, he would probably have no chance of being a basketball player....\""
+        ],
+        "groundedLabel": "OUT",
+        "confidence": 0.45
+      },
+      {
+        "nodeID": "arg-ri-issth",
+        "type": "I",
+        "text": "Renegade Immortal (2009) -> I Shall Seal the Heavens (2014) belong to an agonistic collective work.",
+        "argKind": "lineage_claim",
+        "ontologyType": "xianxia_daoist_cultivation",
+        "sharedRootCause": "Shared Er Gen xianxia cosmology (canonical onboarding canon)",
+        "justificationSummary": "Reader onboarding guide groups Renegade Immortal and ISSTH as canonical texts introducing shared Qi Condensation -> Foundation Establishment realms.",
+        "textualQuotes": [
+          "Renegade Immortal: [Ch.1] \"Tie Zhu sat on the side of a little road in the village, looking at the blue sky in a daze. Tie Zhu was not his real name, but a nickname. Due to his poor health as a child his father was afraid he might not live so he was given this nickna...\"",
+          "I Shall Seal the Heavens: [Ch.1] \"He was a lean young man, holding a bottle gourd and wearing a clean blue scholar’s robe. He appeared to be about sixteen or seventeen. He was not tall, and his skin was somewhat dark, but his bright eyes sparkled with intelligence. And yet,...\""
+        ],
+        "groundedLabel": "OUT",
+        "confidence": 0.88
+      },
+      {
+        "nodeID": "obj-surface-mechanic-desolate",
+        "type": "I",
+        "text": "Objection: RMJI <-> Desolate Era fails the sufficient condition (surface cheat mechanic only; distinct cosmologies).",
+        "argKind": "undercutting_objection",
+        "ontologyType": "meta_methodological",
+        "sharedRootCause": "",
+        "justificationSummary": "Desolate Era is rooted in primordial Pangu/Nuwa mythological reincarnation realms with cosmic-scale numbers, whereas RMJI is rooted in mortal-sect qi scarcity. Sharing a 'subtle early cheat' is an atomic mechanic, not a shared root cause.",
+        "textualQuotes": [],
+        "groundedLabel": "IN",
+        "confidence": 0.9
+      },
+      {
+        "nodeID": "obj-same-author-ergen",
+        "type": "I",
+        "text": "Objection: Renegade Immortal -> ISSTH is single-author franchise continuity (Er Gen), not agonistic multi-author borrowing.",
+        "argKind": "undercutting_objection",
+        "ontologyType": "meta_methodological",
+        "sharedRootCause": "",
+        "justificationSummary": "Both works are written by the same author (Er Gen) inside an intentional shared multiverse, which belongs to the 'planned transfictionality' category (like Sanderson's Cosmere) rather than uncoordinated agonistic collective works.",
+        "textualQuotes": [],
+        "groundedLabel": "IN",
+        "confidence": 0.95
+      },
+      {
+        "nodeID": "obj-thief-vrmmo-not-abduction",
+        "type": "I",
+        "text": "Objection: Rebirth of the Thief uses commercial VR headsets on Earth and cannot coexist with literal game-world abduction.",
+        "argKind": "undercutting_objection",
+        "ontologyType": "meta_methodological",
+        "sharedRootCause": "",
+        "justificationSummary": "Defeats arg-thief-gate-conflict: logging out of a VRMMO pod into contemporary Earth directly contradicts Gate of Revelation's premise of subjects trapped inside a literal game ontology.",
+        "textualQuotes": [],
+        "groundedLabel": "IN",
+        "confidence": 0.92
+      },
+      {
+        "nodeID": "ca-001",
+        "type": "CA",
+        "text": "Diegetic compossibility conflict on ww-rebirth-of-the-thief-who-roamed-the-world: 'vrmmo_near_future_earth' and 'infinite_flow_abduction' cannot coexist in one unified storyworld.",
+        "attackType": "compossibility_rebuttal"
+      },
+      {
+        "nodeID": "ca-002",
+        "type": "CA",
+        "text": "Diegetic compossibility conflict on ww-rebirth-of-the-thief-who-roamed-the-world: 'vrmmo_near_future_earth' and 'infinite_flow_abduction' cannot coexist in one unified storyworld.",
+        "attackType": "compossibility_rebuttal"
+      },
+      {
+        "nodeID": "ca-003",
+        "type": "CA",
+        "text": "Undercuts sufficiency: shared early cheat is a surface mechanic, not a shared cosmological root cause.",
+        "attackType": "undercutting_attack"
+      },
+      {
+        "nodeID": "ca-004",
+        "type": "CA",
+        "text": "Undercuts agonistic criterion: single-author shared universe (Er Gen), not uncoordinated multi-author borrowing.",
+        "attackType": "undercutting_attack"
+      },
+      {
+        "nodeID": "ca-005",
+        "type": "CA",
+        "text": "Undercuts compossibility: commercial VRMMO pod ontology defeats literal game-world abduction claim.",
+        "attackType": "undercutting_attack"
+      }
+    ],
+    "edges": [
+      {
+        "edgeID": "e1",
+        "fromID": "arg-thief-overgeared",
+        "toID": "ca-001"
+      },
+      {
+        "edgeID": "e2",
+        "fromID": "ca-001",
+        "toID": "arg-thief-gate-conflict"
+      },
+      {
+        "edgeID": "e3",
+        "fromID": "arg-thief-gate-conflict",
+        "toID": "ca-002"
+      },
+      {
+        "edgeID": "e4",
+        "fromID": "ca-002",
+        "toID": "arg-thief-overgeared"
+      },
+      {
+        "edgeID": "e5",
+        "fromID": "obj-surface-mechanic-desolate",
+        "toID": "ca-003"
+      },
+      {
+        "edgeID": "e6",
+        "fromID": "ca-003",
+        "toID": "arg-rmji-desolate"
+      },
+      {
+        "edgeID": "e7",
+        "fromID": "obj-same-author-ergen",
+        "toID": "ca-004"
+      },
+      {
+        "edgeID": "e8",
+        "fromID": "ca-004",
+        "toID": "arg-ri-issth"
+      },
+      {
+        "edgeID": "e9",
+        "fromID": "obj-thief-vrmmo-not-abduction",
+        "toID": "ca-005"
+      },
+      {
+        "edgeID": "e10",
+        "fromID": "ca-005",
+        "toID": "arg-thief-gate-conflict"
+      }
+    ]
+  },
+  "metadata": {
+    "formalism": "Dung Abstract Argumentation Framework (1995) serialized as xAIF",
+    "semantics": {
+      "groundedExtension": [
+        "arg-rmji-apte",
+        "arg-rmji-stargate",
+        "arg-terror-gate",
+        "arg-thief-overgeared",
+        "obj-same-author-ergen",
+        "obj-surface-mechanic-desolate",
+        "obj-thief-vrmmo-not-abduction"
+      ],
+      "groundedLabeling": {
+        "arg-rmji-apte": "IN",
+        "arg-rmji-stargate": "IN",
+        "arg-rmji-desolate": "OUT",
+        "arg-terror-gate": "IN",
+        "arg-thief-overgeared": "IN",
+        "arg-thief-gate-conflict": "OUT",
+        "arg-ri-issth": "OUT",
+        "obj-surface-mechanic-desolate": "IN",
+        "obj-same-author-ergen": "IN",
+        "obj-thief-vrmmo-not-abduction": "IN"
+      },
+      "preferredExtensions": [
+        [
+          "arg-rmji-apte",
+          "arg-rmji-stargate",
+          "arg-terror-gate",
+          "arg-thief-overgeared",
+          "obj-same-author-ergen",
+          "obj-surface-mechanic-desolate",
+          "obj-thief-vrmmo-not-abduction"
+        ]
+      ],
+      "stableExtensions": [
+        [
+          "arg-rmji-apte",
+          "arg-rmji-stargate",
+          "arg-terror-gate",
+          "arg-thief-overgeared",
+          "obj-same-author-ergen",
+          "obj-surface-mechanic-desolate",
+          "obj-thief-vrmmo-not-abduction"
+        ]
+      ],
+      "stableClusterHypotheses": [
+        {
+          "hypothesis_id": "stable-hypothesis-01",
+          "stable_extension": [
+            "arg-rmji-apte",
+            "arg-rmji-stargate",
+            "arg-terror-gate",
+            "arg-thief-overgeared",
+            "obj-same-author-ergen",
+            "obj-surface-mechanic-desolate",
+            "obj-thief-vrmmo-not-abduction"
+          ],
+          "accepted_lineage_claims": [
+            "arg-rmji-apte",
+            "arg-rmji-stargate",
+            "arg-terror-gate",
+            "arg-thief-overgeared"
+          ],
+          "defeated_lineage_claims": [
+            "arg-ri-issth",
+            "arg-rmji-desolate",
+            "arg-thief-gate-conflict"
+          ],
+          "clusters": [
+            {
+              "cluster_id": "stable-01-c01",
+              "novel_ids": [
+                "ww-alchemists-path-to-eternity",
+                "ww-rmji",
+                "ww-star-gate"
+              ],
+              "supporting_arguments": [
+                "arg-rmji-apte",
+                "arg-rmji-stargate"
+              ],
+              "ontologies": [
+                "xianxia_daoist_cultivation"
+              ],
+              "all_skeptical_core": true
+            },
+            {
+              "cluster_id": "stable-01-c02",
+              "novel_ids": [
+                "ww-gate-of-revelation",
+                "ww-terror-infinity"
+              ],
+              "supporting_arguments": [
+                "arg-terror-gate"
+              ],
+              "ontologies": [
+                "infinite_flow_abduction"
+              ],
+              "all_skeptical_core": true
+            },
+            {
+              "cluster_id": "stable-01-c03",
+              "novel_ids": [
+                "ww-overgeared",
+                "ww-rebirth-of-the-thief-who-roamed-the-world"
+              ],
+              "supporting_arguments": [
+                "arg-thief-overgeared"
+              ],
+              "ontologies": [
+                "vrmmo_near_future_earth"
+              ],
+              "all_skeptical_core": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

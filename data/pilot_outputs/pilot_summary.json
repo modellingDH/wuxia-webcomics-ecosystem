@@ -1,0 +1,441 @@
+{
+  "clusters": [
+    {
+      "cluster_id": "cluster-01",
+      "label": "Record of the Mortal Dao Lineage",
+      "seed_novel_ids": [
+        "mortal-dao-2008",
+        "seal-heavens-2014",
+        "sign-in-sect-2020"
+      ],
+      "member_novel_ids": [
+        "mortal-dao-2008",
+        "seal-heavens-2014",
+        "sign-in-sect-2020",
+        "unreferenced-jade-2022"
+      ],
+      "earliest_date": "2008-02-20",
+      "latest_date": "2022-04-01",
+      "metadata": {
+        "seed_count": 3,
+        "expanded_count": 1,
+        "anchor_novel_id": "mortal-dao-2008"
+      }
+    },
+    {
+      "cluster_id": "cluster-02",
+      "label": "Awakening of the Lone Hunter Lineage",
+      "seed_novel_ids": [
+        "regressed-necromancer-2021",
+        "solo-gates-2016"
+      ],
+      "member_novel_ids": [
+        "regressed-necromancer-2021",
+        "solo-gates-2016"
+      ],
+      "earliest_date": "2016-07-25",
+      "latest_date": "2021-02-10",
+      "metadata": {
+        "seed_count": 2,
+        "expanded_count": 0,
+        "anchor_novel_id": "solo-gates-2016"
+      }
+    }
+  ],
+  "xianxia_mechanics": {
+    "novels_with_fulltext": 4,
+    "shared_domain_terms": [
+      {
+        "term": "spirit",
+        "mean_tfidf": 0.317,
+        "novel_count": 4
+      },
+      {
+        "term": "qi",
+        "mean_tfidf": 0.2719,
+        "novel_count": 4
+      },
+      {
+        "term": "spirit stones",
+        "mean_tfidf": 0.2436,
+        "novel_count": 4
+      },
+      {
+        "term": "stones",
+        "mean_tfidf": 0.2436,
+        "novel_count": 4
+      },
+      {
+        "term": "establishment",
+        "mean_tfidf": 0.2188,
+        "novel_count": 4
+      },
+      {
+        "term": "foundation",
+        "mean_tfidf": 0.2188,
+        "novel_count": 4
+      },
+      {
+        "term": "foundation establishment",
+        "mean_tfidf": 0.2188,
+        "novel_count": 4
+      },
+      {
+        "term": "dantian",
+        "mean_tfidf": 0.1701,
+        "novel_count": 4
+      },
+      {
+        "term": "sect",
+        "mean_tfidf": 0.1701,
+        "novel_count": 4
+      },
+      {
+        "term": "stage",
+        "mean_tfidf": 0.1494,
+        "novel_count": 3
+      },
+      {
+        "term": "qi refining",
+        "mean_tfidf": 0.189,
+        "novel_count": 2
+      },
+      {
+        "term": "refining",
+        "mean_tfidf": 0.189,
+        "novel_count": 2
+      },
+      {
+        "term": "condensation",
+        "mean_tfidf": 0.1449,
+        "novel_count": 2
+      },
+      {
+        "term": "jade",
+        "mean_tfidf": 0.1449,
+        "novel_count": 2
+      },
+      {
+        "term": "pills",
+        "mean_tfidf": 0.1449,
+        "novel_count": 2
+      },
+      {
+        "term": "qi condensation",
+        "mean_tfidf": 0.1449,
+        "novel_count": 2
+      },
+      {
+        "term": "realm",
+        "mean_tfidf": 0.1121,
+        "novel_count": 2
+      },
+      {
+        "term": "trade",
+        "mean_tfidf": 0.1109,
+        "novel_count": 2
+      },
+      {
+        "term": "true",
+        "mean_tfidf": 0.1109,
+        "novel_count": 2
+      }
+    ],
+    "bracketed_ui_cues": [
+      {
+        "cue": "Status",
+        "mentions": 1,
+        "novel_count": 1
+      }
+    ],
+    "power_tier_mentions": [
+      {
+        "tier": "Foundation Establishment Stage",
+        "mentions": 1,
+        "novel_count": 1
+      }
+    ]
+  },
+  "fast_forwarding": {
+    "cluster_observations": [
+      {
+        "novel_id": "mortal-dao-2008",
+        "canonical_title": "Record of the Mortal Dao",
+        "original_year": 2008,
+        "mechanic_name": "Qi Refining / Condensation",
+        "first_chapter": 1,
+        "first_word_offset": 12,
+        "exposition_word_count": 132,
+        "gloss_density": 0.5889,
+        "total_mentions": 3
+      },
+      {
+        "novel_id": "mortal-dao-2008",
+        "canonical_title": "Record of the Mortal Dao",
+        "original_year": 2008,
+        "mechanic_name": "Foundation Establishment",
+        "first_chapter": 1,
+        "first_word_offset": 60,
+        "exposition_word_count": 54,
+        "gloss_density": 0.6667,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "mortal-dao-2008",
+        "canonical_title": "Record of the Mortal Dao",
+        "original_year": 2008,
+        "mechanic_name": "Dantian",
+        "first_chapter": 1,
+        "first_word_offset": 33,
+        "exposition_word_count": 74,
+        "gloss_density": 0.7875,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "mortal-dao-2008",
+        "canonical_title": "Record of the Mortal Dao",
+        "original_year": 2008,
+        "mechanic_name": "Spirit Stones",
+        "first_chapter": 1,
+        "first_word_offset": 74,
+        "exposition_word_count": 40,
+        "gloss_density": 0.37,
+        "total_mentions": 2
+      },
+      {
+        "novel_id": "seal-heavens-2014",
+        "canonical_title": "Sealing the Nine Heavens",
+        "original_year": 2014,
+        "mechanic_name": "Qi Refining / Condensation",
+        "first_chapter": 1,
+        "first_word_offset": 0,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "seal-heavens-2014",
+        "canonical_title": "Sealing the Nine Heavens",
+        "original_year": 2014,
+        "mechanic_name": "Foundation Establishment",
+        "first_chapter": 1,
+        "first_word_offset": 11,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "seal-heavens-2014",
+        "canonical_title": "Sealing the Nine Heavens",
+        "original_year": 2014,
+        "mechanic_name": "Dantian",
+        "first_chapter": 1,
+        "first_word_offset": 43,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "seal-heavens-2014",
+        "canonical_title": "Sealing the Nine Heavens",
+        "original_year": 2014,
+        "mechanic_name": "Spirit Stones",
+        "first_chapter": 1,
+        "first_word_offset": 22,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 2
+      },
+      {
+        "novel_id": "sign-in-sect-2020",
+        "canonical_title": "Signing In at the Sword Sect for Ten Thousand Years",
+        "original_year": 2020,
+        "mechanic_name": "Qi Refining / Condensation",
+        "first_chapter": 1,
+        "first_word_offset": 11,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "sign-in-sect-2020",
+        "canonical_title": "Signing In at the Sword Sect for Ten Thousand Years",
+        "original_year": 2020,
+        "mechanic_name": "Foundation Establishment",
+        "first_chapter": 1,
+        "first_word_offset": 41,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 2
+      },
+      {
+        "novel_id": "sign-in-sect-2020",
+        "canonical_title": "Signing In at the Sword Sect for Ten Thousand Years",
+        "original_year": 2020,
+        "mechanic_name": "Dantian",
+        "first_chapter": 1,
+        "first_word_offset": 32,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "sign-in-sect-2020",
+        "canonical_title": "Signing In at the Sword Sect for Ten Thousand Years",
+        "original_year": 2020,
+        "mechanic_name": "Spirit Stones",
+        "first_chapter": 1,
+        "first_word_offset": 8,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "unreferenced-jade-2022",
+        "canonical_title": "Jade Pavilion Alchemist",
+        "original_year": 2022,
+        "mechanic_name": "Qi Refining / Condensation",
+        "first_chapter": 1,
+        "first_word_offset": 12,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "unreferenced-jade-2022",
+        "canonical_title": "Jade Pavilion Alchemist",
+        "original_year": 2022,
+        "mechanic_name": "Foundation Establishment",
+        "first_chapter": 1,
+        "first_word_offset": 26,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "unreferenced-jade-2022",
+        "canonical_title": "Jade Pavilion Alchemist",
+        "original_year": 2022,
+        "mechanic_name": "Dantian",
+        "first_chapter": 1,
+        "first_word_offset": 20,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 1
+      },
+      {
+        "novel_id": "unreferenced-jade-2022",
+        "canonical_title": "Jade Pavilion Alchemist",
+        "original_year": 2022,
+        "mechanic_name": "Spirit Stones",
+        "first_chapter": 1,
+        "first_word_offset": 4,
+        "exposition_word_count": 0,
+        "gloss_density": 0.0,
+        "total_mentions": 2
+      }
+    ],
+    "control_observations": [
+      {
+        "novel_id": "clockwork-sea-2021",
+        "canonical_title": "Chronicles of the Clockwork Sea",
+        "original_year": 2021,
+        "mechanic_name": "Chrono-Weaving",
+        "first_chapter": 1,
+        "first_word_offset": 3,
+        "exposition_word_count": 76,
+        "gloss_density": 1.0,
+        "total_mentions": 2
+      }
+    ],
+    "cluster_trend": {
+      "n_observations": 16,
+      "gloss_density_slope_per_year": -0.04022,
+      "first_offset_slope_per_year": -1.76,
+      "spearman_r_gloss": -0.7647,
+      "spearman_p_gloss": 0.0006
+    },
+    "control_trend": {
+      "n_observations": 0,
+      "gloss_density_slope_per_year": null,
+      "first_offset_slope_per_year": null,
+      "spearman_r_gloss": null,
+      "spearman_p_gloss": null
+    }
+  },
+  "traversals": {
+    "novel_count": 4,
+    "distinct_authors": 4,
+    "timespan_years": 14,
+    "earliest_original_year": 2008,
+    "latest_original_year": 2022,
+    "total_chapters": 8,
+    "total_words": 317,
+    "active_mechanics_union": 4,
+    "shared_substrate_mechanics": 4,
+    "shared_substrate_ratio": 1.0,
+    "mean_traversal_divergence": 0.9085
+  },
+  "classic_fantasy_comparison": [
+    {
+      "work": "[Webnovel Cluster] Record of the Mortal Dao Lineage",
+      "author_model": "Agonistic multi-author (4 uncoordinated authors)",
+      "approx_words": 317,
+      "approx_works_or_volumes": 4,
+      "worldbuilding_mode": "Tacitly shared substrate (4/4 shared mechanics)",
+      "exposition_strategy": "Fast-forwarded via reader literacy (-0.0402 gloss/yr)",
+      "narrative_traversal_profile": "Competing parallel traversals (mean divergence: 0.9085)",
+      "literature_anchor": "Empirical pipeline measurement (this study)"
+    },
+    {
+      "work": "Tolkien's Legendarium",
+      "author_model": "Single author (archival philological sub-creation)",
+      "approx_words": 1100000,
+      "approx_works_or_volumes": 6,
+      "worldbuilding_mode": "High internal consistency, deep diachronic history & constructed languages",
+      "exposition_strategy": "Gradual diegetic immersion + appendices (self-contained secondary belief)",
+      "narrative_traversal_profile": "Few canonical traversals across deep historical strata",
+      "literature_anchor": "Tolkien (1947); Wolf (2012) completeness & consistency exemplar"
+    },
+    {
+      "work": "The Wheel of Time",
+      "author_model": "Single primary author (completed by 1 successor)",
+      "approx_words": 4400000,
+      "approx_works_or_volumes": 15,
+      "worldbuilding_mode": "Centralized encyclopedic world-bible with multi-POV convergence",
+      "exposition_strategy": "Front-loaded rustic-start onboarding, expanding progressively over volumes",
+      "narrative_traversal_profile": "Single overarching macro-plot with ~148 POV characters",
+      "literature_anchor": "Wolf (2012) high-completeness serial epic fantasy"
+    },
+    {
+      "work": "Malazan Book of the Fallen",
+      "author_model": "Dual-author co-created RPG setting (Erikson & Esslemont)",
+      "approx_words": 3325000,
+      "approx_works_or_volumes": 10,
+      "worldbuilding_mode": "In medias res archaeological worldbuilding from shared tabletop substrate",
+      "exposition_strategy": "Deliberately withheld exposition (aesthetic opacity, not prior-reader genre literacy)",
+      "narrative_traversal_profile": "Divergent regional campaigns converging on shared cosmology",
+      "literature_anchor": "Ryan (2014) transfictional worldbuilding from ludic substrate"
+    },
+    {
+      "work": "Sanderson's Cosmere",
+      "author_model": "Single author (planned interconnected cinematic universe)",
+      "approx_words": 5000000,
+      "approx_works_or_volumes": 20,
+      "worldbuilding_mode": "Explicitly codified hard-magic physics (Realmatic Theory) across planets",
+      "exposition_strategy": "Each series re-onboards local magic while rewarding cross-series readers with Easter eggs",
+      "narrative_traversal_profile": "Multiple planetary series linked by shared metaphysical laws",
+      "literature_anchor": "Wolf (2012) systematic invention; Ryan (2014) planned transfictionality"
+    }
+  ],
+  "dh_standard_exports": {
+    "lrmoo_jsonld": "/Users/apa224/Code/webnovels/data/pilot_outputs/dh_standards/works_lrmoo.jsonld",
+    "skos_tropes_jsonld": "/Users/apa224/Code/webnovels/data/pilot_outputs/dh_standards/tropes_skos.jsonld",
+    "web_annotations_jsonld": "/Users/apa224/Code/webnovels/data/pilot_outputs/dh_standards/lineage_web_annotations.jsonld",
+    "gephi_gexf": "/Users/apa224/Code/webnovels/data/pilot_outputs/dh_standards/lineage_network.gexf",
+    "gephi_graphml": "/Users/apa224/Code/webnovels/data/pilot_outputs/dh_standards/lineage_network.graphml",
+    "palladio_nodes_csv": "/Users/apa224/Code/webnovels/data/pilot_outputs/dh_standards/palladio_nodes.csv",
+    "palladio_edges_csv": "/Users/apa224/Code/webnovels/data/pilot_outputs/dh_standards/palladio_edges.csv",
+    "tei_xml_files": "7 files in /Users/apa224/Code/webnovels/data/pilot_outputs/dh_standards/tei"
+  }
+}

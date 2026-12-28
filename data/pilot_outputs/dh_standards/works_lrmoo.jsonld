@@ -1,0 +1,236 @@
+{
+  "@context": {
+    "lrmoo": "http://iflastandards.info/ns/lrm/lrmoo/",
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "schema": "https://schema.org/"
+  },
+  "@graph": [
+    {
+      "@id": "urn:webnovels:work:mortal-dao-2008",
+      "@type": "lrmoo:F1_Work",
+      "rdfs:label": "Record of the Mortal Dao",
+      "skos:altLabel": [
+        "Mortal Dao",
+        "RMD"
+      ],
+      "dcterms:creator": "Wang Yu-Style",
+      "dcterms:language": "zh",
+      "dcterms:created": "2008-02-20",
+      "dcterms:subject": [
+        "Cautious Protagonist",
+        "Cultivation",
+        "Spirit Stones",
+        "Xianxia"
+      ],
+      "lrmoo:R3_is_realised_in": {
+        "@id": "urn:webnovels:expression:mortal-dao-2008:en"
+      }
+    },
+    {
+      "@id": "urn:webnovels:expression:mortal-dao-2008:en",
+      "@type": "lrmoo:F2_Expression",
+      "rdfs:label": "Record of the Mortal Dao (English Expression)",
+      "dcterms:language": "en",
+      "dcterms:issued": "2017-01-10",
+      "dcterms:source": "public_dataset",
+      "schema:wordCount": 122,
+      "lrmoo:R3i_realises": {
+        "@id": "urn:webnovels:work:mortal-dao-2008"
+      }
+    },
+    {
+      "@id": "urn:webnovels:work:seal-heavens-2014",
+      "@type": "lrmoo:F1_Work",
+      "rdfs:label": "Sealing the Nine Heavens",
+      "skos:altLabel": [
+        "SNH"
+      ],
+      "dcterms:creator": "Er Gen-Style",
+      "dcterms:language": "zh",
+      "dcterms:created": "2014-03-01",
+      "dcterms:subject": [
+        "Cultivation",
+        "Greedy Scholar",
+        "Spirit Stones",
+        "Xianxia"
+      ],
+      "lrmoo:R3_is_realised_in": {
+        "@id": "urn:webnovels:expression:seal-heavens-2014:en"
+      }
+    },
+    {
+      "@id": "urn:webnovels:expression:seal-heavens-2014:en",
+      "@type": "lrmoo:F2_Expression",
+      "rdfs:label": "Sealing the Nine Heavens (English Expression)",
+      "dcterms:language": "en",
+      "dcterms:issued": "2015-05-01",
+      "dcterms:source": "wuxiaworld",
+      "schema:wordCount": 66,
+      "lrmoo:R3i_realises": {
+        "@id": "urn:webnovels:work:seal-heavens-2014"
+      }
+    },
+    {
+      "@id": "urn:webnovels:work:solo-gates-2016",
+      "@type": "lrmoo:F1_Work",
+      "rdfs:label": "Awakening of the Lone Hunter",
+      "skos:altLabel": [
+        "ALH"
+      ],
+      "dcterms:creator": "Chugong-Style",
+      "dcterms:language": "ko",
+      "dcterms:created": "2016-07-25",
+      "dcterms:subject": [
+        "Dungeon Gates",
+        "Hunter",
+        "LitRPG",
+        "System"
+      ],
+      "lrmoo:R3_is_realised_in": {
+        "@id": "urn:webnovels:expression:solo-gates-2016:en"
+      }
+    },
+    {
+      "@id": "urn:webnovels:expression:solo-gates-2016:en",
+      "@type": "lrmoo:F2_Expression",
+      "rdfs:label": "Awakening of the Lone Hunter (English Expression)",
+      "dcterms:language": "en",
+      "dcterms:issued": "2018-11-01",
+      "dcterms:source": "public_dataset",
+      "schema:wordCount": 58,
+      "lrmoo:R3i_realises": {
+        "@id": "urn:webnovels:work:solo-gates-2016"
+      }
+    },
+    {
+      "@id": "urn:webnovels:work:sign-in-sect-2020",
+      "@type": "lrmoo:F1_Work",
+      "rdfs:label": "Signing In at the Sword Sect for Ten Thousand Years",
+      "skos:altLabel": [
+        "SISS"
+      ],
+      "dcterms:creator": "Qidian Fast-Paced Author",
+      "dcterms:language": "zh",
+      "dcterms:created": "2020-07-15",
+      "dcterms:subject": [
+        "Cultivation",
+        "Sign-In System",
+        "Spirit Stones",
+        "Xianxia"
+      ],
+      "lrmoo:R3_is_realised_in": {
+        "@id": "urn:webnovels:expression:sign-in-sect-2020:en"
+      }
+    },
+    {
+      "@id": "urn:webnovels:expression:sign-in-sect-2020:en",
+      "@type": "lrmoo:F2_Expression",
+      "rdfs:label": "Signing In at the Sword Sect for Ten Thousand Years (English Expression)",
+      "dcterms:language": "en",
+      "dcterms:issued": "2021-01-15",
+      "dcterms:source": "public_dataset",
+      "schema:wordCount": 73,
+      "lrmoo:R3i_realises": {
+        "@id": "urn:webnovels:work:sign-in-sect-2020"
+      }
+    },
+    {
+      "@id": "urn:webnovels:work:regressed-necromancer-2021",
+      "@type": "lrmoo:F1_Work",
+      "rdfs:label": "The Regressed S-Rank Necromancer",
+      "skos:altLabel": [
+        "RSN"
+      ],
+      "dcterms:creator": "Munpia Rival",
+      "dcterms:language": "ko",
+      "dcterms:created": "2021-02-10",
+      "dcterms:subject": [
+        "Dungeon Gates",
+        "Hunter",
+        "Regression",
+        "System"
+      ],
+      "lrmoo:R3_is_realised_in": {
+        "@id": "urn:webnovels:expression:regressed-necromancer-2021:en"
+      }
+    },
+    {
+      "@id": "urn:webnovels:expression:regressed-necromancer-2021:en",
+      "@type": "lrmoo:F2_Expression",
+      "rdfs:label": "The Regressed S-Rank Necromancer (English Expression)",
+      "dcterms:language": "en",
+      "dcterms:issued": "2021-08-01",
+      "dcterms:source": "wuxiaworld",
+      "schema:wordCount": 44,
+      "lrmoo:R3i_realises": {
+        "@id": "urn:webnovels:work:regressed-necromancer-2021"
+      }
+    },
+    {
+      "@id": "urn:webnovels:work:clockwork-sea-2021",
+      "@type": "lrmoo:F1_Work",
+      "rdfs:label": "Chronicles of the Clockwork Sea",
+      "skos:altLabel": [
+        "CCS"
+      ],
+      "dcterms:creator": "Independent Author",
+      "dcterms:language": "en",
+      "dcterms:created": "2021-05-01",
+      "dcterms:subject": [
+        "Nautical",
+        "Original Magic",
+        "Steampunk"
+      ],
+      "lrmoo:R3_is_realised_in": {
+        "@id": "urn:webnovels:expression:clockwork-sea-2021:en"
+      }
+    },
+    {
+      "@id": "urn:webnovels:expression:clockwork-sea-2021:en",
+      "@type": "lrmoo:F2_Expression",
+      "rdfs:label": "Chronicles of the Clockwork Sea (English Expression)",
+      "dcterms:language": "en",
+      "dcterms:issued": "2021-05-01",
+      "dcterms:source": "public_dataset",
+      "schema:wordCount": 38,
+      "lrmoo:R3i_realises": {
+        "@id": "urn:webnovels:work:clockwork-sea-2021"
+      }
+    },
+    {
+      "@id": "urn:webnovels:work:unreferenced-jade-2022",
+      "@type": "lrmoo:F1_Work",
+      "rdfs:label": "Jade Pavilion Alchemist",
+      "skos:altLabel": [
+        "JPA"
+      ],
+      "dcterms:creator": "New Wave Author",
+      "dcterms:language": "zh",
+      "dcterms:created": "2022-04-01",
+      "dcterms:subject": [
+        "Alchemy",
+        "Cultivation",
+        "Spirit Stones",
+        "Xianxia"
+      ],
+      "lrmoo:R3_is_realised_in": {
+        "@id": "urn:webnovels:expression:unreferenced-jade-2022:en"
+      }
+    },
+    {
+      "@id": "urn:webnovels:expression:unreferenced-jade-2022:en",
+      "@type": "lrmoo:F2_Expression",
+      "rdfs:label": "Jade Pavilion Alchemist (English Expression)",
+      "dcterms:language": "en",
+      "dcterms:issued": "2022-09-01",
+      "dcterms:source": "public_dataset",
+      "schema:wordCount": 56,
+      "lrmoo:R3i_realises": {
+        "@id": "urn:webnovels:work:unreferenced-jade-2022"
+      }
+    }
+  ]
+}

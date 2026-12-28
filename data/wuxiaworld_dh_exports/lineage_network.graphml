@@ -1,0 +1,2644 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d10" for="edge" attr.name="shared_element" attr.type="string"/>
+<key id="d9" for="edge" attr.name="relation_type" attr.type="string"/>
+<key id="d8" for="edge" attr.name="evidence_type" attr.type="string"/>
+<key id="d7" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d6" for="node" attr.name="cluster_id" attr.type="string"/>
+<key id="d5" for="node" attr.name="popularity_rank" attr.type="long"/>
+<key id="d4" for="node" attr.name="word_count" attr.type="long"/>
+<key id="d3" for="node" attr.name="original_year" attr.type="long"/>
+<key id="d2" for="node" attr.name="original_language" attr.type="string"/>
+<key id="d1" for="node" attr.name="author" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="ww-child-of-light">
+  <data key="d0">Child of Light</data>
+  <data key="d1">Tang Jia San Shao (唐家三少)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2004</data>
+  <data key="d4">6939</data>
+  <data key="d5">133</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-etranger">
+  <data key="d0">Etranger</data>
+  <data key="d1">Yo Sam (요삼)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2007</data>
+  <data key="d4">10460</data>
+  <data key="d5">68</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-terror-infinity">
+  <data key="d0">Terror Infinity</data>
+  <data key="d1">Zhttty</data>
+  <data key="d2">zh</data>
+  <data key="d3">2007</data>
+  <data key="d4">8720</data>
+  <data key="d5">103</data>
+  <data key="d6">cluster-04</data>
+</node>
+<node id="ww-talisman-emperor">
+  <data key="d0">Talisman Emperor</data>
+  <data key="d1">Xiao Jinyu (萧瑾瑜)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2008</data>
+  <data key="d4">12243</data>
+  <data key="d5">236</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-rmji">
+  <data key="d0">A Record of a Mortal’s Journey to Immortality</data>
+  <data key="d1">Wang Yu (忘语)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2008</data>
+  <data key="d4">8011</data>
+  <data key="d5">64</data>
+  <data key="d6">cluster-01</data>
+</node>
+<node id="ww-coiling-dragon">
+  <data key="d0">Coiling Dragon</data>
+  <data key="d1">I Eat Tomatoes (我吃西红柿)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2008</data>
+  <data key="d4">12215</data>
+  <data key="d5">51</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-battle-through-the-heavens">
+  <data key="d0">Battle Through the Heavens</data>
+  <data key="d1">Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2009</data>
+  <data key="d4">7816</data>
+  <data key="d5">148</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-renegade-immortal">
+  <data key="d0">Renegade Immortal</data>
+  <data key="d1">Er Gen (耳根)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2009</data>
+  <data key="d4">8750</data>
+  <data key="d5">53</data>
+  <data key="d6">cluster-02</data>
+</node>
+<node id="ww-dio">
+  <data key="d0">D.I.O</data>
+  <data key="d1">박건</data>
+  <data key="d2">ko</data>
+  <data key="d3">2010</data>
+  <data key="d4">9950</data>
+  <data key="d5">240</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-physician-not-a-consort">
+  <data key="d0">Physician, Not a Consort</data>
+  <data key="d1">Passerby and Scarecrow(过路人与稻草人)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2010</data>
+  <data key="d4">5312</data>
+  <data key="d5">190</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-city-of-sin">
+  <data key="d0">City of Sin</data>
+  <data key="d1">Misty Rain of Jiangnan (烟雨江南)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2010</data>
+  <data key="d4">18682</data>
+  <data key="d5">77</data>
+  <data key="d6">cluster-03</data>
+</node>
+<node id="ww-heavenly-jewel-change">
+  <data key="d0">Heavenly Jewel Change</data>
+  <data key="d1">Tang Jia San Shao (唐家三少)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2010</data>
+  <data key="d4">6397</data>
+  <data key="d5">149</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-rebirth-of-the-thief-who-roamed-the-world">
+  <data key="d0">Rebirth of the Thief Who Roamed the World</data>
+  <data key="d1">Mad Snail (发飙的蜗牛)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2010</data>
+  <data key="d4">13624</data>
+  <data key="d5">52</data>
+  <data key="d6">cluster-05</data>
+</node>
+<node id="ww-killer-nights">
+  <data key="d0">Killer Nights</data>
+  <data key="d1">A Lifetime-Wandering Cat(一生流浪的猫)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2011</data>
+  <data key="d4">8810</data>
+  <data key="d5">111</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-show-me-the-money">
+  <data key="d0">Show Me The Money</data>
+  <data key="d1">Wu Shao Ling(武少陵)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2011</data>
+  <data key="d4">8514</data>
+  <data key="d5">70</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-charm-of-soul-pets">
+  <data key="d0">The Charm of Soul Pets</data>
+  <data key="d1">Chaos(乱),also known as Fish’s Sky (鱼的天空)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2011</data>
+  <data key="d4">8315</data>
+  <data key="d5">134</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-ancient-strengthening-technique">
+  <data key="d0">Ancient Strengthening Technique</data>
+  <data key="d1">I Am Superfluous(我是多余人)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2012</data>
+  <data key="d4">7587</data>
+  <data key="d5">235</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-dragon-war-god">
+  <data key="d0">Dragon War God</data>
+  <data key="d1">Feng Qingyang (风青阳)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2012</data>
+  <data key="d4">11384</data>
+  <data key="d5">198</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-am-overlord">
+  <data key="d0">I Am Overlord</data>
+  <data key="d1">I Am Pure(我本纯洁)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2012</data>
+  <data key="d4">7494</data>
+  <data key="d5">242</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-immortal-devil-transformation">
+  <data key="d0">Immortal Devil Transformation</data>
+  <data key="d1">Innocent (无罪)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2012</data>
+  <data key="d4">11384</data>
+  <data key="d5">66</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-sage-monarch">
+  <data key="d0">Sage Monarch</data>
+  <data key="d1">Divine Dreamwalker (梦入神机)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2012</data>
+  <data key="d4">0</data>
+  <data key="d5">213</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-desolate-era">
+  <data key="d0">Desolate Era</data>
+  <data key="d1">I Eat Tomatoes (我吃西红柿)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2012</data>
+  <data key="d4">11693</data>
+  <data key="d5">46</data>
+  <data key="d6">cluster-01</data>
+</node>
+<node id="ww-martial-world">
+  <data key="d0">Martial World</data>
+  <data key="d1">Cocooned Cow (蚕茧里的牛)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2012</data>
+  <data key="d4">14632</data>
+  <data key="d5">65</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-beastmaster-king">
+  <data key="d0">Beastmaster King</data>
+  <data key="d1">Sounding Stream (轻泉流响)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2013</data>
+  <data key="d4">7706</data>
+  <data key="d5">199</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-destroyer-of-ice-and-fire">
+  <data key="d0">Destroyer of Ice and Fire</data>
+  <data key="d1">Innocent (无罪)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2013</data>
+  <data key="d4">10264</data>
+  <data key="d5">125</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-everlasting">
+  <data key="d0">Everlasting</data>
+  <data key="d1">Leo East(狮子东)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2013</data>
+  <data key="d4">12449</data>
+  <data key="d5">229</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-perfect-world">
+  <data key="d0">Perfect World</data>
+  <data key="d1">Chen Dong (辰东)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2013</data>
+  <data key="d4">8655</data>
+  <data key="d5">150</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-great-ruler">
+  <data key="d0">The Great Ruler</data>
+  <data key="d1">Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2013</data>
+  <data key="d4">11554</data>
+  <data key="d5">142</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-martial-god-asura">
+  <data key="d0">Martial God Asura</data>
+  <data key="d1">Kindhearted Bee(善良的蜜蜂)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2013</data>
+  <data key="d4">9220</data>
+  <data key="d5">232</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-above-your-head">
+  <data key="d0">Above Your Head</data>
+  <data key="d1">박건</data>
+  <data key="d2">ko</data>
+  <data key="d3">2014</data>
+  <data key="d4">10429</data>
+  <data key="d5">237</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-god-of-blackfield">
+  <data key="d0">God of Blackfield</data>
+  <data key="d1">무장</data>
+  <data key="d2">ko</data>
+  <data key="d3">2014</data>
+  <data key="d4">0</data>
+  <data key="d5">129</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-immortal-soaring-blade">
+  <data key="d0">Immortal Soaring Blade</data>
+  <data key="d1">The moon bridge is still there(桥月仍在)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">11761</data>
+  <data key="d5">222</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-life-once-again">
+  <data key="d0">Life, Once Again!</data>
+  <data key="d1">Wise Dragon (어진용)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2014</data>
+  <data key="d4">11393</data>
+  <data key="d5">17</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-sovereign-of-the-three-realms">
+  <data key="d0">Sovereign of the Three Realms</data>
+  <data key="d1">Li Tian(犁天)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">11529</data>
+  <data key="d5">209</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-spirit-realm">
+  <data key="d0">Spirit Realm</data>
+  <data key="d1">Ni Cang Tian(逆苍天)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">13323</data>
+  <data key="d5">210</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-shall-seal-the-heavens">
+  <data key="d0">I Shall Seal the Heavens</data>
+  <data key="d1">Er Gen (耳根)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">12339</data>
+  <data key="d5">63</data>
+  <data key="d6">cluster-02</data>
+</node>
+<node id="ww-monarch-of-evernight">
+  <data key="d0">Monarch of Evernight</data>
+  <data key="d1">Misty Rain of Jiangnan (烟雨江南)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">0</data>
+  <data key="d5">136</data>
+  <data key="d6">cluster-03</data>
+</node>
+<node id="ww-emperors-domination">
+  <data key="d0">Emperor’s Domination</data>
+  <data key="d1">Yanbi Xiaosheng (厌笔萧生)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">4269</data>
+  <data key="d5">118</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-skyfire-avenue">
+  <data key="d0">Skyfire Avenue</data>
+  <data key="d1">Tang Jia San Shao (唐家三少)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">8143</data>
+  <data key="d5">84</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-against-the-gods">
+  <data key="d0">Against the Gods</data>
+  <data key="d1">Mars Gravity(火星引力)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">10058</data>
+  <data key="d5">102</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-warlock-of-the-magus-world">
+  <data key="d0">Warlock of the Magus World</data>
+  <data key="d1">The Plagiarist(文抄公)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2014</data>
+  <data key="d4">10436</data>
+  <data key="d5">75</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-overgeared">
+  <data key="d0">Overgeared</data>
+  <data key="d1">Park Saenal (박새날)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2014</data>
+  <data key="d4">11339</data>
+  <data key="d5">38</data>
+  <data key="d6">cluster-05</data>
+</node>
+<node id="ww-almighty-sword-domain">
+  <data key="d0">Almighty Sword Domain</data>
+  <data key="d1">On Azure Phoenix Peak (青鸾峰上)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">12523</data>
+  <data key="d5">226</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-big-life">
+  <data key="d0">Big Life</data>
+  <data key="d1">JIHO</data>
+  <data key="d2">ko</data>
+  <data key="d3">2015</data>
+  <data key="d4">7025</data>
+  <data key="d5">19</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-heavens-devourer">
+  <data key="d0">Heaven's Devourer</data>
+  <data key="d1">Feng Qingyang (风青阳)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">12269</data>
+  <data key="d5">247</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-imperial-god-emperor">
+  <data key="d0">Imperial God Emperor</data>
+  <data key="d1">Warring Blades (乱世狂刀)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">9176</data>
+  <data key="d5">244</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-infinite-competitive-dungeon-society">
+  <data key="d0">Infinite Competitive Dungeon Society</data>
+  <data key="d1">ToyCar</data>
+  <data key="d2">ko</data>
+  <data key="d3">2015</data>
+  <data key="d4">0</data>
+  <data key="d5">160</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-nine-star-hegemon">
+  <data key="d0">Nine Star Hegemon Body Art</data>
+  <data key="d1">Ordinary Magician (平凡魔术师)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">9425</data>
+  <data key="d5">156</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-overlord-of-blood-and-iron">
+  <data key="d0">Overlord of Blood and Iron</data>
+  <data key="d1">Dam Hwa Gong (담화공)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2015</data>
+  <data key="d4">9088</data>
+  <data key="d5">203</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-poison-physician-consort">
+  <data key="d0">Poison Physician Consort</data>
+  <data key="d1">Ershisi Hui(二十四会)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">5877</data>
+  <data key="d5">231</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-legend-of-the-dragon-king">
+  <data key="d0">Soul Land 3: Legend of the Dragon King</data>
+  <data key="d1">Tang Jia San Shao (唐家三少)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">6150</data>
+  <data key="d5">177</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-still-wait-for-me">
+  <data key="d0">Still, Wait for Me</data>
+  <data key="d1">Xiang Tingsheng(项庭生)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">11542</data>
+  <data key="d5">49</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-tales-of-demons-and-gods">
+  <data key="d0">Tales of Demons &amp; Gods</data>
+  <data key="d1">Mad Snail (发飙的蜗牛)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">11362</data>
+  <data key="d5">174</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-tranxending-vision">
+  <data key="d0">TranXending Vision</data>
+  <data key="d1">Li Xianyu (李闲鱼)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">10316</data>
+  <data key="d5">211</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-gate-of-revelation">
+  <data key="d0">Gate of Revelation</data>
+  <data key="d1">Dancing(跳舞)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2015</data>
+  <data key="d4">8705</data>
+  <data key="d5">124</data>
+  <data key="d6">cluster-04</data>
+</node>
+<node id="ww-archfiend">
+  <data key="d0">Archfiend</data>
+  <data key="d1">Nocturnal Stranger(厄夜怪客)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">12190</data>
+  <data key="d5">104</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-demoness-art-of-vengeance">
+  <data key="d0">Demoness's Art of Vengeance</data>
+  <data key="d1">Meditation Rock (冥想石)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">9538</data>
+  <data key="d5">252</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-descent-of-the-demon-master">
+  <data key="d0">Descent of the Demon Master</data>
+  <data key="d1">Wolbaek</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">13467</data>
+  <data key="d5">181</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-divine-throne-of-primordial-blood">
+  <data key="d0">Divine Throne of Primordial Blood</data>
+  <data key="d1">Zero Fate (缘分0)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">11012</data>
+  <data key="d5">85</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-dragon-poor">
+  <data key="d0">Dragon Poor</data>
+  <data key="d1">Geulump (글럼프)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">8072</data>
+  <data key="d5">138</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-fields-of-gold">
+  <data key="d0">Fields of Gold</data>
+  <data key="d1">Tranquil Fine Rain (姽婳晴雨)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">9049</data>
+  <data key="d5">59</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-game-of-divine-thrones">
+  <data key="d0">Game of Divine Thrones</data>
+  <data key="d1"> Jang Myeongsu (장명수)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">0</data>
+  <data key="d5">248</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-leveling-up-alone">
+  <data key="d0">Leveling Up Alone</data>
+  <data key="d1">Sinfeel</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">14159</data>
+  <data key="d5">251</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-lord-of-all-realms">
+  <data key="d0">Lord of All Realms</data>
+  <data key="d1">Ni Cang Tian(逆苍天)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">8871</data>
+  <data key="d5">212</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-otherworldly-merchant">
+  <data key="d0">Otherworldly Merchant</data>
+  <data key="d1">Ninth Daoist(道门老九)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">8506</data>
+  <data key="d5">200</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-physicians-odyssey">
+  <data key="d0">Physician’s Odyssey</data>
+  <data key="d1">Smoking Pipe Bro (烟斗老哥)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">13608</data>
+  <data key="d5">193</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-rankers-return">
+  <data key="d0">Ranker's Return</data>
+  <data key="d1">B-ram (영비람)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">9092</data>
+  <data key="d5">178</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-rebirth-of-a-fashionista-this-life-is-so-last-season">
+  <data key="d0">Rebirth of a Fashionista: This Life Is Soo Last Season</data>
+  <data key="d1">Busy Beans (豆子很忙)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">0</data>
+  <data key="d5">245</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-record-of-a-thousand-lives">
+  <data key="d0">Record of a Thousand Lives</data>
+  <data key="d1">플래터</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">9852</data>
+  <data key="d5">39</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-refining-the-mountains-and-rivers">
+  <data key="d0">Refining the Mountains and Rivers</data>
+  <data key="d1">Cafeteria Bun (食堂包子)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">0</data>
+  <data key="d5">225</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-seoul-stations-necromancer">
+  <data key="d0">Seoul Station’s Necromancer</data>
+  <data key="d1">Jin Seolwoo (진설우)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">5883</data>
+  <data key="d5">155</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-split-zone-13">
+  <data key="d0">Split Zone 13</data>
+  <data key="d1">Yu Wei (虞薇)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">11587</data>
+  <data key="d5">90</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-sundering-nature">
+  <data key="d0">Sundering Nature</data>
+  <data key="d1">Teacher Clear River(清河老师)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">11119</data>
+  <data key="d5">195</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-prodigies-war">
+  <data key="d0">The Prodigies War</data>
+  <data key="d1">Xiao Jinyu (萧瑾瑜)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">7585</data>
+  <data key="d5">201</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-regressor-of-mount-hua">
+  <data key="d0">The Regressor of Mount Hua</data>
+  <data key="d1">JUN</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">12348</data>
+  <data key="d5">57</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-sovereigns-ascension">
+  <data key="d0">The Sovereign's Ascension</data>
+  <data key="d1">Fiery Moon(月如火)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">8929</data>
+  <data key="d5">214</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-tomb-raider-king">
+  <data key="d0">Tomb Raider King</data>
+  <data key="d1">SAN.G (산지직송)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2016</data>
+  <data key="d4">0</data>
+  <data key="d5">143</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-transmigrator-meets-reincarnator">
+  <data key="d0">Transmigrator Meets Reincarnator</data>
+  <data key="d1">Snow Mountain Mists (雪山岚)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">6198</data>
+  <data key="d5">95</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-upgrade-specialist-in-another-world">
+  <data key="d0">Upgrade Specialist in Another World</data>
+  <data key="d1">Endless Sea of Clouds (茫茫云海)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">11567</data>
+  <data key="d5">169</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-a-will-eternal">
+  <data key="d0">A Will Eternal</data>
+  <data key="d1">Er Gen (耳根)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2016</data>
+  <data key="d4">10200</data>
+  <data key="d5">16</data>
+  <data key="d6">cluster-02</data>
+</node>
+<node id="ww-rmjiir">
+  <data key="d0">A Record of a Mortal's Journey to Immortality: Immortal Realm</data>
+  <data key="d1">Wang Yu (忘语)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2017</data>
+  <data key="d4">12524</data>
+  <data key="d5">139</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-barbarian-quest">
+  <data key="d0">Barbarian Quest</data>
+  <data key="d1">baeksu noble</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">12266</data>
+  <data key="d5">12</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-become-a-star">
+  <data key="d0">Become a Star</data>
+  <data key="d1">바람꽃잎</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">13316</data>
+  <data key="d5">33</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-book-eater">
+  <data key="d0">Book Eater</data>
+  <data key="d1">메켄로</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">7535</data>
+  <data key="d5">47</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-dragon-prince-yuan">
+  <data key="d0">Dragon Prince Yuan</data>
+  <data key="d1">Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2017</data>
+  <data key="d4">13696</data>
+  <data key="d5">175</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-dungeon-predator">
+  <data key="d0">Dungeon Predator</data>
+  <data key="d1">Hodam (호담)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">11959</data>
+  <data key="d5">230</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-game-of-the-monarch">
+  <data key="d0">Game of the Monarch</data>
+  <data key="d1">Shijoon (시준)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">9374</data>
+  <data key="d5">164</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-necropolis-immortal">
+  <data key="d0">Necropolis Immortal</data>
+  <data key="d1">Immortal Amidst Snow in July(七月雪仙人)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2017</data>
+  <data key="d4">9331</data>
+  <data key="d5">86</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-phoenix-ascending">
+  <data key="d0">Phoenix Ascending</data>
+  <data key="d1">Xue Lan(雪澜)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2017</data>
+  <data key="d4">7770</data>
+  <data key="d5">254</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-praise-the-orc">
+  <data key="d0">Praise the Orc</data>
+  <data key="d1">Lee Jeongmin</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">9048</data>
+  <data key="d5">93</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-rebirth-of-a-star">
+  <data key="d0">Rebirth of a Star</data>
+  <data key="d1">Smiling Fish Kaka (微笑鱼卡卡)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2017</data>
+  <data key="d4">8024</data>
+  <data key="d5">112</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-records-of-dungeon-travel">
+  <data key="d0">Records of Dungeon Travel</data>
+  <data key="d1">Geulump (글럼프)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">7950</data>
+  <data key="d5">165</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-second-life-ranker">
+  <data key="d0">Second Life Ranker</data>
+  <data key="d1">Sadoyeon (사도연)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">10466</data>
+  <data key="d5">78</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-star-odyssey">
+  <data key="d0">Star Odyssey</data>
+  <data key="d1">Along With The Wind (随散飘风)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2017</data>
+  <data key="d4">10357</data>
+  <data key="d5">87</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-9th-class-swordmaster">
+  <data key="d0">The 9th Class Swordmaster: Blade of Truth</data>
+  <data key="d1">Lee Hyun Suk (이형석)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">6147</data>
+  <data key="d5">161</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-art-of-chaotic-divinity">
+  <data key="d0">The Art of Chaotic Divinity</data>
+  <data key="d1">Jian Qingyang(剑轻阳)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2017</data>
+  <data key="d4">8881</data>
+  <data key="d5">191</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-attack-of-the-wastrel">
+  <data key="d0">The Attack of the Wastrel</data>
+  <data key="d1">Nong Qin(弄琴)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2017</data>
+  <data key="d4">7081</data>
+  <data key="d5">233</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-emperor-has-returned">
+  <data key="d0">The Emperor Has Returned</data>
+  <data key="d1">Corgibear</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">9572</data>
+  <data key="d5">153</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-player-who-cant-level-up">
+  <data key="d0">The Player Who Can't Level Up</data>
+  <data key="d1">GaVinGe</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">11060</data>
+  <data key="d5">223</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-second-coming-of-gluttony">
+  <data key="d0">The Second Coming of Gluttony</data>
+  <data key="d1">Ro Yu Jin (로유진)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">10861</data>
+  <data key="d5">28</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-skeleton-soldier-failed-to-defend-the-dungeon">
+  <data key="d0">The Skeleton Soldier Failed to Defend the Dungeon</data>
+  <data key="d1">SOSORI</data>
+  <data key="d2">ko</data>
+  <data key="d3">2017</data>
+  <data key="d4">10298</data>
+  <data key="d5">13</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-unsheathed">
+  <data key="d0">Unsheathed</data>
+  <data key="d1">Feng Huo Xi Zhu Hou(烽火戏诸侯)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2017</data>
+  <data key="d4">14043</data>
+  <data key="d5">55</data>
+  <data key="d6">cluster-01</data>
+</node>
+<node id="ww-after-ten-millennia-in-hell">
+  <data key="d0">After Ten Millennia in Hell</data>
+  <data key="d1">ButterflyValley</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">8255</data>
+  <data key="d5">176</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-beyond-the-zenith">
+  <data key="d0">Beyond the Zenith</data>
+  <data key="d1">Human Arsenal (人间武库)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2018</data>
+  <data key="d4">11811</data>
+  <data key="d5">23</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-debuff-master">
+  <data key="d0">Debuff Master</data>
+  <data key="d1">Dam Hwa Gong</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">12133</data>
+  <data key="d5">145</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-everyone-is-young-except-for-me">
+  <data key="d0">Everyone is Young Except for Me</data>
+  <data key="d1">Lee Hyeondo (이현도)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">10490</data>
+  <data key="d5">194</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-fortunately-i-met-you">
+  <data key="d0">Fortunately, I Met You</data>
+  <data key="d1">Sunny (桑妮)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2018</data>
+  <data key="d4">83</data>
+  <data key="d5">170</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-from-today-im-a-player">
+  <data key="d0">From Today, I'm a Player</data>
+  <data key="d1">GaVinGe</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">12091</data>
+  <data key="d5">241</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-genius-detective">
+  <data key="d0">Genius Detective</data>
+  <data key="d1">Xin Bai (辛白)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2018</data>
+  <data key="d4">9386</data>
+  <data key="d5">24</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-gourmet-gaming">
+  <data key="d0">Gourmet Gaming</data>
+  <data key="d1">박민규</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">11588</data>
+  <data key="d5">180</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-love-code-at-the-end-of-the-world">
+  <data key="d0">Love Code at the End of the World</data>
+  <data key="d1">Octahedral Kitsune (八面妖狐)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2018</data>
+  <data key="d4">7260</data>
+  <data key="d5">105</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-moons-labyrinth">
+  <data key="d0">Moon's Labyrinth</data>
+  <data key="d1">Hungry Panda (배고픈판다)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">7360</data>
+  <data key="d5">67</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-my-civil-servant-life">
+  <data key="d0">My Civil Servant Life Reborn in the Strange World</data>
+  <data key="d1">il.k (일계)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">8390</data>
+  <data key="d5">171</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-netherworld-investigator">
+  <data key="d0">Netherworld Investigator</data>
+  <data key="d1">Ninth Daoist(道门老九)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2018</data>
+  <data key="d4">10799</data>
+  <data key="d5">137</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-past-life-returner">
+  <data key="d0">Past Life Returner</data>
+  <data key="d1">나민채</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">7821</data>
+  <data key="d5">69</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-rebirth-8th-circle-mage">
+  <data key="d0">Rebirth of the 8th-Circle Mage</data>
+  <data key="d1">zary</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">10421</data>
+  <data key="d5">228</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-stop-friendly-fire">
+  <data key="d0">Stop, Friendly Fire!</data>
+  <data key="d1">ToyCar (토이카)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">9586</data>
+  <data key="d5">36</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-max-level-hero-strikes-back">
+  <data key="d0">The Max Level Hero Strikes Back!</data>
+  <data key="d1">Devil's tail</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">9646</data>
+  <data key="d5">172</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-novels-extra">
+  <data key="d0">The Novel's Extra</data>
+  <data key="d1">Ji-gab-song (지갑송)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">5990</data>
+  <data key="d5">40</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-unrivaled-martial-emperor">
+  <data key="d0">Unrivaled Martial Emperor</data>
+  <data key="d1">October Breeze(十月春风)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2018</data>
+  <data key="d4">8811</data>
+  <data key="d5">238</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-vrmmo-passing-of-the-sword">
+  <data key="d0">VRMMO: Passing of the Sword</data>
+  <data key="d1">Calmly Looking Towards the Maple Snow(静望枫雪)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2018</data>
+  <data key="d4">10567</data>
+  <data key="d5">227</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-sss-class-revival-hunter">
+  <data key="d0">SSS-Class Revival Hunter</data>
+  <data key="d1">Sinnoa</data>
+  <data key="d2">ko</data>
+  <data key="d3">2018</data>
+  <data key="d4">12213</data>
+  <data key="d5">41</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-daddy-is-too-strong">
+  <data key="d0">Daddy is too Strong</data>
+  <data key="d1">Gaebyeok S (개벽S)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2019</data>
+  <data key="d4">11032</data>
+  <data key="d5">42</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-desolate-devouring-art">
+  <data key="d0">Desolate Devouring Art</data>
+  <data key="d1">Bridge Flying Cavalry (铁马飞桥)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2019</data>
+  <data key="d4">8765</data>
+  <data key="d5">253</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-first-immortal-of-the-sword">
+  <data key="d0">First Immortal of the Sword</data>
+  <data key="d1">Xiao Jinyu (萧瑾瑜)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2019</data>
+  <data key="d4">11537</data>
+  <data key="d5">144</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-on-hiatus-god-personal-reasons">
+  <data key="d0">On Hiatus: God's Personal Reasons</data>
+  <data key="d1">CRAKER</data>
+  <data key="d2">ko</data>
+  <data key="d3">2019</data>
+  <data key="d4">5886</data>
+  <data key="d5">115</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-splitting-the-heavens">
+  <data key="d0">Splitting the Heavens</data>
+  <data key="d1">Sleepy Autumn(睡秋)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2019</data>
+  <data key="d4">10296</data>
+  <data key="d5">146</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-super-genius-dna">
+  <data key="d0">Super Genius DNA</data>
+  <data key="d1">Limido</data>
+  <data key="d2">ko</data>
+  <data key="d3">2019</data>
+  <data key="d4">10734</data>
+  <data key="d5">89</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-frozen-player-returns">
+  <data key="d0">The Frozen Player Returns</data>
+  <data key="d1">JerryM</data>
+  <data key="d2">ko</data>
+  <data key="d3">2019</data>
+  <data key="d4">10359</data>
+  <data key="d5">79</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-legendary-spearman-returns">
+  <data key="d0">The Legendary Spearman Returns</data>
+  <data key="d1">joe teacher</data>
+  <data key="d2">ko</data>
+  <data key="d3">2019</data>
+  <data key="d4">6029</data>
+  <data key="d5">255</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-return-of-the-disaster-class-hero">
+  <data key="d0">The Return of the Disaster-Class Hero</data>
+  <data key="d1">SAN.G (산지직송)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2019</data>
+  <data key="d4">12034</data>
+  <data key="d5">215</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-undefeatable-swordsman">
+  <data key="d0">The Undefeatable Swordsman</data>
+  <data key="d1">Red Sunset</data>
+  <data key="d2">ko</data>
+  <data key="d3">2019</data>
+  <data key="d4">11939</data>
+  <data key="d5">187</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-thunder-gods-reincarnation">
+  <data key="d0">Thunder God's Reincarnation</data>
+  <data key="d1">Kim Dohun</data>
+  <data key="d2">ko</data>
+  <data key="d3">2019</data>
+  <data key="d4">11844</data>
+  <data key="d5">188</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-worlds-number1-swordsman">
+  <data key="d0">World's No. 1 Swordsman</data>
+  <data key="d1">Back to the Main Story(言归正传)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2019</data>
+  <data key="d4">12105</data>
+  <data key="d5">250</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-yama-rising">
+  <data key="d0">Yama Rising</data>
+  <data key="d1">Nocturnal Stranger(厄夜怪客)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2019</data>
+  <data key="d4">12933</data>
+  <data key="d5">163</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-regressor-instruction-manual">
+  <data key="d0">Regressor Instruction Manual</data>
+  <data key="d1">흙수저 (wooden spoon)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2019</data>
+  <data key="d4">10127</data>
+  <data key="d5">88</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-a-pawns-passage">
+  <data key="d0">A Pawn's Passage</data>
+  <data key="d1">Ask Not About Jianghu(莫问江湖)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">10625</data>
+  <data key="d5">113</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-a-villains-will-to-survive">
+  <data key="d0">A Villain's Will to Survive</data>
+  <data key="d1">Ji-gab-song</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">11247</data>
+  <data key="d5">61</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-conquering-the-tower-even-regressors-couldnt">
+  <data key="d0">Conquering the Tower Even Regressors Couldn't</data>
+  <data key="d1">눈도끼    noondoggy</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">10230</data>
+  <data key="d5">218</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-damn-reincarnation">
+  <data key="d0">Damn Reincarnation</data>
+  <data key="d1">목마</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">12108</data>
+  <data key="d5">54</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-divine-medallion-of-seven-lifetimes">
+  <data key="d0">Divine Medallion of Seven Lifetimes</data>
+  <data key="d1">Half-step Imperial City（半部皇城）</data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">12324</data>
+  <data key="d5">217</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-forbidden-zone-of-the-human-race">
+  <data key="d0">Forbidden Zone of the Human Race</data>
+  <data key="d1">Cool Morning Rain(晨雨有点凉)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">6922</data>
+  <data key="d5">92</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-gateway-of-immortality">
+  <data key="d0">Gateway of Immortality</data>
+  <data key="d1">Raindrops on Greenstone(雨打青石)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">7838</data>
+  <data key="d5">116</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-hard-carried-by-my-sword">
+  <data key="d0">Hard Carried by My Sword</data>
+  <data key="d1">McEnroe (메켄로)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">12041</data>
+  <data key="d5">135</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-how-to-live-as-the-vampire-lord">
+  <data key="d0">How to Live as the Vampire Lord</data>
+  <data key="d1">Kim Hyungjun (김형준)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">11748</data>
+  <data key="d5">179</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-keyboard-immortal">
+  <data key="d0">Keyboard Immortal</data>
+  <data key="d1">Monk of the Six Illusions(六如和尚)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">13503</data>
+  <data key="d5">157</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-life-rebooted-with-copy-and-paste">
+  <data key="d0">Life Rebooted with Copy and Paste</data>
+  <data key="d1">Brass (진유(眞鍮))</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">10813</data>
+  <data key="d5">101</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-rookie-talent-agent-knows-it-all">
+  <data key="d0">Rookie Talent Agent Knows It All</data>
+  <data key="d1">H.SIN</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">14026</data>
+  <data key="d5">32</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-scripture-of-days-past">
+  <data key="d0">Scripture of Days Past</data>
+  <data key="d1">Bear Wolf Dog (熊狼狗) </data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">8070</data>
+  <data key="d5">22</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-second-try-idol">
+  <data key="d0">Second Try Idol</data>
+  <data key="d1">Tinta</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">8137</data>
+  <data key="d5">21</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-shrouded-seascape">
+  <data key="d0">Shrouded Seascape</data>
+  <data key="d1">Foxtail Quill(狐尾的笔)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">8066</data>
+  <data key="d5">20</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-constellation-returned-from-hell">
+  <data key="d0">The Constellation Returned From Hell</data>
+  <data key="d1">Writing Machine</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">12098</data>
+  <data key="d5">182</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-divine-twilights-return">
+  <data key="d0">The Divine Twilight's Return</data>
+  <data key="d1">Sadoyeon (사도연)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">11266</data>
+  <data key="d5">166</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-regressed-demon-lord-is-kind">
+  <data key="d0">The Regressed Demon Lord is Kind</data>
+  <data key="d1">Hungry Panda (배고픈판다)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">11008</data>
+  <data key="d5">29</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-to-hell-with-being-a-hero">
+  <data key="d0">To Hell With Being a Hero!</data>
+  <data key="d1">Ro Yu Jin (로유진)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">13566</data>
+  <data key="d5">127</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-tribulation-of-myriad-races">
+  <data key="d0">Tribulation of Myriad Races</data>
+  <data key="d1">Eagle Eats Chicken (老鹰吃小鸡)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">13095</data>
+  <data key="d5">80</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-ultragene-warlord">
+  <data key="d0">Ultragene Warlord</data>
+  <data key="d1">Mo Lai Feng (墨来疯)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2020</data>
+  <data key="d4">8981</data>
+  <data key="d5">204</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-walking-daddy">
+  <data key="d0">Walking Daddy</data>
+  <data key="d1">Eungsi</data>
+  <data key="d2">ko</data>
+  <data key="d3">2020</data>
+  <data key="d4">10467</data>
+  <data key="d5">18</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-absolute-resonance">
+  <data key="d0">Absolute Resonance</data>
+  <data key="d1">Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">12076</data>
+  <data key="d5">186</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-demon-hunter">
+  <data key="d0">Demon Hunter</data>
+  <data key="d1">Misty Rain of Jiangnan (煙雨江南)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">0</data>
+  <data key="d5">141</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-demon-king-of-the-royal-class">
+  <data key="d0">Demon King of the Royal Class</data>
+  <data key="d1">WriterS</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">13103</data>
+  <data key="d5">130</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-genius-archers-streaming">
+  <data key="d0">Genius Archer's Streaming</data>
+  <data key="d1">mung mung kim</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">8225</data>
+  <data key="d5">37</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-returned-as-a-high-school-girl">
+  <data key="d0">I Returned as a High School Girl</data>
+  <data key="d1">Evatrice</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">8417</data>
+  <data key="d5">60</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-immortal-of-the-nine-realms">
+  <data key="d0">Immortal of the Nine Realms</data>
+  <data key="d1">Dao Buyi(道不易)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">8435</data>
+  <data key="d5">183</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-interstellar-survival-invasion">
+  <data key="d0">Interstellar Survival: Invasion</data>
+  <data key="d1">Waning Moon of the Past(当年残月)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">11338</data>
+  <data key="d5">152</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-law-of-space-and-time">
+  <data key="d0">Law of Space and Time</data>
+  <data key="d1">Thousandfold Flicker(千方明灭)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">10644</data>
+  <data key="d5">205</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-mirror-world-destined-return">
+  <data key="d0">Mirror World: Destined Return</data>
+  <data key="d1">Falsum</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">11992</data>
+  <data key="d5">192</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-my-core-is-the-boss">
+  <data key="d0">My Core is the Boss</data>
+  <data key="d1">Free-Roaming Crane(走地鹤)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">7229</data>
+  <data key="d5">44</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-not-a-regressor">
+  <data key="d0">Not a Regressor</data>
+  <data key="d1">ButterflyValley</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">11494</data>
+  <data key="d5">82</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-rebirth-of-tang-san">
+  <data key="d0">Soul Land 5: The Rebirth of Tang San</data>
+  <data key="d1">Tang Jia San Shao (唐家三少)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">6065</data>
+  <data key="d5">100</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-surviving-restructuring">
+  <data key="d0">Surviving Restructuring</data>
+  <data key="d1">Sunjoowoo</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">12569</data>
+  <data key="d5">197</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-cult-leader-in-the-clergy-academy">
+  <data key="d0">The Cult Leader in the Clergy Academy</data>
+  <data key="d1">Bacon jam</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">13364</data>
+  <data key="d5">81</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-nebulas-civilization">
+  <data key="d0">The Nebula's Civilization</data>
+  <data key="d1">wirae</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">10163</data>
+  <data key="d5">10</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-sorcerers-handbook">
+  <data key="d0">The Sorcerer's Handbook</data>
+  <data key="d1">Listening Day (听日)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">10043</data>
+  <data key="d5">72</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-this-game-is-too-realistic">
+  <data key="d0">This Game is too Realistic</data>
+  <data key="d1">Morning Star LL(晨星LL)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">12387</data>
+  <data key="d5">6</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-thumbs-up-level-up">
+  <data key="d0">Thumbs Up, Level Up</data>
+  <data key="d1">biglight</data>
+  <data key="d2">ko</data>
+  <data key="d3">2021</data>
+  <data key="d4">11465</data>
+  <data key="d5">106</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-star-gate">
+  <data key="d0">Star Gate</data>
+  <data key="d1">Eagle Eats Chicken (老鹰吃小鸡)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">11946</data>
+  <data key="d5">30</data>
+  <data key="d6">cluster-01</data>
+</node>
+<node id="ww-dao-of-the-bizarre-immortal">
+  <data key="d0">Dao of the Bizarre Immortal</data>
+  <data key="d1">Foxtail Quill(狐尾的笔)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2021</data>
+  <data key="d4">7922</data>
+  <data key="d5">56</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-13-mink-street">
+  <data key="d0">13 Mink Street</data>
+  <data key="d1">Innocent Little Dragon (纯洁滴小龙)		</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">13103</data>
+  <data key="d5">73</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-a-blind-swordsmans-sword-coffin">
+  <data key="d0">A Blind Swordsman's Sword Coffin</data>
+  <data key="d1">Cooked Pigeon(煮熟的来福鸽)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">11045</data>
+  <data key="d5">154</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-beyond-the-timescape">
+  <data key="d0">Beyond the Timescape</data>
+  <data key="d1">Er Gen (耳根)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">15408</data>
+  <data key="d5">11</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-day-of-ascension">
+  <data key="d0">Day of Ascension</data>
+  <data key="d1">Pig Nerd (宅猪)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">14745</data>
+  <data key="d5">140</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-former-rankers-newbie-life">
+  <data key="d0">Former Ranker's Newbie Life</data>
+  <data key="d1">King seva</data>
+  <data key="d2">ko</data>
+  <data key="d3">2022</data>
+  <data key="d4">10985</data>
+  <data key="d5">162</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-hunter-of-immortals">
+  <data key="d0">Hunter of Immortals</data>
+  <data key="d1">Masked Panda (人脸熊喵)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">7766</data>
+  <data key="d5">189</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-became-the-1st-floor-boss-of-the-tower">
+  <data key="d0">I Became the 1st Floor Boss of the Tower</data>
+  <data key="d1">Si Reubereu</data>
+  <data key="d2">ko</data>
+  <data key="d3">2022</data>
+  <data key="d4">12089</data>
+  <data key="d5">216</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-gave-up-being-stronger">
+  <data key="d0">I Gave Up Being Stronger</data>
+  <data key="d1">bichoo</data>
+  <data key="d2">ko</data>
+  <data key="d3">2022</data>
+  <data key="d4">13318</data>
+  <data key="d5">158</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-have-a-sword">
+  <data key="d0">I Have a Sword</data>
+  <data key="d1">On Azure Phoenix Peak (青鸾峰上)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">13100</data>
+  <data key="d5">224</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-immortal-of-the-ages">
+  <data key="d0">Immortal of the Ages</data>
+  <data key="d1">Feng Qingyang (风青阳)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">14001</data>
+  <data key="d5">108</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-immortality-begins-with-internal-breathing">
+  <data key="d0">Immortality Begins With Internal Breathing</data>
+  <data key="d1">Mo Yiguan(莫奕琯)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">8287</data>
+  <data key="d5">173</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-immortality-simulator">
+  <data key="d0">Immortality Simulator</data>
+  <data key="d1">Angry Cuttlefish (愤怒的乌贼)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">9542</data>
+  <data key="d5">43</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-just-a-daoist-who-occasionally-kicks-ass">
+  <data key="d0">Just A Daoist Who Occasionally Kicks Ass</data>
+  <data key="d1">September Ought to Return(九月当归)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">9403</data>
+  <data key="d5">96</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-karnak-monarch-of-death">
+  <data key="d0">Karnak, Monarch of Death</data>
+  <data key="d1">YKB</data>
+  <data key="d2">ko</data>
+  <data key="d3">2022</data>
+  <data key="d4">12503</data>
+  <data key="d5">7</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-miss-fairy-please-hear-me-out">
+  <data key="d0">Miss Fairy, Please Hear Me Out</data>
+  <data key="d1">Sky Spanner (弥天大厦)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">8634</data>
+  <data key="d5">123</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-realm-walker">
+  <data key="d0">Realm Walker</data>
+  <data key="d1">Paperboy Young Master (卖报小郎君)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">11307</data>
+  <data key="d5">26</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-returning-to-the-mysterious-era">
+  <data key="d0">Returning to the Mysterious Era</data>
+  <data key="d1">Grey Gravestone(灰色墓碑)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">7551</data>
+  <data key="d5">206</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-sovereign-of-the-ashes">
+  <data key="d0">Sovereign of the Ashes</data>
+  <data key="d1">Bean Lover(我爱小豆)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">7106</data>
+  <data key="d5">119</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-starforce-warriors">
+  <data key="d0">Starforce Warriors</data>
+  <data key="d1">Warring Blades (乱世狂刀)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">8047</data>
+  <data key="d5">249</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-stranger-danger">
+  <data key="d0">Stranger Danger</data>
+  <data key="d1">Ye Zhifeng(叶知风)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">14329</data>
+  <data key="d5">107</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-creature-we-are">
+  <data key="d0">The Creatures That We Are</data>
+  <data key="d1">Peng Pai(彭湃)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">10230</data>
+  <data key="d5">98</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-maknae-has-to-be-an-idol">
+  <data key="d0">The Maknae Has to Be an Idol</data>
+  <data key="d1">Gong wondong</data>
+  <data key="d2">ko</data>
+  <data key="d3">2022</data>
+  <data key="d4">12192</data>
+  <data key="d5">31</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-mirror-legacy">
+  <data key="d0">The Mirror Legacy</data>
+  <data key="d1">Ji Yueren(季越人)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">7011</data>
+  <data key="d5">35</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-peoples-god-sacrificing-trillions-to-ascend">
+  <data key="d0">The People's God: Sacrificing Trillions to Ascend</data>
+  <data key="d1">Flying Watermelon(飞翔的大西瓜)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">7246</data>
+  <data key="d5">207</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-regressor-can-make-them-all">
+  <data key="d0">The Regressor Can Make Them All</data>
+  <data key="d1">Magyojolgae</data>
+  <data key="d2">ko</data>
+  <data key="d3">2022</data>
+  <data key="d4">12622</data>
+  <data key="d5">71</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-tome-of-troubled-times">
+  <data key="d0">Tome of Troubled Times</data>
+  <data key="d1">Ji Cha(姬叉)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">12168</data>
+  <data key="d5">94</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-unintended-immortality">
+  <data key="d0">Unintended Immortality</data>
+  <data key="d1">Golden Jasmine Flower(金色茉莉花)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">12736</data>
+  <data key="d5">5</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-wandering-knight">
+  <data key="d0">Wandering Knight</data>
+  <data key="d1">Lazy Turtle(慵懒之龟)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">15128</data>
+  <data key="d5">159</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-wayfarer">
+  <data key="d0">Wayfarer</data>
+  <data key="d1">Guan Qi(观棋)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">9589</data>
+  <data key="d5">202</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-where-immortals-once-walked">
+  <data key="d0">Where Immortals Once Walked</data>
+  <data key="d1">Wind and Water Between Clouds(风行水云间)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">8548</data>
+  <data key="d5">9</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-young-noble-be-monster-slaying">
+  <data key="d0">Young Noble Be Monster Slaying</data>
+  <data key="d1">Pei Bu Liao(裴不了)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">9223</data>
+  <data key="d5">34</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-yuans-ascension">
+  <data key="d0">Yuan's Ascension</data>
+  <data key="d1">Feng Xian(烽仙)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2022</data>
+  <data key="d4">11710</data>
+  <data key="d5">109</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-alchemists-path-to-eternity">
+  <data key="d0">An Alchemist's Path to Eternity</data>
+  <data key="d1">Lingering Rain(雨去欲续)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2023</data>
+  <data key="d4">8013</data>
+  <data key="d5">91</data>
+  <data key="d6">cluster-01</data>
+</node>
+<node id="ww-heres-an-opportunity">
+  <data key="d0">Here's an Opportunity</data>
+  <data key="d1">Jeon Junghyun (전정현)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2023</data>
+  <data key="d4">0</data>
+  <data key="d5">58</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-became-the-martial-god-youngest-disciple">
+  <data key="d0">I Became the Martial God's Youngest Disciple</data>
+  <data key="d1">Nakhasan</data>
+  <data key="d2">ko</data>
+  <data key="d3">2023</data>
+  <data key="d4">11412</data>
+  <data key="d5">121</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-im-the-crazy-one-in-the-family">
+  <data key="d0">I'm the Crazy One in the Family</data>
+  <data key="d1">Dalpil</data>
+  <data key="d2">ko</data>
+  <data key="d3">2023</data>
+  <data key="d4">12537</data>
+  <data key="d5">147</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-my-journey-to-immortality-begins-with-hunting">
+  <data key="d0">My Journey to Immortality Begins with Hunting</data>
+  <data key="d1">Peach Blossom Pastry(是桃花酥呀)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2023</data>
+  <data key="d4">8109</data>
+  <data key="d5">117</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-mythical-era">
+  <data key="d0">Mythical Era: My Evolution into a Celestial Beast</data>
+  <data key="d1">Meeting at the Summit of Jade Peaks(群玉山头见)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2023</data>
+  <data key="d4">7685</data>
+  <data key="d5">99</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-roadmap-to-the-boundless-sky">
+  <data key="d0">Roadmap to the Boundless Sky</data>
+  <data key="d1">Misguided Person(误道者)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2023</data>
+  <data key="d4">10566</data>
+  <data key="d5">83</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-solo-leveling-ragnarok">
+  <data key="d0">Solo Leveling: Ragnarok</data>
+  <data key="d1">Daul</data>
+  <data key="d2">ko</data>
+  <data key="d3">2023</data>
+  <data key="d4">9234</data>
+  <data key="d5">110</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-supreme-sword-exalt">
+  <data key="d0">Supreme Sword Exalt</data>
+  <data key="d1"> 27 cups of wine(二十七杯酒)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2023</data>
+  <data key="d4">9729</data>
+  <data key="d5">208</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-mad-dog-of-the-dukes-estate">
+  <data key="d0">The Mad Dog of the Duke's Estate</data>
+  <data key="d1">fanmison</data>
+  <data key="d2">ko</data>
+  <data key="d3">2023</data>
+  <data key="d4">12340</data>
+  <data key="d5">76</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-overlord-of-puluo">
+  <data key="d0">The Overlord of Puluo</data>
+  <data key="d1">Salagus (沙拉古斯)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2023</data>
+  <data key="d4">10802</data>
+  <data key="d5">15</data>
+  <data key="d6">cluster-01</data>
+</node>
+<node id="ww-the-sword-emperor-transmigrates">
+  <data key="d0">The Sword Emperor Transmigrates</data>
+  <data key="d1">McEnroe</data>
+  <data key="d2">ko</data>
+  <data key="d3">2023</data>
+  <data key="d4">12762</data>
+  <data key="d5">114</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-trials-of-the-abyss">
+  <data key="d0">Trials of the Abyss</data>
+  <data key="d1">Ni Cang Tian(逆苍天)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2023</data>
+  <data key="d4">15440</data>
+  <data key="d5">243</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-who-let-him-cultivate">
+  <data key="d0">Who Let Him Cultivate?!</data>
+  <data key="d1">The Whitest Crow(最白的乌鸦)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2023</data>
+  <data key="d4">10370</data>
+  <data key="d5">14</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-barbarians-adventure-in-a-fantasy-world">
+  <data key="d0">Barbarian's Adventure in a Fantasy World</data>
+  <data key="d1">Bluesoul</data>
+  <data key="d2">ko</data>
+  <data key="d3">2024</data>
+  <data key="d4">8045</data>
+  <data key="d5">132</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-blade-unbound">
+  <data key="d0">Blade - Unbound</data>
+  <data key="d1">Old West Zhang (张老西)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2024</data>
+  <data key="d4">12329</data>
+  <data key="d5">62</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-chosen-beyond-fate">
+  <data key="d0">Chosen: Beyond Fate</data>
+  <data key="d1">Windmoon (风月)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2024</data>
+  <data key="d4">14295</data>
+  <data key="d5">1</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-destiny-in-cinders">
+  <data key="d0">Destiny in Cinders</data>
+  <data key="d1">Shrouded God of Gloomy Skies (阴天神隐)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2024</data>
+  <data key="d4">9317</data>
+  <data key="d5">45</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-dragon-canon">
+  <data key="d0">Dragon Canon</data>
+  <data key="d1">Misty Rain of Jiangnan (烟雨江南)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2024</data>
+  <data key="d4">17819</data>
+  <data key="d5">50</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-new-ability-every-ten-days">
+  <data key="d0">New Ability Every Ten Days: Becoming a Vampire Made Me Too OP</data>
+  <data key="d1">Three Lifetimes of Dao</data>
+  <data key="d2">zh</data>
+  <data key="d3">2024</data>
+  <data key="d4">8116</data>
+  <data key="d5">74</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-dukes-son-re">
+  <data key="d0">The Duke's Son :Re</data>
+  <data key="d1">Park Saenal (박새날)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2024</data>
+  <data key="d4">13107</data>
+  <data key="d5">122</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-last-place-heros-return">
+  <data key="d0">The Last Place Hero's Return</data>
+  <data key="d1">ButterflyValley</data>
+  <data key="d2">ko</data>
+  <data key="d3">2024</data>
+  <data key="d4">10556</data>
+  <data key="d5">219</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-modern-martial-immortal">
+  <data key="d0">The Modern Martial Immortal</data>
+  <data key="d1">Windrider Swordmaster</data>
+  <data key="d2">zh</data>
+  <data key="d3">2024</data>
+  <data key="d4">10509</data>
+  <data key="d5">168</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-then-let-them-pledge-their-loyalty">
+  <data key="d0">Then Let Them Pledge Their Loyalty!</data>
+  <data key="d1">Eternal Era</data>
+  <data key="d2">zh</data>
+  <data key="d3">2024</data>
+  <data key="d4">0</data>
+  <data key="d5">2</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-top-tier-perception">
+  <data key="d0">Top-Tier Perception Starts From Basic Fist Techniques</data>
+  <data key="d1">Shadow on the Moon(月中阴)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2024</data>
+  <data key="d4">8772</data>
+  <data key="d5">239</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-became-a-ruined-character-in-a-dark-fantasy">
+  <data key="d0">I Became a Ruined Character in a Dark Fantasy</data>
+  <data key="d1">Seohong (서홍)</data>
+  <data key="d2">ko</data>
+  <data key="d3">2025</data>
+  <data key="d4">12882</data>
+  <data key="d5">48</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-ready-set-apocalypse">
+  <data key="d0">Ready, Set, Apocalypse</data>
+  <data key="d1">Prince Noodles</data>
+  <data key="d2">zh</data>
+  <data key="d3">2025</data>
+  <data key="d4">0</data>
+  <data key="d5">3</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-starcatcher">
+  <data key="d0">Starcatcher</data>
+  <data key="d1">Chen Ran (辰燃)</data>
+  <data key="d2">zh</data>
+  <data key="d3">2025</data>
+  <data key="d4">6456</data>
+  <data key="d5">4</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-abyssal-night">
+  <data key="d0">Abyssal Night</data>
+  <data key="d1">Chen Dong (辰东)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">11888</data>
+  <data key="d5">8</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-beastmaster-of-the-ages">
+  <data key="d0">Beastmaster of the Ages</data>
+  <data key="d1">Feng Qingyang (风青阳)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">8913</data>
+  <data key="d5">184</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-dawnless-sovereign">
+  <data key="d0">Dawnless Sovereign</data>
+  <data key="d1">Fengling Tianxia(风凌天下)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">16747</data>
+  <data key="d5">167</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-duke-pendragon">
+  <data key="d0">Duke Pendragon</data>
+  <data key="d1">Kim Hyungjun (김형준)</data>
+  <data key="d2">ko</data>
+  <data key="d3">0</data>
+  <data key="d4">10563</data>
+  <data key="d5">126</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-global-awakening">
+  <data key="d0">Global Awakening: I'm the Only One Ready</data>
+  <data key="d1">Soaring Upward(寻风直上)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">8139</data>
+  <data key="d5">220</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-swear-im-not-a-demon-masquerading-as-a-human">
+  <data key="d0">I Swear I'm Not a Demon Masquerading as a Human</data>
+  <data key="d1">Pitiful Xixi (可怜的夕夕)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">9814</data>
+  <data key="d5">27</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-i-woke-up-as-the-villian">
+  <data key="d0">I Woke Up as the Villain</data>
+  <data key="d1">Yu Hyun So</data>
+  <data key="d2">ko</data>
+  <data key="d3">0</data>
+  <data key="d4">11599</data>
+  <data key="d5">128</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-invincible">
+  <data key="d0">Invincible</data>
+  <data key="d1">Shen Jian(神见)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">7880</data>
+  <data key="d5">221</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-lich-for-hire">
+  <data key="d0">Lich for Hire</data>
+  <data key="d1">Fat Cat With Nine Lives (九命肥猫)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">6538</data>
+  <data key="d5">25</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-myths-reawakened">
+  <data key="d0">Myths Reawakened</data>
+  <data key="d1">Feng Chao Huang(凤嘲凰)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">10275</data>
+  <data key="d5">97</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-planet-pulverizer-a-mortals-ascent">
+  <data key="d0">Planet Pulverizer: A Mortal's Ascent</data>
+  <data key="d1">Windrider Swordmaster(乘风御剑)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">12532</data>
+  <data key="d5">196</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-unrivaled-tang-sect">
+  <data key="d0">Soul Land 2: The Unrivaled Tang Sect</data>
+  <data key="d1">Tang Jia San Shao (唐家三少)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">7577</data>
+  <data key="d5">185</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-healing-solaris-cleric">
+  <data key="d0">The Healing Solaris Cleric</data>
+  <data key="d1">JerryM</data>
+  <data key="d2">ko</data>
+  <data key="d3">0</data>
+  <data key="d4">9871</data>
+  <data key="d5">120</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-reticent-blade">
+  <data key="d0">The Reticent Blade</data>
+  <data key="d1">Lazy</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">5212</data>
+  <data key="d5">131</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-the-stars-beyond">
+  <data key="d0">The Stars Beyond</data>
+  <data key="d1">Chen Dong (辰东)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">8341</data>
+  <data key="d5">246</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-vrmmo-the-unrivaled">
+  <data key="d0">VRMMO: The Unrivaled</data>
+  <data key="d1">Lost Leaf</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">10791</data>
+  <data key="d5">234</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<node id="ww-wu-dong-qian-kun">
+  <data key="d0">Wu Dong Qian Kun</data>
+  <data key="d1">Li Hu, also known as Heavenly Silkworm Potato(天蚕土豆)</data>
+  <data key="d2">zh</data>
+  <data key="d3">0</data>
+  <data key="d4">10115</data>
+  <data key="d5">151</data>
+  <data key="d6">control_or_unassigned</data>
+</node>
+<edge source="ww-child-of-light" target="ww-the-second-coming-of-gluttony">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy</data>
+</edge>
+<edge source="ww-terror-infinity" target="ww-gate-of-revelation">
+  <data key="d7">0.9</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">setting_reuse</data>
+  <data key="d10">infinite_flow_fate_escape</data>
+</edge>
+<edge source="ww-talisman-emperor" target="ww-perfect-world">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-talisman-emperor" target="ww-the-second-coming-of-gluttony">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-rmji" target="ww-alchemists-path-to-eternity">
+  <data key="d7">0.85</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">shared_subgenre</data>
+  <data key="d10">rational_cultivator_ecology</data>
+</edge>
+<edge source="ww-rmji" target="ww-renegade-immortal">
+  <data key="d7">0.88</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">shared_subgenre</data>
+  <data key="d10">canonical_xianxia_onboarding_substrate</data>
+</edge>
+<edge source="ww-rmji" target="ww-desolate-era">
+  <data key="d7">0.82</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">shared_subgenre</data>
+  <data key="d10">bounded_cultivation_cheat</data>
+</edge>
+<edge source="ww-rmji" target="ww-unsheathed">
+  <data key="d7">0.78</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">shared_subgenre</data>
+  <data key="d10">rational_cultivator_ecology</data>
+</edge>
+<edge source="ww-rmji" target="ww-star-gate">
+  <data key="d7">0.78</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">shared_subgenre</data>
+  <data key="d10">rational_cultivator_ecology</data>
+</edge>
+<edge source="ww-rmji" target="ww-the-overlord-of-puluo">
+  <data key="d7">0.76</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">shared_subgenre</data>
+  <data key="d10">rational_cultivator_ecology</data>
+</edge>
+<edge source="ww-renegade-immortal" target="ww-i-shall-seal-the-heavens">
+  <data key="d7">0.9</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">setting_reuse</data>
+  <data key="d10">er_gen_shared_cosmology</data>
+</edge>
+<edge source="ww-city-of-sin" target="ww-monarch-of-evernight">
+  <data key="d7">0.85</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">setting_reuse</data>
+  <data key="d10">misty_rain_dark_fantasy_lineage</data>
+</edge>
+<edge source="ww-city-of-sin" target="ww-warlock-of-the-magus-world">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-city-of-sin" target="ww-im-the-crazy-one-in-the-family">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-city-of-sin" target="ww-first-immortal-of-the-sword">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Constellation Sponsors &amp; Cosmic Livestream Economy</data>
+</edge>
+<edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-overgeared">
+  <data key="d7">0.72</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">shared_subgenre</data>
+  <data key="d10">vrmmo_game_world_substrate</data>
+</edge>
+<edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-warlock-of-the-magus-world">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-the-dukes-son-re">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-a-will-eternal">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_substrate_and_mechanic</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-rebirth-of-the-thief-who-roamed-the-world" target="ww-mirror-world-destined-return">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-the-charm-of-soul-pets" target="ww-upgrade-specialist-in-another-world">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Possession into Cannon-Fodder / Novel Extra Body; Eldritch Sequence Ascension &amp; Cosmic Madness; Arrogant Young Master &amp; Face-Slapping Loop</data>
+</edge>
+<edge source="ww-ancient-strengthening-technique" target="ww-against-the-gods">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-desolate-era" target="ww-martial-god-asura">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-martial-world" target="ww-a-will-eternal">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_substrate_and_mechanic</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-martial-world" target="ww-spirit-realm">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_substrate_and_mechanic</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-everlasting" target="ww-heavens-devourer">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-perfect-world" target="ww-the-second-coming-of-gluttony">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-martial-god-asura" target="ww-against-the-gods">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-martial-god-asura" target="ww-nine-star-hegemon">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_substrate_and_mechanic</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-i-shall-seal-the-heavens" target="ww-a-will-eternal">
+  <data key="d7">0.9</data>
+  <data key="d8">comment_explicit</data>
+  <data key="d9">setting_reuse</data>
+  <data key="d10">er_gen_shared_cosmology</data>
+</edge>
+<edge source="ww-i-shall-seal-the-heavens" target="ww-tribulation-of-myriad-races">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-i-shall-seal-the-heavens" target="ww-shrouded-seascape">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_substrate_and_mechanic</data>
+  <data key="d10">Implanted AI Chip / Quantitative Bio-Optimizer; Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body</data>
+</edge>
+<edge source="ww-warlock-of-the-magus-world" target="ww-dao-of-the-bizarre-immortal">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Constellation Sponsors &amp; Cosmic Livestream Economy</data>
+</edge>
+<edge source="ww-warlock-of-the-magus-world" target="ww-divine-throne-of-primordial-blood">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Eldritch Sequence Ascension &amp; Cosmic Madness</data>
+</edge>
+<edge source="ww-overgeared" target="ww-from-today-im-a-player">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-overgeared" target="ww-former-rankers-newbie-life">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-heavens-devourer" target="ww-thunder-gods-reincarnation">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-heavens-devourer" target="ww-supreme-sword-exalt">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-nine-star-hegemon" target="ww-keyboard-immortal">
+  <data key="d7">0.95</data>
+  <data key="d8">pmi+trope_triangulation</data>
+  <data key="d9">shares_substrate_and_mechanic</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-art-of-chaotic-divinity" target="ww-the-sword-emperor-transmigrates">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy</data>
+</edge>
+<edge source="ww-from-today-im-a-player" target="ww-former-rankers-newbie-life">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-first-immortal-of-the-sword" target="ww-im-the-crazy-one-in-the-family">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Constellation Sponsors &amp; Cosmic Livestream Economy</data>
+</edge>
+<edge source="ww-first-immortal-of-the-sword" target="ww-blade-unbound">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-first-immortal-of-the-sword" target="ww-mirror-world-destined-return">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Constellation Sponsors &amp; Cosmic Livestream Economy</data>
+</edge>
+<edge source="ww-thunder-gods-reincarnation" target="ww-supreme-sword-exalt">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-thunder-gods-reincarnation" target="ww-blade-unbound">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-thunder-gods-reincarnation" target="ww-the-sword-emperor-transmigrates">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy</data>
+</edge>
+<edge source="ww-mirror-world-destined-return" target="ww-the-dukes-son-re">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-mirror-world-destined-return" target="ww-im-the-crazy-one-in-the-family">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Hidden Growth Artifact / Ring Grandpa</data>
+</edge>
+<edge source="ww-the-sorcerers-handbook" target="ww-i-gave-up-being-stronger">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-im-the-crazy-one-in-the-family" target="ww-destiny-in-cinders">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-supreme-sword-exalt" target="ww-blade-unbound">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Hidden Growth Artifact / Ring Grandpa; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-supreme-sword-exalt" target="ww-destiny-in-cinders">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-the-mad-dog-of-the-dukes-estate" target="ww-the-dukes-son-re">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Constellation Sponsors &amp; Cosmic Livestream Economy</data>
+</edge>
+<edge source="ww-the-sword-emperor-transmigrates" target="ww-destiny-in-cinders">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Possession into Cannon-Fodder / Novel Extra Body; Legendary Crafting / Blacksmith Class Exploit</data>
+</edge>
+<edge source="ww-the-sword-emperor-transmigrates" target="ww-blade-unbound">
+  <data key="d7">0.95</data>
+  <data key="d8">tier3_diagnostic_arc</data>
+  <data key="d9">shares_diagnostic_arc</data>
+  <data key="d10">Pill Alchemy, Spirit Herbs &amp; Artifact Refining; Legendary Crafting / Blacksmith Class Exploit; Eldritch Sequence Ascension &amp; Cosmic Madness</data>
+</edge>
+</graph></graphml>

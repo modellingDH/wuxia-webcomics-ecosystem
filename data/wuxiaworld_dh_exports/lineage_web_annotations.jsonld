@@ -1,0 +1,993 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "type": "AnnotationCollection",
+  "total": 58,
+  "items": [
+    {
+      "@id": "urn:webnovels:annotation:3a10eccdae4c3d41",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader commentary explicitly identifies An Alchemist's Path to Eternity as heavily plot-inspired by A Record of a Mortal's Journey to Immortality.",
+        "purpose": "classifying",
+        "relationType": "borrowing",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-rmji",
+        "urn:webnovels:work:ww-alchemists-path-to-eternity"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:e4371062c7b55321",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader commentary explicitly situates Gate of Revelation as an iteration on the Infinite Flow structural genre pioneered by Terror Infinity.",
+        "purpose": "classifying",
+        "relationType": "setting_reuse",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.92
+      },
+      "target": [
+        "urn:webnovels:work:ww-terror-infinity",
+        "urn:webnovels:work:ww-gate-of-revelation"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:14b6a1d7e0715cb5",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader guide groups Terror Infinity and Gate of Revelation as sequential onboarding works for the instance-based world-hopping premise.",
+        "purpose": "classifying",
+        "relationType": "setting_reuse",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.9
+      },
+      "target": [
+        "urn:webnovels:work:ww-terror-infinity",
+        "urn:webnovels:work:ww-gate-of-revelation"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:deec516396eeed42",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader guide groups RMJI and Renegade Immortal as interchangeable foundational texts that teach the shared cultivation worldbuilding substrate.",
+        "purpose": "classifying",
+        "relationType": "shared_subgenre",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.88
+      },
+      "target": [
+        "urn:webnovels:work:ww-rmji",
+        "urn:webnovels:work:ww-renegade-immortal"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:297ffb618f613b52",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader guide groups Er Gen's Renegade Immortal and I Shall Seal the Heavens as shared-substrate xianxia onboarding classics.",
+        "purpose": "classifying",
+        "relationType": "setting_reuse",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.9
+      },
+      "target": [
+        "urn:webnovels:work:ww-renegade-immortal",
+        "urn:webnovels:work:ww-i-shall-seal-the-heavens"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:dbb71986f66360c0",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader guide groups I Shall Seal the Heavens and A Will Eternal within the same foundational xianxia onboarding canon.",
+        "purpose": "classifying",
+        "relationType": "setting_reuse",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.9
+      },
+      "target": [
+        "urn:webnovels:work:ww-i-shall-seal-the-heavens",
+        "urn:webnovels:work:ww-a-will-eternal"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:eebcb3b11a5bce37",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader compares RMJI and Desolate Era specifically on their restrained early-game cultivation acceleration mechanics.",
+        "purpose": "classifying",
+        "relationType": "shared_subgenre",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.82
+      },
+      "target": [
+        "urn:webnovels:work:ww-rmji",
+        "urn:webnovels:work:ww-desolate-era"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:cbd68c85f5a421e6",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader groups RMJI and An Alchemist's Path to Eternity as sharing a rational, non-cartoonish high-realm cultivator social ecology.",
+        "purpose": "classifying",
+        "relationType": "shared_subgenre",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.85
+      },
+      "target": [
+        "urn:webnovels:work:ww-rmji",
+        "urn:webnovels:work:ww-alchemists-path-to-eternity"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:643ee5176282ee10",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader groups RMJI and Unsheathed for sharing grounded, intelligent high-tier cultivator characterization.",
+        "purpose": "classifying",
+        "relationType": "shared_subgenre",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.78
+      },
+      "target": [
+        "urn:webnovels:work:ww-rmji",
+        "urn:webnovels:work:ww-unsheathed"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:520ba2007d913620",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader groups RMJI and Star Gate as sharing strategic, non-petty high-realm cultivator politics.",
+        "purpose": "classifying",
+        "relationType": "shared_subgenre",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.78
+      },
+      "target": [
+        "urn:webnovels:work:ww-rmji",
+        "urn:webnovels:work:ww-star-gate"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:adffb4fb32fc3478",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader groups RMJI and The Overlord of Puluo as sharing enigmatic, non-cartoonish high-realm power hierarchies.",
+        "purpose": "classifying",
+        "relationType": "shared_subgenre",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.76
+      },
+      "target": [
+        "urn:webnovels:work:ww-rmji",
+        "urn:webnovels:work:ww-the-overlord-of-puluo"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:3db330574f4fe7e8",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader explicitly asks whether City of Sin shares structural/tonal similarity with Monarch of Evernight (same author).",
+        "purpose": "classifying",
+        "relationType": "setting_reuse",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.85
+      },
+      "target": [
+        "urn:webnovels:work:ww-city-of-sin",
+        "urn:webnovels:work:ww-monarch-of-evernight"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:b091a634e4a01edb",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader groups Rebirth of the Thief and Overgeared within the VRMMO game-world ecosystem without asserting direct plot borrowing.",
+        "purpose": "classifying",
+        "relationType": "shared_subgenre",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.72
+      },
+      "target": [
+        "urn:webnovels:work:ww-rebirth-of-the-thief-who-roamed-the-world",
+        "urn:webnovels:work:ww-overgeared"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-rebirth-of-th-ww-warlock-of-th",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2010 → 2014; PMI=+1.50): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-rebirth-of-the-thief-who-roamed-the-world",
+        "urn:webnovels:work:ww-warlock-of-the-magus-world"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-warlock-of-th-ww-dao-of-the-bi",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2014 → 2021; PMI=+2.67): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-warlock-of-the-magus-world",
+        "urn:webnovels:work:ww-dao-of-the-bizarre-immortal"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-ancient-stren-ww-against-the-g",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2012 → 2014; PMI=+3.09): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-ancient-strengthening-technique",
+        "urn:webnovels:work:ww-against-the-gods"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-city-of-sin-ww-warlock-of-th",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2010 → 2014; PMI=+1.67): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-city-of-sin",
+        "urn:webnovels:work:ww-warlock-of-the-magus-world"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-rebirth-of-th-ww-the-dukes-son",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2010 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-rebirth-of-the-thief-who-roamed-the-world",
+        "urn:webnovels:work:ww-the-dukes-son-re"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-perfect-world-ww-the-second-co",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2013 → 2017; PMI=+3.50): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Legendary Crafting / Blacksmith Class Exploit, Arrogant Young Master & Face-Slapping Loop.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-perfect-world",
+        "urn:webnovels:work:ww-the-second-coming-of-gluttony"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-child-of-ligh-ww-the-second-co",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2004 → 2017; PMI=+3.24): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Constellation Sponsors & Cosmic Livestream Economy, Escaping a Cosmic Fate-Controlling Overlord.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-child-of-light",
+        "urn:webnovels:work:ww-the-second-coming-of-gluttony"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-rebirth-of-th-ww-a-will-eterna",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2010 → 2016; PMI=+1.43): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy.",
+        "purpose": "classifying",
+        "relationType": "shares_substrate_and_mechanic",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-rebirth-of-the-thief-who-roamed-the-world",
+        "urn:webnovels:work:ww-a-will-eternal"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-talisman-empe-ww-perfect-world",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2008 → 2013; PMI=+4.09): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-talisman-emperor",
+        "urn:webnovels:work:ww-perfect-world"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-city-of-sin-ww-im-the-crazy",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2010 → 2023; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-city-of-sin",
+        "urn:webnovels:work:ww-im-the-crazy-one-in-the-family"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-martial-god-a-ww-against-the-g",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2013 → 2014; PMI=+3.09): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-martial-god-asura",
+        "urn:webnovels:work:ww-against-the-gods"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-first-immorta-ww-im-the-crazy",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2019 → 2023; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-first-immortal-of-the-sword",
+        "urn:webnovels:work:ww-im-the-crazy-one-in-the-family"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-thunder-gods-ww-supreme-sword",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2019 → 2023; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-thunder-gods-reincarnation",
+        "urn:webnovels:work:ww-supreme-sword-exalt"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-supreme-sword-ww-blade-unbound",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2023 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit, Arrogant Young Master & Face-Slapping Loop.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-supreme-sword-exalt",
+        "urn:webnovels:work:ww-blade-unbound"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-rebirth-of-th-ww-mirror-world",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2010 → 2021; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-rebirth-of-the-thief-who-roamed-the-world",
+        "urn:webnovels:work:ww-mirror-world-destined-return"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-warlock-of-th-ww-divine-throne",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2014 → 2016; PMI=+2.50): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Eldritch Sequence Ascension & Cosmic Madness, Arrogant Young Master & Face-Slapping Loop.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-warlock-of-the-magus-world",
+        "urn:webnovels:work:ww-divine-throne-of-primordial-blood"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-mirror-world-ww-the-dukes-son",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2021 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-mirror-world-destined-return",
+        "urn:webnovels:work:ww-the-dukes-son-re"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-thunder-gods-ww-blade-unbound",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2019 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit, Arrogant Young Master & Face-Slapping Loop.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-thunder-gods-reincarnation",
+        "urn:webnovels:work:ww-blade-unbound"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-the-sword-emp-ww-destiny-in-ci",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2023 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Legendary Crafting / Blacksmith Class Exploit, Eldritch Sequence Ascension & Cosmic Madness.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-the-sword-emperor-transmigrates",
+        "urn:webnovels:work:ww-destiny-in-cinders"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-i-shall-seal-ww-tribulation-o",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2014 → 2020; PMI=+1.65): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit, Eldritch Sequence Ascension & Cosmic Madness.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-i-shall-seal-the-heavens",
+        "urn:webnovels:work:ww-tribulation-of-myriad-races"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-overgeared-ww-from-today-im",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2014 → 2018; PMI=+0.00): shared Possession into Cannon-Fodder / Novel Extra Body, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit, Eldritch Sequence Ascension & Cosmic Madness.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-overgeared",
+        "urn:webnovels:work:ww-from-today-im-a-player"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-overgeared-ww-former-ranker",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2014 → 2022; PMI=+0.00): shared Possession into Cannon-Fodder / Novel Extra Body, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit, Eldritch Sequence Ascension & Cosmic Madness.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-overgeared",
+        "urn:webnovels:work:ww-former-rankers-newbie-life"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-nine-star-heg-ww-keyboard-immo",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2015 → 2020; PMI=+3.50): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_substrate_and_mechanic",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-nine-star-hegemon",
+        "urn:webnovels:work:ww-keyboard-immortal"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-first-immorta-ww-blade-unbound",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2019 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit, Eldritch Sequence Ascension & Cosmic Madness.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-first-immortal-of-the-sword",
+        "urn:webnovels:work:ww-blade-unbound"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-city-of-sin-ww-first-immorta",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2010 → 2019; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-city-of-sin",
+        "urn:webnovels:work:ww-first-immortal-of-the-sword"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-heavens-devou-ww-thunder-gods",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2015 → 2019; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-heavens-devourer",
+        "urn:webnovels:work:ww-thunder-gods-reincarnation"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-heavens-devou-ww-supreme-sword",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2015 → 2023; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-heavens-devourer",
+        "urn:webnovels:work:ww-supreme-sword-exalt"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-thunder-gods-ww-the-sword-emp",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2019 → 2023; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-thunder-gods-reincarnation",
+        "urn:webnovels:work:ww-the-sword-emperor-transmigrates"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-supreme-sword-ww-destiny-in-ci",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2023 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Legendary Crafting / Blacksmith Class Exploit, Escaping a Cosmic Fate-Controlling Overlord.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-supreme-sword-exalt",
+        "urn:webnovels:work:ww-destiny-in-cinders"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-the-sword-emp-ww-blade-unbound",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2023 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Legendary Crafting / Blacksmith Class Exploit, Eldritch Sequence Ascension & Cosmic Madness, Arrogant Young Master & Face-Slapping Loop.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-the-sword-emperor-transmigrates",
+        "urn:webnovels:work:ww-blade-unbound"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-from-today-im-ww-former-ranker",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2018 → 2022; PMI=+0.00): shared Possession into Cannon-Fodder / Novel Extra Body, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit, Eldritch Sequence Ascension & Cosmic Madness.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-from-today-im-a-player",
+        "urn:webnovels:work:ww-former-rankers-newbie-life"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-martial-world-ww-a-will-eterna",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2012 → 2016; PMI=+1.28): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_substrate_and_mechanic",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-martial-world",
+        "urn:webnovels:work:ww-a-will-eternal"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-i-shall-seal-ww-shrouded-seas",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2014 → 2020; PMI=+2.24): shared Implanted AI Chip / Quantitative Bio-Optimizer, Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_substrate_and_mechanic",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-i-shall-seal-the-heavens",
+        "urn:webnovels:work:ww-shrouded-seascape"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-desolate-era-ww-martial-god-a",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2012 → 2013; PMI=+1.02): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-desolate-era",
+        "urn:webnovels:work:ww-martial-god-asura"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-martial-world-ww-spirit-realm",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2012 → 2014; PMI=+2.50): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_substrate_and_mechanic",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-martial-world",
+        "urn:webnovels:work:ww-spirit-realm"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-martial-god-a-ww-nine-star-heg",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2013 → 2015; PMI=+3.50): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_substrate_and_mechanic",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-martial-god-asura",
+        "urn:webnovels:work:ww-nine-star-hegemon"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-art-of-chaoti-ww-the-sword-emp",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2017 → 2023; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-art-of-chaotic-divinity",
+        "urn:webnovels:work:ww-the-sword-emperor-transmigrates"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-first-immorta-ww-mirror-world",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2019 → 2021; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-first-immortal-of-the-sword",
+        "urn:webnovels:work:ww-mirror-world-destined-return"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-mirror-world-ww-im-the-crazy",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2021 → 2023; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Constellation Sponsors & Cosmic Livestream Economy.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-mirror-world-destined-return",
+        "urn:webnovels:work:ww-im-the-crazy-one-in-the-family"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-the-sorcerers-ww-i-gave-up-bei",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2021 → 2022; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Legendary Crafting / Blacksmith Class Exploit, Eldritch Sequence Ascension & Cosmic Madness.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-the-sorcerers-handbook",
+        "urn:webnovels:work:ww-i-gave-up-being-stronger"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-im-the-crazy-ww-destiny-in-ci",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2023 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Legendary Crafting / Blacksmith Class Exploit, Eldritch Sequence Ascension & Cosmic Madness.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-im-the-crazy-one-in-the-family",
+        "urn:webnovels:work:ww-destiny-in-cinders"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-the-mad-dog-o-ww-the-dukes-son",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2023 → 2024; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Constellation Sponsors & Cosmic Livestream Economy, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-the-mad-dog-of-the-dukes-estate",
+        "urn:webnovels:work:ww-the-dukes-son-re"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-talisman-empe-ww-the-second-co",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2008 → 2017; PMI=+4.82): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Legendary Crafting / Blacksmith Class Exploit, Arrogant Young Master & Face-Slapping Loop.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-talisman-emperor",
+        "urn:webnovels:work:ww-the-second-coming-of-gluttony"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-the-charm-of-ww-upgrade-speci",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2011 → 2016; PMI=+4.82): shared Possession into Cannon-Fodder / Novel Extra Body, Eldritch Sequence Ascension & Cosmic Madness, Arrogant Young Master & Face-Slapping Loop, Dungeon Gates, Hunter Guilds & Rank Awakening.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "pmi+trope_triangulation",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-the-charm-of-soul-pets",
+        "urn:webnovels:work:ww-upgrade-specialist-in-another-world"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:exp-ww-everlasting-ww-heavens-devou",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Chronological lineage (2013 → 2015; PMI=+0.00): shared Pill Alchemy, Spirit Herbs & Artifact Refining, Possession into Cannon-Fodder / Novel Extra Body, Hidden Growth Artifact / Ring Grandpa, Legendary Crafting / Blacksmith Class Exploit.",
+        "purpose": "classifying",
+        "relationType": "shares_diagnostic_arc",
+        "evidenceType": "tier3_diagnostic_arc",
+        "confidence": 0.95
+      },
+      "target": [
+        "urn:webnovels:work:ww-everlasting",
+        "urn:webnovels:work:ww-heavens-devourer"
+      ]
+    }
+  ]
+}

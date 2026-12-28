@@ -1,0 +1,73 @@
+{
+  "harvest_timestamp_utc": "2026-12-28T13:15:29.847468+00:00",
+  "snapshots": {
+    "wuxiaworld_robots": {
+      "url": "https://www.wuxiaworld.com/robots.txt",
+      "status": 200,
+      "file": "data/provenance/wuxiaworld_robots.txt",
+      "bytes": 226
+    },
+    "anilist_robots": {
+      "url": "https://anilist.co/robots.txt",
+      "status": 200,
+      "file": "data/provenance/anilist_robots.txt",
+      "bytes": 3591
+    },
+    "mangaupdates_robots": {
+      "url": "https://www.mangaupdates.com/robots.txt",
+      "status": 200,
+      "file": "data/provenance/mangaupdates_robots.txt",
+      "bytes": 1002
+    },
+    "tvtropes_robots": {
+      "url": "https://tvtropes.org/robots.txt",
+      "status": 200,
+      "file": "data/provenance/tvtropes_robots.txt",
+      "bytes": 6712
+    },
+    "jjwxc_robots": {
+      "url": "https://www.jjwxc.net/robots.txt",
+      "status": 200,
+      "file": "data/provenance/jjwxc_robots.txt",
+      "bytes": 93
+    }
+  },
+  "track_b_harvest_timestamp_utc": "2026-12-28T14:30:58.650219+00:00",
+  "visual_tos_screenshots": {
+    "wuxiaworld_tos": {
+      "url": "https://www.wuxiaworld.com/terms-of-service",
+      "file": "data/provenance/screenshots/wuxiaworld_tos.png",
+      "bytes": 187532,
+      "sha256_16": "8bc3e3f14ad06700",
+      "captured_at_utc": "2026-12-28T14:53:08.782425+00:00"
+    },
+    "anilist_terms": {
+      "url": "https://anilist.co/terms",
+      "file": "data/provenance/screenshots/anilist_terms.png",
+      "bytes": 140738,
+      "sha256_16": "8d455a4c81a21e18",
+      "captured_at_utc": "2026-12-28T14:53:13.824699+00:00"
+    },
+    "mangaupdates_tos": {
+      "url": "https://www.mangaupdates.com/terms",
+      "file": "data/provenance/screenshots/mangaupdates_tos.png",
+      "bytes": 12239,
+      "sha256_16": "fc5e8688a061ce4e",
+      "captured_at_utc": "2026-12-28T14:53:15.957898+00:00"
+    },
+    "tvtropes_tou": {
+      "url": "https://tvtropes.org/pmwiki/pmwiki.php/Administrivia/TermsOfUse",
+      "file": "data/provenance/screenshots/tvtropes_tou.png",
+      "bytes": 32771,
+      "sha256_16": "a95241c9f618bfbc",
+      "captured_at_utc": "2026-12-28T14:53:18.268568+00:00"
+    },
+    "jjwxc_robots_view": {
+      "url": "https://www.jjwxc.net/robots.txt",
+      "file": "data/provenance/screenshots/jjwxc_robots_view.png",
+      "bytes": 14622,
+      "sha256_16": "5f1cdb76b666a314",
+      "captured_at_utc": "2026-12-28T14:53:20.483853+00:00"
+    }
+  }
+}

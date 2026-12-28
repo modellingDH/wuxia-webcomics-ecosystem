@@ -1,0 +1,41 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =============================================================================
+# COPYRIGHT & AOIR 3.0 PRIVACY-BY-CONSTRUCTION EXCLUSIONS (DO NOT PUBLISH!)
+# =============================================================================
+# 1. Copyrighted full-text opening chapters (non-consumptive local TDM only)
+data/chapters/
+data/wuxiaworld_dh_exports/tei/
+*.parquet
+
+# 2. Relational warehouse containing raw Reddit/AniList comment bodies (AoIR 3.0)
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+
+# 3. Raw harvested caches containing user comments, reviews, or full synopses
+data/raw/
+data/semantic_batches/wuxiaworld_comment_edges_in.jsonl
+data/wuxiaworld_full_analysis/full_series_cadence_audit.json
+
+# 4. Local third-party ToS visual renders (archived locally; hashes in harvest_provenance.json)
+data/provenance/screenshots/
+
+# 5. Redundant local viewer build (canonical published copy lives in docs/index.html)
+data/wuxiaworld_presentation/

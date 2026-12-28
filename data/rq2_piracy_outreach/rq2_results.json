@@ -1,0 +1,388 @@
+{
+  "generated_at_utc": "2026-12-28T14:33:29.582360+00:00",
+  "flagships_queried": 20,
+  "flagships_matched_wikidata": 17,
+  "top_non_source_languages": [
+    {
+      "code": "en",
+      "language": "English",
+      "works_count": 12
+    },
+    {
+      "code": "es",
+      "language": "Spanish",
+      "works_count": 9
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "works_count": 7
+    },
+    {
+      "code": "id",
+      "language": "Indonesian",
+      "works_count": 7
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "works_count": 7
+    },
+    {
+      "code": "uk",
+      "language": "Ukrainian",
+      "works_count": 7
+    },
+    {
+      "code": "vi",
+      "language": "Vietnamese",
+      "works_count": 6
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "works_count": 5
+    },
+    {
+      "code": "th",
+      "language": "Thai",
+      "works_count": 5
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "works_count": 4
+    },
+    {
+      "code": "fa",
+      "language": "Persian",
+      "works_count": 4
+    },
+    {
+      "code": "fi",
+      "language": "FI",
+      "works_count": 3
+    },
+    {
+      "code": "ms",
+      "language": "Malay",
+      "works_count": 3
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "works_count": 3
+    }
+  ],
+  "work_multilingual_footprint": [
+    {
+      "title": "Solo Leveling",
+      "source_lang": "ko",
+      "qid": "Q65551313",
+      "description": "South Korean web novel series",
+      "total_wikis": 26,
+      "non_source_count": 22,
+      "non_source_langs": [
+        "ar",
+        "cs",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fr",
+        "id",
+        "it",
+        "mk",
+        "ms",
+        "pl",
+        "pt",
+        "sr",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "uz",
+        "vi"
+      ]
+    },
+    {
+      "title": "Tower of God",
+      "source_lang": "ko",
+      "qid": "Q487202",
+      "description": "South Korean webtoon series",
+      "total_wikis": 21,
+      "non_source_count": 18,
+      "non_source_langs": [
+        "ar",
+        "ca",
+        "ckb",
+        "de",
+        "en",
+        "es",
+        "fa",
+        "fr",
+        "id",
+        "it",
+        "mk",
+        "pl",
+        "pt",
+        "ru",
+        "th",
+        "tr",
+        "uk",
+        "vi"
+      ]
+    },
+    {
+      "title": "Lord of the Mysteries",
+      "source_lang": "zh",
+      "qid": "Q109342457",
+      "description": "2018 Chinese web novel series",
+      "total_wikis": 11,
+      "non_source_count": 10,
+      "non_source_langs": [
+        "ar",
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "th",
+        "uk",
+        "vi"
+      ]
+    },
+    {
+      "title": "The Beginning After the End",
+      "source_lang": "en_kr",
+      "qid": "Q130471996",
+      "description": "novel series by TurtleMe",
+      "total_wikis": 11,
+      "non_source_count": 9,
+      "non_source_langs": [
+        "en",
+        "es",
+        "et",
+        "fr",
+        "id",
+        "it",
+        "ms",
+        "th",
+        "uk"
+      ]
+    },
+    {
+      "title": "Omniscient Reader's Viewpoint",
+      "source_lang": "ko",
+      "qid": "Q124338944",
+      "description": "South Korean webnovel",
+      "total_wikis": 11,
+      "non_source_count": 8,
+      "non_source_langs": [
+        "ar",
+        "en",
+        "es",
+        "fa",
+        "fr",
+        "id",
+        "th",
+        "uk"
+      ]
+    },
+    {
+      "title": "Heaven Official's Blessing",
+      "source_lang": "zh",
+      "qid": "Q104520894",
+      "description": "2017 novel by Mo Xiang Tong Xiu",
+      "total_wikis": 9,
+      "non_source_count": 7,
+      "non_source_langs": [
+        "de",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "ms",
+        "uk"
+      ]
+    },
+    {
+      "title": "Mo Dao Zu Shi",
+      "source_lang": "zh",
+      "qid": "Q67932442",
+      "description": "Chinese web novel series by Mo Xiang Tong Xiu",
+      "total_wikis": 10,
+      "non_source_count": 7,
+      "non_source_langs": [
+        "en",
+        "es",
+        "fi",
+        "it",
+        "ru",
+        "uk",
+        "vi"
+      ]
+    },
+    {
+      "title": "Douluo Dalu",
+      "source_lang": "zh",
+      "qid": "Q67936576",
+      "description": "2021 Chinese television series",
+      "total_wikis": 7,
+      "non_source_count": 6,
+      "non_source_langs": [
+        "en",
+        "fa",
+        "id",
+        "it",
+        "ru",
+        "vi"
+      ]
+    },
+    {
+      "title": "Battle Through the Heavens",
+      "source_lang": "zh",
+      "qid": "Q19855763",
+      "description": "2018 Chinese television series",
+      "total_wikis": 6,
+      "non_source_count": 5,
+      "non_source_langs": [
+        "en",
+        "es",
+        "fr",
+        "id",
+        "vi"
+      ]
+    },
+    {
+      "title": "Overgeared",
+      "source_lang": "ko",
+      "qid": "Q140041687",
+      "description": "South Korean web novel series",
+      "total_wikis": 5,
+      "non_source_count": 4,
+      "non_source_langs": [
+        "en",
+        "es",
+        "it",
+        "pt"
+      ]
+    },
+    {
+      "title": "Reverend Insanity",
+      "source_lang": "zh",
+      "qid": "Q137441819",
+      "description": "Chinese xianxia novel by Gu Zhen Ren",
+      "total_wikis": 3,
+      "non_source_count": 3,
+      "non_source_langs": [
+        "ar",
+        "en",
+        "hr"
+      ]
+    },
+    {
+      "title": "The King's Avatar",
+      "source_lang": "zh",
+      "qid": "Q28416667",
+      "description": "Chinese web novel series by Hu Die Lan",
+      "total_wikis": 3,
+      "non_source_count": 1,
+      "non_source_langs": [
+        "id"
+      ]
+    },
+    {
+      "title": "Release That Witch",
+      "source_lang": "zh",
+      "qid": "Q141454502",
+      "description": "Chinese manhua series",
+      "total_wikis": 1,
+      "non_source_count": 1,
+      "non_source_langs": [
+        "en"
+      ]
+    },
+    {
+      "title": "Coiling Dragon",
+      "source_lang": "zh",
+      "qid": "Q136733627",
+      "description": "a Chinese fantasy webnovel series by popular Chinese Xianxia writer I Eat Tomatoes",
+      "total_wikis": 0,
+      "non_source_count": 0,
+      "non_source_langs": []
+    },
+    {
+      "title": "A Record of a Mortal's Journey to Immortality",
+      "source_lang": "zh",
+      "qid": "Q134305428",
+      "description": "2025 Chiese drama Television series based on the Chinese web novel series of the same name by Wang Yu",
+      "total_wikis": 0,
+      "non_source_count": 0,
+      "non_source_langs": []
+    },
+    {
+      "title": "Martial Peak",
+      "source_lang": "zh",
+      "qid": "Q113143207",
+      "description": "Chinese manhua series",
+      "total_wikis": 0,
+      "non_source_count": 0,
+      "non_source_langs": []
+    },
+    {
+      "title": "The Legendary Moonlight Sculptor",
+      "source_lang": "ko",
+      "qid": "Q136780286",
+      "description": "",
+      "total_wikis": 0,
+      "non_source_count": 0,
+      "non_source_langs": []
+    }
+  ],
+  "industry_enforcement_benchmarks": [
+    {
+      "entity": "Kakao Entertainment — P.CoK (Anti-Piracy Task Force, est. Nov 2021)",
+      "scale": ">1 billion pirated webtoon & webnovel items removed globally",
+      "target_languages": [
+        "English",
+        "Spanish",
+        "French",
+        "Portuguese",
+        "Indonesian",
+        "Chinese",
+        "Croatian"
+      ],
+      "mechanism": "TTT Protocol (Targeting, Tracing, Takedown) + OSINT unmasking of major hubs (e.g. Reaper Scans in EN; Batchkun/Chicken Money in ID; LATAM/EU scanlation rings)."
+    },
+    {
+      "entity": "China Literature / Yuewen (Webnovel.com, est. 2017)",
+      "scale": "2017 licensing clash with Wuxiaworld & Gravity Tales; shift from open fan-TL to paywalled VIP/Spirit Stones + AI/MTL official expansion",
+      "target_languages": [
+        "English",
+        "Spanish",
+        "French",
+        "Indonesian",
+        "Thai",
+        "Vietnamese"
+      ],
+      "mechanism": "Unlicensed fan-TLs initially built international demand; post-2017 paywalls bifurcated readers between paid subscribers and pirate/MTL aggregator mirrors."
+    },
+    {
+      "entity": "Bridge-Language Cascade (CN/KR → EN → ES/FR/PT/ID/RU)",
+      "scale": "English fan & pirate translations act as the primary relay hub into Romance, Slavic & SEA languages",
+      "target_languages": [
+        "Spanish",
+        "French",
+        "Portuguese",
+        "Indonesian",
+        "Russian",
+        "Vietnamese"
+      ],
+      "mechanism": "Because direct CN/KR→ES/FR volunteer translators are scarce, informal English releases are rapidly re-translated (human + MTL) into non-English communities, driving global IP fandom before official localization arrives."
+    }
+  ]
+}

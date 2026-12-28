@@ -1,0 +1,140 @@
+{
+  "sample_size_N": 255,
+  "language_breakdown": {
+    "zh": 161,
+    "ko": 94
+  },
+  "status_breakdown": {
+    "RELEASING": 47,
+    "FINISHED": 183,
+    "CANCELLED": 2,
+    "FINISHED_OR_INACTIVE_WW": 23
+  },
+  "significant_works_count": 123,
+  "significant_works_by_year": {
+    "2007": 2,
+    "2008": 3,
+    "2009": 2,
+    "2010": 4,
+    "2011": 1,
+    "2012": 6,
+    "2013": 5,
+    "2014": 10,
+    "2015": 7,
+    "2016": 17,
+    "2017": 12,
+    "2018": 9,
+    "2019": 6,
+    "2020": 10,
+    "2021": 6,
+    "2022": 10,
+    "2023": 5
+  },
+  "comic_adaptation_count": 39,
+  "comic_adaptation_rate_pct": 15.3,
+  "adaptation_lag_years": {
+    "n": 30,
+    "median": 4.0,
+    "mean": 5.17
+  },
+  "completion_duration_years": {
+    "n_verified_completed": 14,
+    "median_years": 2.0,
+    "mean_years": 3.21,
+    "min_years": 1,
+    "max_years": 10,
+    "iqr_years": [
+      2.0,
+      3.75
+    ]
+  },
+  "hiatus_or_cancelled_works": [
+    {
+      "novel_id": "ww-desolate-era",
+      "title": "Desolate Era",
+      "status": "CANCELLED",
+      "mu_status": "46 Volumes (Complete)",
+      "al_status": "CANCELLED",
+      "anilist_pop": 539
+    },
+    {
+      "novel_id": "ww-heavens-devourer",
+      "title": "Heaven's Devourer",
+      "status": "CANCELLED",
+      "mu_status": "1828 Chapters \\~ 15 Volumes (Complete)",
+      "al_status": "CANCELLED",
+      "anilist_pop": 307
+    },
+    {
+      "novel_id": "ww-reverend-insanity",
+      "title": "Reverend Insanity",
+      "status": "CANCELLED",
+      "mu_status": null,
+      "al_status": "CANCELLED",
+      "anilist_pop": 9242
+    }
+  ],
+  "top_community_voted_categories": [
+    [
+      "Weak to Strong",
+      20
+    ],
+    [
+      "Web Novel",
+      19
+    ],
+    [
+      "Xianxia",
+      16
+    ],
+    [
+      "Strong Male Lead",
+      12
+    ],
+    [
+      "Hard-Working Protagonist",
+      12
+    ],
+    [
+      "Cultivation",
+      11
+    ],
+    [
+      "Training",
+      10
+    ],
+    [
+      "Ranked by Strength",
+      10
+    ],
+    [
+      "Beautiful Female Lead",
+      9
+    ],
+    [
+      "Smart Male Lead",
+      8
+    ],
+    [
+      "Character Growth",
+      7
+    ],
+    [
+      "Revenge",
+      7
+    ],
+    [
+      "Special Ability/ies",
+      7
+    ],
+    [
+      "Calm Protagonist",
+      7
+    ],
+    [
+      "Reincarnation",
+      7
+    ]
+  ],
+  "cannibalization_count": 16
+}

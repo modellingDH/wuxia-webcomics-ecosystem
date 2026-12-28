@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-28">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="5" title="attack_type" type="string" />
+      <attribute id="6" title="rationale" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="arg_kind" type="string" />
+      <attribute id="1" title="ontology_type" type="string" />
+      <attribute id="2" title="grounded_label" type="string" />
+      <attribute id="3" title="claim" type="string" />
+      <attribute id="4" title="confidence" type="double" />
+    </attributes>
+    <nodes>
+      <node id="arg-rmji-apte" label="arg-rmji-apte [IN]">
+        <attvalues>
+          <attvalue for="0" value="lineage_claim" />
+          <attvalue for="1" value="xianxia_daoist_cultivation" />
+          <attvalue for="2" value="IN" />
+          <attvalue for="3" value="A Record of a Mortal’s Journey to Immortality (2008) -&gt; An Alchemist's Path to Eternity (2023) belong to the same agonistic collective work." />
+          <attvalue for="4" value="0.95" />
+        </attvalues>
+      </node>
+      <node id="arg-rmji-stargate" label="arg-rmji-stargate [IN]">
+        <attvalues>
+          <attvalue for="0" value="lineage_claim" />
+          <attvalue for="1" value="xianxia_daoist_cultivation" />
+          <attvalue for="2" value="IN" />
+          <attvalue for="3" value="A Record of a Mortal’s Journey to Immortality (2008) -&gt; Star Gate (2021) share a compossible rational-cultivator lineage." />
+          <attvalue for="4" value="0.78" />
+        </attvalues>
+      </node>
+      <node id="arg-rmji-desolate" label="arg-rmji-desolate [OUT]">
+        <attvalues>
+          <attvalue for="0" value="lineage_claim" />
+          <attvalue for="1" value="xianxia_daoist_cultivation" />
+          <attvalue for="2" value="OUT" />
+          <attvalue for="3" value="A Record of a Mortal’s Journey to Immortality (2008) -&gt; Desolate Era (2012) belong to the same collective work." />
+          <attvalue for="4" value="0.72" />
+        </attvalues>
+      </node>
+      <node id="arg-terror-gate" label="arg-terror-gate [IN]">
+        <attvalues>
+          <attvalue for="0" value="lineage_claim" />
+          <attvalue for="1" value="infinite_flow_abduction" />
+          <attvalue for="2" value="IN" />
+          <attvalue for="3" value="Terror Infinity (2007) -&gt; Gate of Revelation (2015) belong to the Infinite Flow collective work." />
+          <attvalue for="4" value="0.92" />
+        </attvalues>
+      </node>
+      <node id="arg-thief-overgeared" label="arg-thief-overgeared [IN]">
+        <attvalues>
+          <attvalue for="0" value="lineage_claim" />
+          <attvalue for="1" value="vrmmo_near_future_earth" />
+          <attvalue for="2" value="IN" />
+          <attvalue for="3" value="Rebirth of the Thief Who Roamed the World (2010) -&gt; Overgeared (2014) coexist in the VRMMO collective world." />
+          <attvalue for="4" value="0.82" />
+        </attvalues>
+      </node>
+      <node id="arg-thief-gate-conflict" label="arg-thief-gate-conflict [OUT]">
+        <attvalues>
+          <attvalue for="0" value="lineage_claim" />
+          <attvalue for="1" value="infinite_flow_abduction" />
+          <attvalue for="2" value="OUT" />
+          <attvalue for="3" value="Rebirth of the Thief Who Roamed the World (2010) -&gt; Gate of Revelation (2015) share a literal game-world reality." />
+          <attvalue for="4" value="0.45" />
+        </attvalues>
+      </node>
+      <node id="arg-ri-issth" label="arg-ri-issth [OUT]">
+        <attvalues>
+          <attvalue for="0" value="lineage_claim" />
+          <attvalue for="1" value="xianxia_daoist_cultivation" />
+          <attvalue for="2" value="OUT" />
+          <attvalue for="3" value="Renegade Immortal (2009) -&gt; I Shall Seal the Heavens (2014) belong to an agonistic collective work." />
+          <attvalue for="4" value="0.88" />
+        </attvalues>
+      </node>
+      <node id="obj-surface-mechanic-desolate" label="obj-surface-mechanic-desolate [IN]">
+        <attvalues>
+          <attvalue for="0" value="undercutting_objection" />
+          <attvalue for="1" value="meta_methodological" />
+          <attvalue for="2" value="IN" />
+          <attvalue for="3" value="Objection: RMJI &lt;-&gt; Desolate Era fails the sufficient condition (surface cheat mechanic only; distinct cosmologies)." />
+          <attvalue for="4" value="0.9" />
+        </attvalues>
+      </node>
+      <node id="obj-same-author-ergen" label="obj-same-author-ergen [IN]">
+        <attvalues>
+          <attvalue for="0" value="undercutting_objection" />
+          <attvalue for="1" value="meta_methodological" />
+          <attvalue for="2" value="IN" />
+          <attvalue for="3" value="Objection: Renegade Immortal -&gt; ISSTH is single-author franchise continuity (Er Gen), not agonistic multi-author borrowing." />
+          <attvalue for="4" value="0.95" />
+        </attvalues>
+      </node>
+      <node id="obj-thief-vrmmo-not-abduction" label="obj-thief-vrmmo-not-abduction [IN]">
+        <attvalues>
+          <attvalue for="0" value="undercutting_objection" />
+          <attvalue for="1" value="meta_methodological" />
+          <attvalue for="2" value="IN" />
+          <attvalue for="3" value="Objection: Rebirth of the Thief uses commercial VR headsets on Earth and cannot coexist with literal game-world abduction." />
+          <attvalue for="4" value="0.92" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="arg-thief-overgeared" target="arg-thief-gate-conflict" id="0">
+        <attvalues>
+          <attvalue for="5" value="compossibility_rebuttal" />
+          <attvalue for="6" value="Diegetic compossibility conflict on ww-rebirth-of-the-thief-who-roamed-the-world: 'vrmmo_near_future_earth' and 'infinite_flow_abduction' cannot coexist in one unified storyworld." />
+        </attvalues>
+      </edge>
+      <edge source="arg-thief-gate-conflict" target="arg-thief-overgeared" id="1">
+        <attvalues>
+          <attvalue for="5" value="compossibility_rebuttal" />
+          <attvalue for="6" value="Diegetic compossibility conflict on ww-rebirth-of-the-thief-who-roamed-the-world: 'vrmmo_near_future_earth' and 'infinite_flow_abduction' cannot coexist in one unified storyworld." />
+        </attvalues>
+      </edge>
+      <edge source="obj-surface-mechanic-desolate" target="arg-rmji-desolate" id="2">
+        <attvalues>
+          <attvalue for="5" value="undercutting_attack" />
+          <attvalue for="6" value="Undercuts sufficiency: shared early cheat is a surface mechanic, not a shared cosmological root cause." />
+        </attvalues>
+      </edge>
+      <edge source="obj-same-author-ergen" target="arg-ri-issth" id="3">
+        <attvalues>
+          <attvalue for="5" value="undercutting_attack" />
+          <attvalue for="6" value="Undercuts agonistic criterion: single-author shared universe (Er Gen), not uncoordinated multi-author borrowing." />
+        </attvalues>
+      </edge>
+      <edge source="obj-thief-vrmmo-not-abduction" target="arg-thief-gate-conflict" id="4">
+        <attvalues>
+          <attvalue for="5" value="undercutting_attack" />
+          <attvalue for="6" value="Undercuts compossibility: commercial VRMMO pod ontology defeats literal game-world abduction claim." />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

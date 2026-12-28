@@ -1,0 +1,92 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "type": "AnnotationCollection",
+  "total": 5,
+  "items": [
+    {
+      "@id": "urn:webnovels:annotation:762429bde5530f1f",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader paratext flags system clone link between 'Sealing the Nine Heavens' and 'Record of the Mortal Dao'.",
+        "purpose": "classifying",
+        "relationType": "system_clone",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.925
+      },
+      "target": [
+        "urn:webnovels:work:mortal-dao-2008",
+        "urn:webnovels:work:seal-heavens-2014"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:a96ca300996d3448",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader paratext flags borrowing link between 'Signing In at the Sword Sect for Ten Thousand Years' and 'Record of the Mortal Dao'.",
+        "purpose": "classifying",
+        "relationType": "borrowing",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.925
+      },
+      "target": [
+        "urn:webnovels:work:mortal-dao-2008",
+        "urn:webnovels:work:sign-in-sect-2020"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:ea318e7445280f70",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader paratext flags borrowing link between 'Signing In at the Sword Sect for Ten Thousand Years' and 'Sealing the Nine Heavens'.",
+        "purpose": "classifying",
+        "relationType": "borrowing",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.925
+      },
+      "target": [
+        "urn:webnovels:work:seal-heavens-2014",
+        "urn:webnovels:work:sign-in-sect-2020"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:7835354087ef8301",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Reader paratext flags borrowing link between 'The Regressed S-Rank Necromancer' and 'Awakening of the Lone Hunter'.",
+        "purpose": "classifying",
+        "relationType": "borrowing",
+        "evidenceType": "comment_explicit",
+        "confidence": 0.925
+      },
+      "target": [
+        "urn:webnovels:work:solo-gates-2016",
+        "urn:webnovels:work:regressed-necromancer-2021"
+      ]
+    },
+    {
+      "@id": "urn:webnovels:annotation:9e9814ae6688cd42",
+      "@type": "Annotation",
+      "motivation": "linking",
+      "body": {
+        "type": "TextualBody",
+        "value": "Expanded into cluster via TF-IDF profile similarity (0.28).",
+        "purpose": "classifying",
+        "relationType": "shared_subgenre",
+        "evidenceType": "mechanic_expansion",
+        "confidence": 0.28
+      },
+      "target": [
+        "urn:webnovels:work:mortal-dao-2008",
+        "urn:webnovels:work:unreferenced-jade-2022"
+      ]
+    }
+  ]
+}

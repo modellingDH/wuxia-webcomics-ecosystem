@@ -1,0 +1,1087 @@
+{
+  "generated_at_utc": "2026-12-28T14:31:13.125894+00:00",
+  "track_a_export_canon": {
+    "label": "Track A: Commercially Filtered Export Canon (Wuxiaworld)",
+    "sample_n": 255,
+    "text_analyzed_n": 243,
+    "languages": {
+      "zh": 161,
+      "ko": 94
+    },
+    "completion_rate_pct": 71.8,
+    "comic_adaptation_rate_pct": 15.3,
+    "mean_staging_ratio": 0.5822,
+    "mean_mattr": 0.626,
+    "mean_info_density": 0.3719,
+    "text_language": "English (professional licensed translations)"
+  },
+  "track_b_informal_minor": {
+    "label": "Track B: Self-Publishing, Informal & Minor Tier",
+    "cn_jjwxc_meta": {
+      "sample_n": 293,
+      "completed_pct": 3.1,
+      "ongoing_pct": 96.9,
+      "paused_pct": 0.0,
+      "median_word_count_chars": 10229,
+      "under_50k_chars_pct": 99.6,
+      "status_counts": {
+        "ongoing": 284,
+        "completed": 9
+      },
+      "sample_works": [
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "重来一次的选择",
+          "genre_raw": "原创-无CP-近代现代-剧情-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 0,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 22:06:52"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "鬼灭桃花灯",
+          "genre_raw": "原创-纯爱-幻想未来-科幻-主受",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 0,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 22:04:17"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "锦上纤云",
+          "genre_raw": "原创-言情-架空历史-传奇-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 13949,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 22:03:51"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "四小姐每天不一样",
+          "genre_raw": "原创-言情-架空历史-爱情-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 11815,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 22:02:21"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "听说我死于那个夏天",
+          "genre_raw": "原创-纯爱-近代现代-爱情-双视角",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 10459,
+          "points": 21648,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 22:00:00"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "筑局",
+          "genre_raw": "原创-多元-近代现代-剧情-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 4149,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 22:00:00"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "今天是个好天气",
+          "genre_raw": "原创-言情-近代现代-爱情-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 3408,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 22:00:00"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "师父我错了",
+          "genre_raw": "原创-纯爱-架空历史-爱情-主受",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 3667,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 22:00:00"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "病美人皇帝她孔武有力",
+          "genre_raw": "原创-言情-架空历史-爱情-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 10904,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 21:58:07"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "奇葩系统，乱世要我当诗仙",
+          "genre_raw": "原创-言情-架空历史-传奇-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 10247,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 21:57:51"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "全校都以为我讨厌他",
+          "genre_raw": "原创-纯爱-近代现代-爱情-主攻",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 0,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 21:55:40"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "浮生若梦，为欢几何",
+          "genre_raw": "原创-言情-架空历史-剧情-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 3337,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 21:55:32"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "绑定非遗系统后",
+          "genre_raw": "原创-言情-架空历史-爱情-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 10702,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 21:54:30"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "假公主的自我修养",
+          "genre_raw": "原创-言情-架空历史-爱情-女主",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 11306,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 21:54:06"
+        },
+        {
+          "platform": "JJWXC (CN Self-Published)",
+          "language": "zh",
+          "title": "宿管他总在碰瓷",
+          "genre_raw": "原创-纯爱-近代现代-剧情-主受",
+          "status_raw": "连载",
+          "status": "ongoing",
+          "word_count_chars": 10267,
+          "points": 0,
+          "debut_year": 2026,
+          "pub_timestamp": "2026-12-28 21:53:18"
+        }
+      ]
+    },
+    "kr_cn_mu_minor_meta": {
+      "sample_n": 180,
+      "language_counts": {
+        "east_asian_other": 121,
+        "zh": 40,
+        "ko": 19
+      },
+      "top_genres": [
+        [
+          "Action",
+          153
+        ],
+        [
+          "Fantasy",
+          134
+        ],
+        [
+          "Adventure",
+          92
+        ],
+        [
+          "Martial Arts",
+          83
+        ],
+        [
+          "Drama",
+          76
+        ],
+        [
+          "Comedy",
+          71
+        ],
+        [
+          "Romance",
+          55
+        ],
+        [
+          "Harem",
+          41
+        ],
+        [
+          "Shounen",
+          25
+        ],
+        [
+          "Mystery",
+          24
+        ]
+      ],
+      "unrated_zero_votes_pct": 100.0,
+      "sample_works": [
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 69286893168,
+          "title": "Dragon Soul Sovereign (Novel)",
+          "language": "east_asian_other",
+          "debut_year": 2021,
+          "bayesian_rating": 0,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Martial Arts",
+            "Shounen"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 51449246687,
+          "title": "Dreadful Radio Game (Novel)",
+          "language": "zh",
+          "debut_year": 2016,
+          "bayesian_rating": 0,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Horror",
+            "Martial Arts",
+            "Mature"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 2111551084,
+          "title": "Dungeon in the Murim (Novel)",
+          "language": "ko",
+          "debut_year": 2021,
+          "bayesian_rating": 0,
+          "votes": 0,
+          "genres": [
+            "Adventure",
+            "Fantasy",
+            "Martial Arts",
+            "Sci-fi",
+            "Shounen"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 41260890130,
+          "title": "Dìnghǎi Fúshēng Lù (Novel)",
+          "language": "zh",
+          "debut_year": 2019,
+          "bayesian_rating": 6.35,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Fantasy",
+            "Historical",
+            "Martial Arts"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 46908651383,
+          "title": "Dū Zhǔ Yǒu Bìng (Novel)",
+          "language": "zh",
+          "debut_year": 2019,
+          "bayesian_rating": 6.36,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Martial Arts",
+            "Romance",
+            "Yaoi"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 13598550374,
+          "title": "Easy Going in the RPG World (Novel)",
+          "language": "east_asian_other",
+          "debut_year": 2015,
+          "bayesian_rating": 7.3,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Ecchi",
+            "Fantasy",
+            "Gender Bender"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 53870191339,
+          "title": "Emo Faze (Novel)",
+          "language": "east_asian_other",
+          "debut_year": 2009,
+          "bayesian_rating": 7.38,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Martial Arts"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 10880586116,
+          "title": "Emperor of The Cosmos (Novel)",
+          "language": "zh",
+          "debut_year": null,
+          "bayesian_rating": 6.23,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Martial Arts",
+            "School Life",
+            "Sci-fi"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 56145315308,
+          "title": "Emperor of the Human Way (Novel)",
+          "language": "zh",
+          "debut_year": 2015,
+          "bayesian_rating": 6.16,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Harem",
+            "Martial Arts"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 20306472791,
+          "title": "Emperor of the North (Novel)",
+          "language": "zh",
+          "debut_year": 2011,
+          "bayesian_rating": 0,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Martial Arts"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 3203347877,
+          "title": "Emperor's Domination (Novel)",
+          "language": "zh",
+          "debut_year": 2014,
+          "bayesian_rating": 7.2,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Harem",
+            "Martial Arts",
+            "Mature"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 24039737952,
+          "title": "Enchantress Amongst Alchemists: Ghost King's Concubine (Novel)",
+          "language": "zh",
+          "debut_year": 2013,
+          "bayesian_rating": 6.82,
+          "votes": 0,
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Drama",
+            "Fantasy",
+            "Historical",
+            "Martial Arts"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 40981591315,
+          "title": "Eternal God Emperor (Novel)",
+          "language": "zh",
+          "debut_year": 2015,
+          "bayesian_rating": 6.27,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Harem",
+            "Martial Arts"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 49764709635,
+          "title": "Eternal Life (Novel)",
+          "language": "east_asian_other",
+          "debut_year": 2014,
+          "bayesian_rating": 0,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Martial Arts"
+          ]
+        },
+        {
+          "platform": "MangaUpdates (Minor/Unlicensed Webnovels)",
+          "series_id": 23385513965,
+          "title": "Eternal Martial Emperor (Novel)",
+          "language": "east_asian_other",
+          "debut_year": 2017,
+          "bayesian_rating": 0,
+          "votes": 0,
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Martial Arts"
+          ]
+        }
+      ]
+    },
+    "en_royalroad_minor_text": {
+      "sample_n": 172,
+      "max_followers_threshold": 200,
+      "median_followers": 8,
+      "progression_litrpg_share_pct": 51.2,
+      "mean_staging_ratio": 0.6206,
+      "mean_staging_progression": 0.6173,
+      "mean_staging_non_progression": 0.6241,
+      "mean_mattr": 0.6232,
+      "mean_info_density": 0.51,
+      "top_tags": [
+        [
+          "Fantasy",
+          132
+        ],
+        [
+          "Adventure",
+          114
+        ],
+        [
+          "Action",
+          109
+        ],
+        [
+          "Male Lead",
+          52
+        ],
+        [
+          "Magic",
+          43
+        ],
+        [
+          "LitRPG",
+          43
+        ],
+        [
+          "Multiple Lead Characters",
+          39
+        ],
+        [
+          "Comedy",
+          38
+        ],
+        [
+          "Anti-Hero Lead",
+          36
+        ],
+        [
+          "Strong Lead",
+          35
+        ],
+        [
+          "Romance",
+          33
+        ],
+        [
+          "Female Lead",
+          29
+        ]
+      ],
+      "sample_works": [
+        {
+          "fiction_id": 16177,
+          "title": "The Best Man In Another World",
+          "debut_year": 2018,
+          "followers": 6,
+          "pct_in_quarter": 0.2689,
+          "word_count_excerpt": 388,
+          "tags": [
+            "Portal Fantasy / Isekai",
+            "Male Lead",
+            "Adventure",
+            "Fantasy",
+            "Romance",
+            "Magic"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.4487,
+          "mattr": 0.5435,
+          "info_density": 0.455
+        },
+        {
+          "fiction_id": 16186,
+          "title": "The adventures of a disowned duke's daughter",
+          "debut_year": 2018,
+          "followers": 128,
+          "pct_in_quarter": 0.8096,
+          "word_count_excerpt": 385,
+          "tags": [
+            "Female Lead",
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Gender Bender"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.7481,
+          "mattr": 0.5335,
+          "info_density": 0.461
+        },
+        {
+          "fiction_id": 16190,
+          "title": "discontinued",
+          "debut_year": 2018,
+          "followers": 8,
+          "pct_in_quarter": 0.3176,
+          "word_count_excerpt": 366,
+          "tags": [
+            "Multiple Lead Characters",
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.6099,
+          "mattr": 0.6007,
+          "info_density": 0.4865
+        },
+        {
+          "fiction_id": 16192,
+          "title": "The Infinity Dungeon",
+          "debut_year": 2018,
+          "followers": 31,
+          "pct_in_quarter": 0.601,
+          "word_count_excerpt": 353,
+          "tags": [
+            "LitRPG",
+            "Martial Arts",
+            "Male Lead",
+            "Strong Lead",
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Magic"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.7304,
+          "mattr": 0.6208,
+          "info_density": 0.5017
+        },
+        {
+          "fiction_id": 16195,
+          "title": "A God's Pub",
+          "debut_year": 2018,
+          "followers": 17,
+          "pct_in_quarter": 0.4753,
+          "word_count_excerpt": 357,
+          "tags": [
+            "Multiple Lead Characters",
+            "Strong Lead",
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Magic",
+            "Male Lead",
+            "Non-Human Lead"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.6195,
+          "mattr": 0.6533,
+          "info_density": 0.5082
+        },
+        {
+          "fiction_id": 16198,
+          "title": "Terrane: Online",
+          "debut_year": 2018,
+          "followers": 16,
+          "pct_in_quarter": 0.4622,
+          "word_count_excerpt": 346,
+          "tags": [
+            "Virtual Reality",
+            "Strategy",
+            "Female Lead",
+            "Contemporary",
+            "Adventure",
+            "Fantasy",
+            "LitRPG",
+            "Magic"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.6667,
+          "mattr": 0.6283,
+          "info_density": 0.515
+        },
+        {
+          "fiction_id": 16200,
+          "title": "Cennet's Cyborg",
+          "debut_year": 2018,
+          "followers": 4,
+          "pct_in_quarter": 0.1926,
+          "word_count_excerpt": 348,
+          "tags": [
+            "Psychological",
+            "Male Lead",
+            "Tragedy",
+            "Drama",
+            "Action"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.4646,
+          "mattr": 0.6766,
+          "info_density": 0.5267
+        },
+        {
+          "fiction_id": 16201,
+          "title": "D Days",
+          "debut_year": 2018,
+          "followers": 89,
+          "pct_in_quarter": 0.7878,
+          "word_count_excerpt": 371,
+          "tags": [
+            "Multiple Lead Characters",
+            "Adventure",
+            "Fantasy",
+            "Female Lead",
+            "Magic",
+            "Non-Human Lead"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.5271,
+          "mattr": 0.6615,
+          "info_density": 0.512
+        },
+        {
+          "fiction_id": 16215,
+          "title": "Captive God",
+          "debut_year": 2018,
+          "followers": 7,
+          "pct_in_quarter": 0.2972,
+          "word_count_excerpt": 348,
+          "tags": [
+            "Wuxia",
+            "Male Lead",
+            "Strong Lead",
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Martial Arts",
+            "Supernatural"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.6847,
+          "mattr": 0.6744,
+          "info_density": 0.515
+        },
+        {
+          "fiction_id": 16216,
+          "title": "Stuck in a Game World with an OP Shop",
+          "debut_year": 2018,
+          "followers": 46,
+          "pct_in_quarter": 0.6839,
+          "word_count_excerpt": 369,
+          "tags": [
+            "LitRPG",
+            "Portal Fantasy / Isekai",
+            "Male Lead",
+            "Strong Lead",
+            "Tragedy",
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.5625,
+          "mattr": 0.6135,
+          "info_density": 0.5105
+        },
+        {
+          "fiction_id": 16220,
+          "title": "Host, At Least Let the Villains Act First!!",
+          "debut_year": 2018,
+          "followers": 17,
+          "pct_in_quarter": 0.4753,
+          "word_count_excerpt": 372,
+          "tags": [
+            "Reincarnation",
+            "Wuxia",
+            "Comedy",
+            "Female Lead",
+            "Secret Identity",
+            "Action",
+            "Historical",
+            "Romance"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.5294,
+          "mattr": 0.5367,
+          "info_density": 0.5152
+        },
+        {
+          "fiction_id": 16221,
+          "title": "The Oldest One",
+          "debut_year": 2018,
+          "followers": 6,
+          "pct_in_quarter": 0.2689,
+          "word_count_excerpt": 235,
+          "tags": [
+            "Anti-Hero Lead",
+            "Non-Human Lead",
+            "Harem",
+            "Fantasy",
+            "Horror",
+            "Romance",
+            "Magic",
+            "Male Lead"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.4722,
+          "mattr": 0.5756,
+          "info_density": 0.4864
+        },
+        {
+          "fiction_id": 16223,
+          "title": "Revenge of the Dead",
+          "debut_year": 2018,
+          "followers": 93,
+          "pct_in_quarter": 0.7914,
+          "word_count_excerpt": 343,
+          "tags": [
+            "LitRPG",
+            "Portal Fantasy / Isekai",
+            "Anti-Hero Lead",
+            "Male Lead",
+            "Harem",
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.641,
+          "mattr": 0.4727,
+          "info_density": 0.4001
+        },
+        {
+          "fiction_id": 16225,
+          "title": "The Alternative Diaries of Raymond's Raven",
+          "debut_year": 2018,
+          "followers": 10,
+          "pct_in_quarter": 0.3547,
+          "word_count_excerpt": 360,
+          "tags": [
+            "Comedy",
+            "Female Lead",
+            "Slice of Life",
+            "Action",
+            "Historical",
+            "Short Story",
+            "Magic",
+            "Male Lead"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.688,
+          "mattr": 0.6923,
+          "info_density": 0.552
+        },
+        {
+          "fiction_id": 16228,
+          "title": "Kami-Sama",
+          "debut_year": 2018,
+          "followers": 19,
+          "pct_in_quarter": 0.4949,
+          "word_count_excerpt": 381,
+          "tags": [
+            "Multiple Lead Characters",
+            "Secret Identity",
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Magic"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.5745,
+          "mattr": 0.6265,
+          "info_density": 0.5182
+        },
+        {
+          "fiction_id": 16233,
+          "title": "Eldritch Maiden",
+          "debut_year": 2018,
+          "followers": 138,
+          "pct_in_quarter": 0.8212,
+          "word_count_excerpt": 365,
+          "tags": [
+            "Urban Fantasy",
+            "Super Heroes",
+            "Comedy",
+            "Multiple Lead Characters",
+            "Contemporary",
+            "Action",
+            "Fantasy",
+            "Female Lead"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.7829,
+          "mattr": 0.6298,
+          "info_density": 0.5085
+        },
+        {
+          "fiction_id": 16243,
+          "title": "Apocalypse? Paradise.",
+          "debut_year": 2018,
+          "followers": 18,
+          "pct_in_quarter": 0.488,
+          "word_count_excerpt": 361,
+          "tags": [
+            "Anti-Hero Lead",
+            "Grimdark",
+            "Fantasy",
+            "Horror"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.8224,
+          "mattr": 0.5673,
+          "info_density": 0.4956
+        },
+        {
+          "fiction_id": 16251,
+          "title": "Escape the Room Game #1 - The Bedroom",
+          "debut_year": 2018,
+          "followers": 5,
+          "pct_in_quarter": 0.2318,
+          "word_count_excerpt": 150,
+          "tags": [
+            "Adventure",
+            "Horror",
+            "Mystery",
+            "Short Story",
+            "Reader Interactive"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.549,
+          "mattr": 0.6118,
+          "info_density": 0.5745
+        },
+        {
+          "fiction_id": 16254,
+          "title": "The world we live in",
+          "debut_year": 2018,
+          "followers": 0,
+          "pct_in_quarter": 0.0225,
+          "word_count_excerpt": 160,
+          "tags": [
+            "Contemporary",
+            "Fantasy"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.7222,
+          "mattr": 0.5732,
+          "info_density": 0.5216
+        },
+        {
+          "fiction_id": 16255,
+          "title": "My School Is Transported Into Another World!",
+          "debut_year": 2018,
+          "followers": 28,
+          "pct_in_quarter": 0.5785,
+          "word_count_excerpt": 360,
+          "tags": [
+            "LitRPG",
+            "Strategy",
+            "Martial Arts",
+            "Grimdark",
+            "Male Lead",
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.5242,
+          "mattr": 0.6646,
+          "info_density": 0.5117
+        },
+        {
+          "fiction_id": 16258,
+          "title": "The Way We Live",
+          "debut_year": 2018,
+          "followers": 4,
+          "pct_in_quarter": 0.1926,
+          "word_count_excerpt": 365,
+          "tags": [
+            "LitRPG",
+            "Portal Fantasy / Isekai",
+            "Adventure",
+            "Fantasy",
+            "Romance",
+            "Magic"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.6176,
+          "mattr": 0.6057,
+          "info_density": 0.5145
+        },
+        {
+          "fiction_id": 16263,
+          "title": "The Respectable SYSTEM",
+          "debut_year": 2018,
+          "followers": 16,
+          "pct_in_quarter": 0.4622,
+          "word_count_excerpt": 330,
+          "tags": [
+            "LitRPG",
+            "Reincarnation",
+            "Wuxia",
+            "Non-Human Lead",
+            "Harem",
+            "Adventure",
+            "Fantasy",
+            "Magic"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.5682,
+          "mattr": 0.6172,
+          "info_density": 0.5175
+        },
+        {
+          "fiction_id": 16266,
+          "title": "Neoshinkei [Cancelled]",
+          "debut_year": 2018,
+          "followers": 0,
+          "pct_in_quarter": 0.0225,
+          "word_count_excerpt": 354,
+          "tags": [
+            "Comedy",
+            "Male Lead",
+            "Sci-fi",
+            "Action",
+            "Fantasy",
+            "Magic"
+          ],
+          "is_progression_or_litrpg": false,
+          "staging_ratio": 0.7374,
+          "mattr": 0.5958,
+          "info_density": 0.5251
+        },
+        {
+          "fiction_id": 16270,
+          "title": "Journey Of Destruction",
+          "debut_year": 2018,
+          "followers": 30,
+          "pct_in_quarter": 0.5923,
+          "word_count_excerpt": 356,
+          "tags": [
+            "LitRPG",
+            "Anti-Hero Lead",
+            "Martial Arts",
+            "Grimdark",
+            "Non-Human Lead",
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.6393,
+          "mattr": 0.6016,
+          "info_density": 0.5125
+        },
+        {
+          "fiction_id": 16272,
+          "title": "Splitten World",
+          "debut_year": 2018,
+          "followers": 0,
+          "pct_in_quarter": 0.0225,
+          "word_count_excerpt": 387,
+          "tags": [
+            "Anti-Hero Lead",
+            "Strategy",
+            "Martial Arts",
+            "Male Lead",
+            "Tragedy",
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "is_progression_or_litrpg": true,
+          "staging_ratio": 0.6687,
+          "mattr": 0.5789,
+          "info_density": 0.47
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "novels_with_fulltext": 4,
+  "shared_domain_terms": [
+    {
+      "term": "spirit",
+      "mean_tfidf": 0.317,
+      "novel_count": 4
+    },
+    {
+      "term": "qi",
+      "mean_tfidf": 0.2719,
+      "novel_count": 4
+    },
+    {
+      "term": "spirit stones",
+      "mean_tfidf": 0.2436,
+      "novel_count": 4
+    },
+    {
+      "term": "stones",
+      "mean_tfidf": 0.2436,
+      "novel_count": 4
+    },
+    {
+      "term": "establishment",
+      "mean_tfidf": 0.2188,
+      "novel_count": 4
+    },
+    {
+      "term": "foundation",
+      "mean_tfidf": 0.2188,
+      "novel_count": 4
+    },
+    {
+      "term": "foundation establishment",
+      "mean_tfidf": 0.2188,
+      "novel_count": 4
+    },
+    {
+      "term": "dantian",
+      "mean_tfidf": 0.1701,
+      "novel_count": 4
+    },
+    {
+      "term": "sect",
+      "mean_tfidf": 0.1701,
+      "novel_count": 4
+    },
+    {
+      "term": "stage",
+      "mean_tfidf": 0.1494,
+      "novel_count": 3
+    },
+    {
+      "term": "qi refining",
+      "mean_tfidf": 0.189,
+      "novel_count": 2
+    },
+    {
+      "term": "refining",
+      "mean_tfidf": 0.189,
+      "novel_count": 2
+    },
+    {
+      "term": "condensation",
+      "mean_tfidf": 0.1449,
+      "novel_count": 2
+    },
+    {
+      "term": "jade",
+      "mean_tfidf": 0.1449,
+      "novel_count": 2
+    },
+    {
+      "term": "pills",
+      "mean_tfidf": 0.1449,
+      "novel_count": 2
+    },
+    {
+      "term": "qi condensation",
+      "mean_tfidf": 0.1449,
+      "novel_count": 2
+    },
+    {
+      "term": "realm",
+      "mean_tfidf": 0.1121,
+      "novel_count": 2
+    },
+    {
+      "term": "trade",
+      "mean_tfidf": 0.1109,
+      "novel_count": 2
+    },
+    {
+      "term": "true",
+      "mean_tfidf": 0.1109,
+      "novel_count": 2
+    }
+  ],
+  "bracketed_ui_cues": [
+    {
+      "cue": "Status",
+      "mentions": 1,
+      "novel_count": 1
+    }
+  ],
+  "power_tier_mentions": [
+    {
+      "tier": "Foundation Establishment Stage",
+      "mentions": 1,
+      "novel_count": 1
+    }
+  ]
+}
